@@ -153,7 +153,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "972724f3075434b9d8b5a49ba25a4116c539b81cfbccf2d81f2418dcea117f4b"
+      "entrySha256": "cd8d4bdd0e200e37af785ca38b220e8c05a7cd9bdaa91715571b2b8b1fd4b8d2"
     },
     {
       "id": "gridsplat",
@@ -1098,7 +1098,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "2f6accd5f29eec3769d8efdb19b14b768020253c278dff02055f001e43642634"
+      "entrySha256": "b77f63e74e6d8e366388afd66c9485e8ac919b2f3358d75fce861f1de0c7d0f5"
     },
     {
       "id": "qrsplat",

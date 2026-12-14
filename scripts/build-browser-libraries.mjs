@@ -6,7 +6,10 @@ const root=process.cwd();
 const digest=bytes=>createHash('sha256').update(bytes).digest('hex');
 const bundle=async(contents,sourcefile)=>Buffer.from((await build({absWorkingDir:root,stdin:{contents,resolveDir:root,sourcefile},bundle:true,platform:'browser',format:'iife',target:['es2024','safari17.4'],minify:true,legalComments:'eof',write:false,external:['node:*','@napi-rs/canvas'],logLevel:'silent'})).outputFiles[0].contents);
 const worker=await bundle("import * as worker from 'pdfjs-dist/legacy/build/pdf.worker.mjs'; globalThis.pdfjsWorker=worker;",'pdf-worker-entry.js');
-const workerHash=digest(worker).slice(0,12);
+// A cached response can retain an older isolation policy even when its bytes
+// are identical. Include the worker's header rules in its request fingerprint.
+const workerPolicy=fs.readFileSync('_headers','utf8').match(/^\/vendor\/pdf\.worker\.min\.js\n(?:[ \t].*(?:\n|$))*/m)?.[0]||'';
+const workerHash=digest(Buffer.concat([worker,Buffer.from(workerPolicy)])).slice(0,12);
 const pdf=await bundle(`import * as pdf from 'pdfjs-dist/legacy/build/pdf.mjs';
  const base=new URL('.',document.currentScript.src);
  pdf.GlobalWorkerOptions.workerSrc=new URL('pdf.worker.min.js?v=${workerHash}',base).href;
@@ -53,5 +56,5 @@ for(const name of targets){let text=fs.readFileSync(name,'utf8');for(const lib o
  const escaped=lib.replaceAll('.','\\.');
  text=text.replace(new RegExp('(vendor/'+escaped+')(?:\\?v=[a-zA-Z0-9_-]+)?(?=["\'])','g'),'$1?v='+version);
  }fs.writeFileSync(name,text);}
-const sw='sw.js';fs.writeFileSync(sw,fs.readFileSync(sw,'utf8').replace(/const CACHE = '[^']+';/,"const CACHE = 'drawsplat-v3.1.52-security-libraries';"));
+const sw='sw.js';fs.writeFileSync(sw,fs.readFileSync(sw,'utf8').replace(/const CACHE = '[^']+';/,"const CACHE = 'drawsplat-v3.1.52-security-libraries-2';"));
 console.log('Built reviewed browser libraries:',JSON.stringify(versions));
