@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
+import {publicSitemap} from '../functions/_lib/search-sitemap.mjs';
 import {scheduledBlog,privateSourceResponse} from '../functions/_lib/scheduled-blog/publication.mjs';
 import {posts as allPosts} from '../functions/_lib/scheduled-blog/generated-posts.mjs';
 // Retain the original illustrated PlanSplat regression fixture alongside the
@@ -26,8 +27,8 @@ test('the public schedule exposes the timestamp without future titles or content
  const before=await scheduledBlog(ctx('/blog/publication-schedule.json'),posts,due-1);assert.deepEqual(await before.json(),{version:1,nextPublishAt:'2026-10-16T23:00:00.000Z',published:[]});
  const after=await scheduledBlog(ctx('/blog/publication-schedule.json'),posts,due);assert.deepEqual(await after.json(),{version:1,nextPublishAt:null,published:[posts[0].path]});
 });
-test('the deployed function routes are limited to scheduled-blog endpoints',()=>{
- const routes=JSON.parse(readFileSync(new URL('../_routes.json',import.meta.url)));assert.equal(routes.version,1);assert.ok(routes.include.includes('/blog/drawsplat.rss'));assert.ok(routes.include.includes(posts[0].path));assert.ok(routes.include.every(p=>p.startsWith('/blog/')||['/server/blog/*','/functions/*'].includes(p)));assert.ok(!routes.include.includes('/*'));assert.ok(!routes.include.includes('/blog/*'));
+test('the deployed function routes are limited to publication and sitemap endpoints',()=>{
+ const routes=JSON.parse(readFileSync(new URL('../_routes.json',import.meta.url)));assert.equal(routes.version,1);assert.ok(routes.include.includes('/sitemap.xml'));assert.ok(routes.include.includes('/blog/drawsplat.rss'));assert.ok(routes.include.includes(posts[0].path));assert.ok(routes.include.every(p=>p.startsWith('/blog/')||['/sitemap.xml','/server/blog/*','/functions/*'].includes(p)));assert.ok(!routes.include.includes('/*'));assert.ok(!routes.include.includes('/blog/*'));
 });
 test('unknown routes fall through and writes are rejected',async()=>{
  const other=await scheduledBlog(ctx('/blog/another-post/'),posts,due);assert.ok((await other.text()).includes('Existing article'));
@@ -41,4 +42,20 @@ test('conditional and partial asset requests cannot keep the pre-publication fee
 test('a middleware guard blocks private source URLs before static or cached assets can serve them',async()=>{
  for(const path of ['/server/blog/generated-posts.mjs','/server/blog/posts.json','/server/blog/plansplat-student-planner.md','/functions/_lib/scheduled-blog/generated-posts.mjs']){const response=privateSourceResponse(new Request('https://splatworks.org'+path));assert.equal(response.status,404);assert.equal(await response.text(),'Not found');assert.match(response.headers.get('Cache-Control'),/no-store/);}
  assert.equal(privateSourceResponse(new Request('https://splatworks.org/plansplat/')),null);assert.equal(privateSourceResponse(new Request('https://splatworks.org/blog/drawsplat.rss')),null);
+});
+
+
+test('sitemap release boundaries exclude future, invalid and externally canonical articles',()=>{
+ const base=['https://splatworks.org/'];
+ const fixtures=[
+  {path:'/blog/released/',publishAt:'2020-01-01T00:00:00Z'},
+  {path:'/blog/future/',publishAt:'2099-01-01T00:00:00Z'},
+  {path:'/blog/invalid/',publishAt:'invalid'},
+  {path:'/blog/elsewhere/',publishAt:'2020-01-01',canonical:'https://example.org/article/'}
+ ];
+ const due=Date.parse('2099-01-01T00:00:00Z');
+ const before=publicSitemap(base,fixtures,due-1);
+ assert.match(before,/\/blog\/released\//);
+ assert.doesNotMatch(before,/future|invalid|elsewhere|lastmod/);
+ assert.match(publicSitemap(base,fixtures,due),/\/blog\/future\//);
 });

@@ -45,20 +45,3 @@ test('whiteboard markup identifies the free application and real creator', async
   expect(app.offers.price).toBe('0');
   expect(app.creator['@id']).toBe('https://mguhlin.org/#miguel-guhlin');
 });
-
-
-test('scheduled articles enter the sitemap only at their server release time', async () => {
-  const {publicSitemap} = await import('../functions/_lib/search-sitemap.mjs');
-  const base = ['https://splatworks.org/'];
-  const posts = [
-    {path:'/blog/released/',publishAt:'2020-01-01T00:00:00Z'},
-    {path:'/blog/future/',publishAt:'2099-01-01T00:00:00Z'},
-    {path:'/blog/invalid/',publishAt:'invalid'},
-    {path:'/blog/elsewhere/',publishAt:'2020-01-01',canonical:'https://example.org/article/'}
-  ];
-  const before = publicSitemap(base, posts, Date.parse('2098-12-31T23:59:59Z'));
-  expect(before).toContain('/blog/released/');
-  expect(before).not.toMatch(/future|invalid|elsewhere|lastmod/);
-  const atRelease = publicSitemap(base, posts, Date.parse('2099-01-01T00:00:00Z'));
-  expect(atRelease).toContain('/blog/future/');
-});
