@@ -114,3 +114,13 @@ prove distortion. Existing projects need no migration.
 
 Inspired by [SoundCraft's level-reporting workflow](https://github.com/storytold/soundcraft).
 This feature uses independent browser code with no new runtime dependency.
+
+## Distribution updates
+
+The SplatWorks v3.1.53 self-host release is rebuilt from maintained browser
+sources and locked dependencies. Install the complete replacement package,
+including its shared runtime assets and notices, after exporting or backing up
+your work. Browser-site updates do not patch an existing download. Native
+installers are versioned separately on the download page.
+
+[Release scope and update guidance](../../docs/release-notes/RELEASE_NOTES_v3.1.53.md)

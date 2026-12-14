@@ -832,10 +832,15 @@ copy_file assets/js/pdf-language-loader.js "$PDFSPLAT_ROOT/assets/js/pdf-languag
 copy_file assets/js/pdf-ui-strings.js "$PDFSPLAT_ROOT/assets/js/pdf-ui-strings.js"
 copy_file LICENSE "$PDFSPLAT_ROOT/LICENSE"
 copy_file NOTICE.md "$PDFSPLAT_ROOT/NOTICE.md"
-copy_file docs/pdfsplat-save-as.md "$PDFSPLAT_ROOT/docs/pdfsplat-save-as.md"
-copy_file docs/pdfsplat-ocr.md "$PDFSPLAT_ROOT/docs/pdfsplat-ocr.md"
-copy_file docs/pdfsplat-odt-toolbar.md "$PDFSPLAT_ROOT/docs/pdfsplat-odt-toolbar.md"
+for pdf_doc in docs/pdfsplat-*.md; do
+  copy_file "$pdf_doc" "$PDFSPLAT_ROOT/$pdf_doc"
+done
 cat > "$PDFSPLAT_ROOT/PDFSPLAT-SELFHOST-README.txt" <<EOF
+PDFSplat includes fillable PDF forms and standard AES-256 PDF password workflows
+with a bundled local Go/WASM engine. Fonts, CMaps, WASM assets and upstream
+notices ship together. See docs/pdfsplat-fillable-forms.md for supported forms,
+conversion limits and local password requirements.
+
 PDFSplat Self-Hosted Solution
 ===========================
 

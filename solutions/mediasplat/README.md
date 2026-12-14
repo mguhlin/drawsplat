@@ -130,3 +130,13 @@ to resume saved progress. GGUF/ONNX files are not supported by this option.
 Backend status shows the selected engine. GPU model variants can require larger downloads and more memory than the CPU sizes listed above; the model picker shows GPU download estimates. CPU fallback may download a separate variant. Media and transcript text stay on your device. Performance depends on the browser, drivers, model, and hardware; GPU availability does not guarantee faster results.
 
 See [local acceleration details](../../docs/media-acceleration.md). MediaSplat's FFmpeg trimming, joining, and subtitle burn-in are unchanged.
+
+## Distribution updates
+
+The SplatWorks v3.1.53 self-host release is rebuilt from maintained browser
+sources and locked dependencies. Install the complete replacement package,
+including its shared runtime assets and notices, after exporting or backing up
+your work. Browser-site updates do not patch an existing download. Native
+installers are versioned separately on the download page.
+
+[Release scope and update guidance](../../docs/release-notes/RELEASE_NOTES_v3.1.53.md)

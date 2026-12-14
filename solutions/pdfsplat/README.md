@@ -280,3 +280,13 @@ Page thumbnails render current annotations and crop/rotation edits, refresh afte
 Use **Fillable form fields → Make it fillable** to detect candidate lines, boxes, checkboxes and character rows, or add fields manually. Review labels, positions and reading order. Save as PDF retains standard fields. **Save password-protected PDF** exports standard AES-256 PDFs using the pinned local Go/pdfcpu worker; Open prompts for protected-input passwords. [Full workflow, limits, reference comparison and evidence](../../docs/pdfsplat-fillable-forms.md).
 
 The engine uses pdfcpu v0.16.3 (Apache-2.0) and Go 1.27.4. Its reproducible build, resource limits, manifest and all dependency notices are in `pdf-security/`; the generated `pdf-security-worker.js` is shipped locally. No OasisPDF source or measurement claims are reused.
+
+## Distribution updates
+
+The SplatWorks v3.1.53 self-host release is rebuilt from maintained browser
+sources and locked dependencies. Install the complete replacement package,
+including its shared runtime assets and notices, after exporting or backing up
+your work. Browser-site updates do not patch an existing download. Native
+installers are versioned separately on the download page.
+
+[Release scope and update guidance](../../docs/release-notes/RELEASE_NOTES_v3.1.53.md)

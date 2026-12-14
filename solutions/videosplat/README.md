@@ -206,3 +206,13 @@ profile. ClipSplat's 1 GB source limit and available browser storage apply.
 Blocked pop-ups or failed storage leave review and the original download intact.
 ClipSplat removes the transfer after successful video decoding and offers the
 uncropped original under **Save original recording**.
+
+## Distribution updates
+
+The SplatWorks v3.1.53 self-host release is rebuilt from maintained browser
+sources and locked dependencies. Install the complete replacement package,
+including its shared runtime assets and notices, after exporting or backing up
+your work. Browser-site updates do not patch an existing download. Native
+installers are versioned separately on the download page.
+
+[Release scope and update guidance](../../docs/release-notes/RELEASE_NOTES_v3.1.53.md)

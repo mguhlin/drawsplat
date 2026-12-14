@@ -73,3 +73,13 @@ sheet and undo history unchanged.
 Freeze adjustments track the active pointer synchronously, commit its release position, and restore the previous boundary when pointer capture is cancelled or lost. Later events from an old or unrelated pointer cannot continue that gesture. The status bar reports the committed count or cancellation. Browser checks exercise cancellation, a fresh drag, and both frozen axes after scrolling.
 
 The browser-test server shuts down with SIGTERM so the development wrapper can restore the deployment entrypoint. Normal shutdown and child-command failures restore synchronously; a forced SIGKILL cannot run cleanup. Check the working tree after forcibly stopping development processes.
+
+## Distribution updates
+
+The SplatWorks v3.1.53 self-host release is rebuilt from maintained browser
+sources and locked dependencies. Install the complete replacement package,
+including its shared runtime assets and notices, after exporting or backing up
+your work. Browser-site updates do not patch an existing download. Native
+installers are versioned separately on the download page.
+
+[Release scope and update guidance](../../docs/release-notes/RELEASE_NOTES_v3.1.53.md)
