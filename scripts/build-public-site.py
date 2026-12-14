@@ -1,16 +1,33 @@
 #!/usr/bin/env python3
 """Publish runtime assets from tracked files; keep source and tooling private."""
 from pathlib import Path
+from html.parser import HTMLParser
+from urllib.parse import urljoin,urlparse,unquote
 import json,shutil,subprocess,sys
 ROOT=Path(__file__).resolve().parents[1]
 OUTPUT=ROOT/'public-site'
-EXCLUDED={'apps-script','selfhost','server','functions','scripts','tests','test','src','node_modules','android','dist','build','test-results','playwright-report','coverage'}
+EXCLUDED={'apps-script','selfhost','server','functions','scripts','tests','test','node_modules','android','dist','build','test-results','playwright-report','coverage'}
 SOURCE_SUFFIXES={'.ts','.tsx','.jsx','.map','.py','.pyc','.sh','.bat','.command','.php','.sql','.gs','.go','.toml','.yml','.yaml'}
 PUBLIC_DOCUMENTS=set(json.loads((ROOT/'data/public-documents.json').read_text()))
 MANIFESTS={'package.json','package-lock.json','tsconfig.json','tsconfig.app.json','tsconfig.node.json','AGENTS.md','CLAUDE.md'}
 
+class RuntimeReferences(HTMLParser):
+ def __init__(self,relative):
+  super().__init__();self.relative=relative
+ def handle_starttag(self,tag,attrs):
+  attrs=dict(attrs)
+  uri=attrs.get('src') if tag=='script' else attrs.get('href') if tag=='link' and attrs.get('rel') in {'stylesheet','modulepreload'} else None
+  if not uri:return
+  url=urlparse(urljoin('https://public-output.invalid/'+self.relative,uri))
+  if url.hostname!='public-output.invalid':return
+  relative=unquote(url.path).lstrip('/')
+  if (ROOT/relative).is_file():assert (OUTPUT/relative).is_file(), f'Missing browser dependency: {self.relative} -> {relative}'
+
 def public_file(relative):
  p=Path(relative)
+ if p.parts[0]=='src':return False
+ # Nested frontend src directories contain browser runtime JS, including the
+ # PDFSplat bootstrap and OCR worker. TypeScript/build sources stay excluded.
  if any(part in EXCLUDED or part.startswith('.') for part in p.parts):return p.name=='.well-known' # individual well-known files are handled below
  if len(p.parts)==1 and p.suffix.lower()=='.md' and p.name not in {'NOTICE.md','COMMERCIAL-LICENSE.md','SECURITY.md'}:return False
  if p.name=='package.json' and p.parts[:3]==('solutions','CipherSplat','vendor'):return True
@@ -40,6 +57,8 @@ def build():
   target=url.lstrip('/')+('index.html' if url.endswith('/') else '')
   assert (OUTPUT/target).is_file(), 'Missing runtime entry: '+target
  for relative in copied:assert not any(part in EXCLUDED for part in Path(relative).parts),relative
+ for page in OUTPUT.rglob('*.html'):
+  RuntimeReferences(page.relative_to(OUTPUT).as_posix()).feed(page.read_text(errors='replace'))
  print('Public deployment:',len(copied),'runtime files; development and server source excluded.')
  return copied
 if __name__=='__main__':build()

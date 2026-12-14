@@ -15,7 +15,7 @@ test.beforeEach(async({context})=>{
  // Exercise real COOP separation even when the CI static server supplies no headers.
  await context.route('**/*',async route=>{
   const path=new URL(route.request().url()).pathname;
-  if(!/^\/solutions\/(pdfsplat|videosplat|mediasplat)\//.test(path)&&!path.includes('/shared/google-drive-auth'))return route.continue();
+  if(!/^\/solutions\/(pdfsplat|videosplat|mediasplat)\//.test(path)&&!path.includes('/shared/google-drive-auth')&&path!=='/vendor/pdf.worker.min.js')return route.continue();
   const response=await route.fetch(),helper=path.includes('/shared/google-drive-auth');
   await route.fulfill({response,headers:{...response.headers(),'cross-origin-opener-policy':helper?'same-origin-allow-popups':'same-origin','cross-origin-embedder-policy':helper?'unsafe-none':'require-corp'}});
  });

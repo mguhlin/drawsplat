@@ -4,6 +4,8 @@ The public Cloudflare Pages build runs `python3 scripts/build-public-site.py` an
 publishes `public-site/`. It copies tracked runtime assets and leaves server
 source, development files, lockfiles and internal root notes outside the static
 site. Pages Functions remain server-side at the project root. The source guard
+keeps browser runtime JavaScript in nested frontend `src` folders available;
+the output builder validates local script and stylesheet dependencies. It
 also denies server/tooling paths and root dependency manifests before cached
 assets can answer. Keep its invocation routes synchronized through
 `scripts/build-scheduled-blog.py`.
