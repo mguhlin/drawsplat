@@ -9,7 +9,7 @@ OUTPUT=ROOT/'public-site'
 EXCLUDED={'apps-script','selfhost','server','functions','scripts','tests','test','node_modules','android','dist','build','test-results','playwright-report','coverage'}
 SOURCE_SUFFIXES={'.ts','.tsx','.jsx','.map','.py','.pyc','.sh','.bat','.command','.php','.sql','.gs','.go','.toml','.yml','.yaml'}
 PUBLIC_DOCUMENTS=set(json.loads((ROOT/'data/public-documents.json').read_text()))
-MANIFESTS={'package.json','package-lock.json','tsconfig.json','tsconfig.app.json','tsconfig.node.json','AGENTS.md','CLAUDE.md'}
+MANIFESTS={'package.json','package-lock.json','go.mod','go.sum','tsconfig.json','tsconfig.app.json','tsconfig.node.json','AGENTS.md','CLAUDE.md'}
 
 class RuntimeReferences(HTMLParser):
  def __init__(self,relative):
