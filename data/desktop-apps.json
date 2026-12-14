@@ -1,7 +1,7 @@
 {
   "repository": "https://github.com/mguhlin/splatworks-desktop",
-  "coreVersion": "1.0.0-rc.20",
-  "toolsVersion": "1.0.0-rc.5",
+  "coreVersion": "1.0.0-rc.21",
+  "toolsVersion": "1.0.0-rc.6",
   "apps": [
     {
       "id": "ciphersplat",
@@ -64,5 +64,5 @@
     "MediaSplat"
   ],
   "corePlannedApps": [],
-  "coreNextSteps": "More desktop apps are planned. We\u2019re also improving file compatibility, everyday editing and saving, and how apps work together. Additional tools will be added as their local features are ready."
+  "coreNextSteps": "More desktop apps are planned. We’re also improving file compatibility, everyday editing and saving, and how apps work together. Additional tools will be added as their local features are ready."
 }

@@ -61,3 +61,13 @@ AudioSplat and VideoSplat can save portable editable projects. In MediaSplat, pr
 Open Help inside the desktop app, or [contact support](../pages/contact.html). Include the app name, your operating system, and what you were trying to do. Use a sample file when reporting a problem; keep private files and passwords to yourself.
 
 School-wide installation and hosting instructions are in the [technology admin guide](../wiki/for-technology-admins.html).
+
+## Receiving security updates
+
+The combined suite is v1.0.0-rc.21; the six smaller standalone tools are
+1.0.0-rc.6. These candidates carry the maintained browser snapshot used for
+SplatWorks v3.1.53, including the applicable PDF, diagram and dependency fixes.
+Save or export your work, download the complete replacement for your platform,
+and verify its SHA-256 sidecar before installing. Browser-site changes do not
+patch an installed copy. Publisher signing and physical-device qualification
+remain separate from automated platform checks.
