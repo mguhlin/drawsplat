@@ -33,3 +33,8 @@ of an upstream prebuilt copy. PDF.js retains the classic browser globals used
 by the apps, supplies local font/CMap/WASM assets, disables code evaluation, and
 keeps main/worker request versions paired. Retain upstream license notices.
 The security workflow verifies these bundles are reproducible before publishing.
+Keep the shared PDF worker's `require-corp` response policy in `_headers` so
+PDFSplat can load it from its isolated document. The browser-library test applies
+the deployment header rules to verify real-worker import; run it alongside the
+PDFSplat links, thumbnails and direct-file tests. Standalone PDFSplat packages
+include the local PDF font, CMap and WASM assets and their license notices.

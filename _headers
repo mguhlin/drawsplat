@@ -9,6 +9,10 @@
 /data/privacy-inventory.json
   Cache-Control: no-cache
 
+/vendor/pdf.worker.min.js
+  Cross-Origin-Embedder-Policy: require-corp
+  Cross-Origin-Resource-Policy: same-origin
+
 /solutions/backdropsplat/*
   Content-Security-Policy: default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https:; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'self'
   Referrer-Policy: no-referrer

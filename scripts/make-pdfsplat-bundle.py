@@ -15,7 +15,7 @@ with tempfile.TemporaryDirectory(prefix='pdfsplat-package-') as temporary:
   if src.is_dir():shutil.copytree(src,dst,ignore=ignore,dirs_exist_ok=True)
   else:shutil.copy2(src,dst)
  for rel in ['solutions/pdfsplat','splatworks/shared','assets/css','assets/js','assets/brand','assets/privacy','assets/icons','assets/favicons','privacy','legal','LICENSE','NOTICE.md','_headers','scripts/build-pdfsplat.mjs'] :copy(rel)
- for filename in ['pdf.min.js','pdf.worker.min.js','jszip.min.js']:copy('vendor/'+filename)
+ for filename in ['pdf.min.js','pdf.worker.min.js','jszip.min.js','pdf-assets','pdfjs-LICENSE.txt']:copy('vendor/'+filename)
  for filename in ['drawsplat-tools.json','privacy-inventory.json','privacy-retention.json','privacy-providers.json']:copy('data/'+filename)
  for f in (root/'data').glob('privacy-network-*.json'):copy(f.relative_to(root).as_posix())
  for f in (root/'docs').glob('pdfsplat-*.md'):copy(f.relative_to(root).as_posix())
