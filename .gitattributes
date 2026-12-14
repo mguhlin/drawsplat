@@ -13,3 +13,9 @@ splatworks/layoutsplat/quark/*.LICENSE -whitespace
 
 # Verbatim third-party background-removal engine and license notices.
 solutions/backdropsplat/vendor/* -whitespace linguist-vendored
+
+# Reproducible third-party bundles contain significant template whitespace.
+/vendor/*.min.js -diff -whitespace
+
+/vendor/pdf-assets/** -whitespace linguist-vendored
+/vendor/*LICENSE* -whitespace linguist-vendored

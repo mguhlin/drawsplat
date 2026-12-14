@@ -28,7 +28,7 @@ test('the public schedule exposes the timestamp without future titles or content
  const after=await scheduledBlog(ctx('/blog/publication-schedule.json'),posts,due);assert.deepEqual(await after.json(),{version:1,nextPublishAt:null,published:[posts[0].path]});
 });
 test('the deployed function routes are limited to publication and sitemap endpoints',()=>{
- const routes=JSON.parse(readFileSync(new URL('../_routes.json',import.meta.url)));assert.equal(routes.version,1);assert.ok(routes.include.includes('/sitemap.xml'));assert.ok(routes.include.includes('/blog/drawsplat.rss'));assert.ok(routes.include.includes(posts[0].path));assert.ok(routes.include.every(p=>p.startsWith('/blog/')||['/sitemap.xml','/server/blog/*','/functions/*'].includes(p)));assert.ok(!routes.include.includes('/*'));assert.ok(!routes.include.includes('/blog/*'));
+ const routes=JSON.parse(readFileSync(new URL('../_routes.json',import.meta.url)));assert.equal(routes.version,1);assert.ok(routes.include.includes('/sitemap.xml'));assert.ok(routes.include.includes('/blog/drawsplat.rss'));assert.ok(routes.include.includes(posts[0].path));assert.ok(routes.include.every(p=>p.startsWith('/blog/')||['/sitemap.xml','/apps-script/*','/selfhost/*','/server/*','/functions/*','/scripts/*','/tests/*','/src/*','/node_modules/*','/package.json','/package-lock.json'].includes(p)));assert.ok(!routes.include.includes('/*'));assert.ok(!routes.include.includes('/blog/*'));
 });
 test('unknown routes fall through and writes are rejected',async()=>{
  const other=await scheduledBlog(ctx('/blog/another-post/'),posts,due);assert.ok((await other.text()).includes('Existing article'));
@@ -58,4 +58,12 @@ test('sitemap release boundaries exclude future, invalid and externally canonica
  assert.match(before,/\/blog\/released\//);
  assert.doesNotMatch(before,/future|invalid|elsewhere|lastmod/);
  assert.match(publicSitemap(base,fixtures,due),/\/blog\/future\//);
+});
+
+
+test('source denials cover server files, manifests and encoded aliases without blocking browser apps',()=>{
+ for(const path of ['/server/mysql-backend/server.js','/package-lock.json','/%73erver/mysql-backend/server.js','/scripts/build-public-site.py','/functions/_lib/scheduled-blog/posts.json','/.env.local']){
+  const response=privateSourceResponse(new Request('https://splatworks.org'+path));assert.equal(response.status,404,path);assert.match(response.headers.get('Cache-Control'),/no-store/);
+ }
+ for(const path of ['/app/whiteboard','/splatworks/gridsplat/','/assets/js/app.js','/docs/district-selfhost']) assert.equal(privateSourceResponse(new Request('https://splatworks.org'+path)),null,path);
 });

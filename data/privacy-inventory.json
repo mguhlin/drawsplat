@@ -153,7 +153,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "76874c81ddd8f8e553b640759ae14c506ba103c000781def4876fd8b0cfb31f9"
+      "entrySha256": "972724f3075434b9d8b5a49ba25a4116c539b81cfbccf2d81f2418dcea117f4b"
     },
     {
       "id": "gridsplat",
@@ -1056,7 +1056,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "91ec2efe185a0d3c006e89217cfdc544eacac0f47a58bd91a2cc6db898c70360"
+      "entrySha256": "ccdfd75ab00f77dee2ea63dec4aca9969585e4e42c50ed7064649089ba6b5011"
     },
     {
       "id": "pdfsplat",
@@ -1098,7 +1098,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "51b4a25c4d94bbbb9e348508788e980a5e48f78a236addf3a2fd4bfb92cf98cf"
+      "entrySha256": "2f6accd5f29eec3769d8efdb19b14b768020253c278dff02055f001e43642634"
     },
     {
       "id": "qrsplat",
@@ -1953,7 +1953,9 @@
         "127.0.0.1:",
         "accounts.google.com",
         "drawsplat.example.org",
+        "github.com",
         "localhost:",
+        "raw.githubusercontent.com",
         "script.google.com",
         "sheets.google.com"
       ],
@@ -1962,7 +1964,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "de16a33dc5b75bf640bf51061959b17c321b20a4f52316ea63e47c87a48cbbf2"
+      "entrySha256": "2ea313b46c2612bf585fe380f53f640a59eab142f09db8be9496d1308afa5c45"
     },
     {
       "id": "family-access",

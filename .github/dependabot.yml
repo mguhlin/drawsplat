@@ -60,3 +60,8 @@ updates:
     schedule:
       interval: weekly
     open-pull-requests-limit: 5
+  - package-ecosystem: npm
+    directory: /solutions/graphsplat
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5

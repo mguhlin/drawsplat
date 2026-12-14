@@ -2,9 +2,9 @@ name: Dependency security audit
 on:
   push:
     branches: [main]
-    paths: ['**/package.json', '**/package-lock.json', '.github/workflows/security-audit.yml']
+    paths: ['**/package.json', '**/package-lock.json', 'scripts/build-public-site.py', 'scripts/build-browser-libraries.mjs', 'vendor/**', 'tests/browser-libraries.spec.js', 'tests/public-deployment.test.mjs', 'tests/grid-dependency-security.test.cjs', '.github/workflows/security-audit.yml']
   pull_request:
-    paths: ['**/package.json', '**/package-lock.json', '.github/workflows/security-audit.yml']
+    paths: ['**/package.json', '**/package-lock.json', 'scripts/build-public-site.py', 'scripts/build-browser-libraries.mjs', 'vendor/**', 'tests/browser-libraries.spec.js', 'tests/public-deployment.test.mjs', 'tests/grid-dependency-security.test.cjs', '.github/workflows/security-audit.yml']
   schedule:
     - cron: '43 8 * * 2'
   workflow_dispatch:
@@ -30,3 +30,17 @@ jobs:
             npm audit --prefix "$directory" --ignore-scripts --audit-level=low || result=1
           done
           exit "$result"
+
+  public-output:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '22'
+      - run: npm ci --ignore-scripts
+      - run: node scripts/build-browser-libraries.mjs && git diff --quiet -- vendor app/whiteboard.html languages assets/js/app.js sw.js
+      - run: npm ci --ignore-scripts --prefix splatworks/gridsplat
+      - run: node --test tests/public-deployment.test.mjs tests/grid-dependency-security.test.cjs

@@ -46,6 +46,12 @@
   },
   "overrides": {
     "uuid": "11.1.1",
-    "minimatch": "11.0.1"
+    "minimatch": "11.0.10",
+    "exceljs": {
+      "unzipper": "0.12.5"
+    },
+    "archiver-utils": {
+      "glob": "14.0.6"
+    }
   }
 }

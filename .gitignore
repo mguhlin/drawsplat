@@ -57,3 +57,6 @@ data/district-tools.json
 # Native district private state and generated gateway configuration
 selfhost/district/native-private/
 selfhost/district/native-web/
+
+# Filtered Cloudflare Pages deployment output
+public-site/
