@@ -647,6 +647,7 @@ EOF
 
 copy_tree assets "$WIDGETS_ROOT/assets" "${MODULE_EXCLUDES[@]}"
 copy_tree vendor "$WIDGETS_ROOT/vendor" "${MODULE_EXCLUDES[@]}"
+copy_file kitty.png "$WIDGETS_ROOT/kitty.png"
 copy_file pages/tools.html "$WIDGETS_ROOT/pages/tools.html"
 mkdir -p "$WIDGETS_ROOT/solutions"
 for solution in "${WIDGET_SOLUTIONS[@]}"; do

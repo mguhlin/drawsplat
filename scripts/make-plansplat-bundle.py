@@ -9,7 +9,7 @@ with tempfile.TemporaryDirectory(prefix='plansplat-package-') as temporary:
  folder=Path(temporary)/name
  for relative in ['splatworks/plansplat','privacy','legal','assets/css','assets/js','assets/privacy','assets/plansplat-guide']:
   shutil.copytree(root/relative,folder/relative,ignore=shutil.ignore_patterns('node_modules','test-results','*.log','__pycache__'))
- for relative in ['splatworks/shared/google-drive-auth.js','splatworks/shared/LICENSE.txt','LICENSE','data/drawsplat-tools.json','data/privacy-inventory.json','data/privacy-retention.json','data/privacy-providers.json','docs/plansplat.md','docs/google-drive.md','wiki/plansplat.html','wiki/google-drive.html','_headers']+[str(p.relative_to(root)) for p in (root/'data').glob('privacy-network-*.json')]:
+ for relative in ['splatworks/shared/desktop-workspace.js','splatworks/shared/google-drive-auth.js','splatworks/shared/LICENSE.txt','LICENSE','data/drawsplat-tools.json','data/privacy-inventory.json','data/privacy-retention.json','data/privacy-providers.json','docs/plansplat.md','docs/google-drive.md','wiki/plansplat.html','wiki/google-drive.html','_headers']+[str(p.relative_to(root)) for p in (root/'data').glob('privacy-network-*.json')]:
   (folder/relative).parent.mkdir(parents=True,exist_ok=True);shutil.copy2(root/relative,folder/relative)
  for page in list(folder.rglob('*.html')):
   for resource in re.findall(r'assets/brand/[^\"\'<>? ]+',page.read_text()):
