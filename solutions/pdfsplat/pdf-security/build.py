@@ -27,6 +27,10 @@ self.onmessage=async({data})=>{
 '''
  output=worker+'\nconst pdfSecurityWasm='+json.dumps(base64.b64encode(gzip.compress(wasm.read_bytes(),mtime=0)).decode())+';\nif(typeof document!=="undefined"){globalThis.PDFSplatSecurityWorkerCode="("+pdfSecurityWorkerMain.toString()+")("+JSON.stringify(pdfSecurityWasm)+");";}else pdfSecurityWorkerMain(pdfSecurityWasm);\n'
  (root.parent/'pdf-security-worker.js').write_text(output)
+ # Pair browser caches with this exact security engine.
+ import re
+ entry=root.parent/'src/pdf-password.js'
+ entry.write_text(re.sub(r'pdf-security-worker\.js(?:\?v=[a-f0-9]+)?', 'pdf-security-worker.js?v='+hashlib.sha256(output.encode()).hexdigest()[:12], entry.read_text()))
  (root/'engine-manifest.json').write_text(json.dumps({'go':subprocess.check_output(['go','version'],text=True).strip(),'pdfcpu':'v0.16.3','wasm_sha256':hashlib.sha256(wasm.read_bytes()).hexdigest(),'worker_sha256':hashlib.sha256(output.encode()).hexdigest(),'input_limit_bytes':16<<20,'output_limit_bytes':32<<20,'runtime':'isolated one-operation worker; in-memory stateless configuration'},indent=2)+'\n')
 # Preserve all runtime dependency licenses alongside the engine.
 raw=subprocess.check_output(['go','list','-m','-json','all'],cwd=root,text=True);decoder=json.JSONDecoder();modules=[]

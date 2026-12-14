@@ -9,7 +9,8 @@ GridSplat and media application dependency locks contain compatible fixes for
 known archive, path-matching and WebSocket advisories. GridSplat retains its
 ExcelJS API; normal and streaming spreadsheet interchange and ZIP containment
 have regression checks. Browser apps retain local editing, project files and
-exports. Native desktop editions are versioned separately.
+exports. Native desktop editions are versioned separately. Native builds and the embedded
+PDF password engine use Go 1.27.5 with its standard-library security fixes.
 
 The public Pages deployment excludes server code, private configuration and
 build inputs while retaining browser runtime JavaScript. Its build validates

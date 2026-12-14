@@ -1098,7 +1098,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "b77f63e74e6d8e366388afd66c9485e8ac919b2f3358d75fce861f1de0c7d0f5"
+      "entrySha256": "cd4f0871be5fbae082a7f8855bf8abe1da9fa5f6268f771a293e631bb04703bb"
     },
     {
       "id": "qrsplat",

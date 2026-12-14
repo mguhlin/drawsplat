@@ -1,8 +1,8 @@
 {
-  "go": "go version go1.27.4 linux/amd64",
+  "go": "go version go1.27.5 linux/amd64",
   "pdfcpu": "v0.16.3",
-  "wasm_sha256": "f530738bf05fe79b26d7f34724b938749c5ee2625306b2366b151b4ce4319259",
-  "worker_sha256": "c292a8db52bbb8aada150fc036f7dfbc7ca0dc4930837a9b2b0019343615b51b",
+  "wasm_sha256": "1190e2ede7658e44ddb0f802310053f15ee4dae419eab3e95d1d6f18ffa7a8fb",
+  "worker_sha256": "72bbd9ee1466a76b1b3de9147163682a82e1f4e30781e1f4ad364584ca6fa57c",
   "input_limit_bytes": 16777216,
   "output_limit_bytes": 33554432,
   "runtime": "isolated one-operation worker; in-memory stateless configuration"

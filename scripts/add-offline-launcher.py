@@ -7,6 +7,16 @@ import sys
 from html import escape
 
 folder, name, entry = Path(sys.argv[1]), sys.argv[2], sys.argv[3]
+# Keep the release guide linked by app READMEs inside every versioned ZIP.
+import re
+version = re.search(r'-(v\d+\.\d+\.\d+(?:-[A-Za-z0-9.]+)?)$', folder.name)
+if version:
+    relative = Path('docs/release-notes') / ('RELEASE_NOTES_' + version.group(1) + '.md')
+    guide = Path(__file__).resolve().parents[1] / relative
+    if guide.is_file():
+        (folder / relative).parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(guide, folder / relative)
+
 names = ['DrawSplat', 'GridSplat', 'ShowSplat', 'WriteSplat', 'ListSplat', 'SplatWorks', 'Tools', 'Widgets', 'Games', 'AudioSplat', 'VideoSplat', 'MediaSplat', 'PDFSplat', 'CipherSplat', 'ClipSplat', 'LayoutSplat', 'PlanSplat']
 port = 8765 + names.index(name)
 source = Path(__file__).resolve().parent / 'offline-launcher'

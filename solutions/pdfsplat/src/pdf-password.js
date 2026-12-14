@@ -2,9 +2,9 @@
 // The worker is terminated after each operation; passwords are never persisted.
 let fileWorkerSource;
 async function makeWorker(){
- if(location.protocol!=='file:')return new Worker('./pdf-security-worker.js');
+ if(location.protocol!=='file:')return new Worker('./pdf-security-worker.js?v=72bbd9ee1466');
  if(!fileWorkerSource)fileWorkerSource=new Promise((resolve,reject)=>{
-  const script=document.createElement('script');script.src='./pdf-security-worker.js';script.onload=()=>resolve(globalThis.PDFSplatSecurityWorkerCode);script.onerror=()=>{fileWorkerSource=null;reject(Error('The local PDF security engine is missing. Extract the complete package.'));};document.head.append(script);
+  const script=document.createElement('script');script.src='./pdf-security-worker.js?v=72bbd9ee1466';script.onload=()=>resolve(globalThis.PDFSplatSecurityWorkerCode);script.onerror=()=>{fileWorkerSource=null;reject(Error('The local PDF security engine is missing. Extract the complete package.'));};document.head.append(script);
  });
  const source=await fileWorkerSource,url=URL.createObjectURL(new Blob([source],{type:'text/javascript'}));
  try{return new Worker(url);}finally{setTimeout(()=>URL.revokeObjectURL(url),1000);}

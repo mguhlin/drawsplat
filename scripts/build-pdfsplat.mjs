@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { readFile, writeFile } from 'node:fs/promises';
 import { createRequire } from 'node:module';
 import { resolve, dirname } from 'node:path';
@@ -15,3 +16,12 @@ await build({
   } }],
   output: { file: resolve(root, 'solutions/pdfsplat/app.bundle.js'), format: 'iife', minify: true },
 });
+
+// Keep the bootstrap, adapted app bundle and security worker versions paired.
+const digest=bytes=>createHash('sha256').update(bytes).digest('hex').slice(0,12);
+const boot=resolve(root,'solutions/pdfsplat/src/boot.js');
+const bundled=await readFile(resolve(root,'solutions/pdfsplat/app.bundle.js'));
+const bootText=(await readFile(boot,'utf8')).replace(/app\.bundle\.js\?v=[A-Za-z0-9_-]+/g,'app.bundle.js?v='+digest(bundled));
+await writeFile(boot,bootText);
+const html=resolve(root,'solutions/pdfsplat/index.html');
+await writeFile(html,(await readFile(html,'utf8')).replace(/src\/boot\.js\?v=[A-Za-z0-9_-]+/g,'src/boot.js?v='+digest(Buffer.from(bootText))));

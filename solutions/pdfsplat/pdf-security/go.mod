@@ -1,6 +1,6 @@
 module pdfsplat/pdfsecurity
 
-go 1.27
+go 1.27.5
 
 require github.com/pdfcpu/pdfcpu v0.16.3
 

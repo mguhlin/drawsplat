@@ -64,8 +64,8 @@ School-wide installation and hosting instructions are in the [technology admin g
 
 ## Receiving security updates
 
-The combined suite is v1.0.0-rc.21; the six smaller standalone tools are
-1.0.0-rc.6. These candidates carry the maintained browser snapshot used for
+The combined suite is v1.0.0-rc.22; the six smaller standalone tools are
+1.0.0-rc.7. These candidates carry the maintained browser snapshot used for
 SplatWorks v3.1.53, including the applicable PDF, diagram and dependency fixes.
 Save or export your work, download the complete replacement for your platform,
 and verify its SHA-256 sidecar before installing. Browser-site changes do not
