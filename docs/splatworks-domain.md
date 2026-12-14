@@ -25,22 +25,24 @@ DNS and HTTPS for the correct deployment.
 
 ## Verification and storage
 
-At the initial check on October 14, SplatWorks.org did not resolve through the
-verification connection. Cloudflare activation was pending. After activation,
-check HTTPS, the homepage, `/app/whiteboard.html`, `/pages/splatworks`, and
-`/splatworks/layoutsplat/` on the new domain. Existing URLs on DrawSplat.org must
-also remain functional.
+Both SplatWorks.org and DrawSplat.org serve the shared application paths over
+HTTPS. SplatWorks.org is the preferred search domain: canonical metadata,
+Open Graph URLs, the sitemap and reading guide all use it. HTML canonical URLs
+follow Cloudflare Pages’ extensionless routes; static/offline navigation keeps
+its relative filenames.
 
 Browser drafts are stored separately on each domain. Users continuing existing
 work should open it on DrawSplat.org or save a project file there and reopen the
-file on SplatWorks.org. Do not add an automatic redirect for existing application
-URLs until a deliberate draft migration is available. The homepage canonical URL
-remains DrawSplat.org while the new domain is pending; a later canonical switch
-should follow successful live verification.
+file on SplatWorks.org. Existing application URLs remain usable on both domains.
+Canonical metadata does not redirect browsers or migrate drafts.
 
-SplatWorks.org resolved and returned the shared SplatWorks™ homepage during
-production verification on October 14, 2026. The v0.2 feature deployment succeeded
-on both Cloudflare Pages and Workers. Both domains remain attached.
+`scripts/build-search-discovery.py` builds metadata, structured data, a permanent
+HTML app directory, `robots.txt`, `sitemap.xml` and an optional `llms.txt` reading
+guide from the tool registry and curated wiki index. Run it after app builds;
+wiki generation also runs it before refreshing the final privacy inventory.
+`--check` verifies reproducibility. Private administration, server source,
+tests and scheduled article source are not enumerated. The reading guide is a
+navigation aid, not a promise of ranking or AI citations.
 
 ## Short app links
 
@@ -94,8 +96,7 @@ registry and updates the rules, static fallbacks and shortcut manifest.
 The five office apps, AudioSplat, PDFSplat, VideoSplat, MediaSplat,
 MarkdownSplat, ConceptSplat and MermaidSplat use the shared Google web client
 `31274545407-l338d2doafet21gv8u4qmq2jk3j03jq3.apps.googleusercontent.com`
-for their explicit Drive actions. After the administrator added the SplatWorks
-origin on October 15, 2026, the anonymous production check reached Google's
+for their explicit Drive actions. The anonymous production check reached Google’s
 sign-in screen on both SplatWorks.org and DrawSplat.org without
 `origin_mismatch`. Both public origins are now authorized.
 

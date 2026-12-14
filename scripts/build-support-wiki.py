@@ -215,5 +215,8 @@ subprocess.run([sys.executable, str(ROOT/"scripts/build-site-navigation.py")], c
 if (ROOT/"functions/_lib/scheduled-blog/posts.json").exists():
  subprocess.run([sys.executable, str(ROOT/"scripts/build-scheduled-blog.py")], check=True)
 
-# Reapply the shared controls after generated HTML has been rewritten.
+# Keep canonical metadata, the HTML tool directory, and discovery files in sync.
+subprocess.run([sys.executable, str(ROOT/"scripts/build-search-discovery.py")], check=True)
+
+# Inventory the final public HTML, including its metadata links.
 subprocess.run([sys.executable, str(ROOT/"scripts/build-privacy-controls.py")], check=True)

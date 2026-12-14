@@ -1,6 +1,7 @@
 {
   "version": 1,
   "include": [
+    "/sitemap.xml",
     "/blog/drawsplat.rss",
     "/blog/publication-schedule.json",
     "/server/blog/*",

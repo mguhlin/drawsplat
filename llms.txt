@@ -1,0 +1,153 @@
+# SplatWorks and DrawSplat
+
+> Free classroom software by Miguel Guhlin: office apps, creative tools, games, and the DrawSplat interactive whiteboard.
+
+Canonical site: https://splatworks.org/
+SplatWorks is the ecosystem; DrawSplat is its whiteboard. The source repository is named drawsplat.
+DrawSplat.org remains usable. Browser drafts are separate on each domain: export a project on the original domain before opening it elsewhere.
+
+## Start here
+
+- [App directory](https://splatworks.org/studio/): Search by task or browse the permanent HTML app list.
+- [About Miguel Guhlin](https://mguhlin.org/about/): Creator and professional background.
+- [Nepantla Innovation](https://nepantlainnovation.com/): Independent professional learning and education resources.
+
+## Apps and games
+
+- [AudioSplat](https://splatworks.org/solutions/audiosplat/): Record, arrange, analyze, edit, and export private multitrack audio.
+- [BackdropSplat](https://splatworks.org/solutions/backdropsplat/): Remove photo, white, or colored backgrounds locally; compare cutouts and export PNG, JPEG, or a batch ZIP.
+- [Big Link](https://splatworks.org/solutions/big-link/): Create a large projected or printable URL card.
+- [Bingo Caller](https://splatworks.org/solutions/bingo-caller/): Run animated bingo calls for a class or group.
+- [Bingo Card Generator](https://splatworks.org/solutions/bingo-card-generator/): Create and print custom bingo cards.
+- [Brain Sort](https://splatworks.org/solutions/brain-sort/): Turn a messy task dump into an organized checklist.
+- [Castles & Catapults](https://splatworks.org/games/castles/): Play a two-player castle siege with wind and toppled keeps.
+- [Cipher Chase](https://splatworks.org/games/cipher-chase/): Steer an overhead spy car, protect civilians, and type words to clear rivals.
+- [CipherSplat](https://splatworks.org/solutions/CipherSplat/): Encrypt files, folders, and private text locally.
+- [ClipSplat](https://splatworks.org/solutions/clipsplat/): Record or import video, add illustrated title panels and image cards, cut sections, and export an MP4 for sharing.
+- [Clock Wizard](https://splatworks.org/solutions/clock-wizard/): Estimate task time with simple phase breakdowns.
+- [Coin Flipper](https://splatworks.org/solutions/coinflipping/): Flip custom coins for probability, choices, and games.
+- [Coloring Book](https://splatworks.org/solutions/coloring-book/): Paint printable line-art pages in the browser.
+- [ConceptSplat](https://splatworks.org/solutions/concept-map/): Connect ideas visually and show their relationships.
+- [DiagramSplat](https://splatworks.org/solutions/mermaid/): Compose structured diagrams from text syntax with live preview.
+- [Dice Roller](https://splatworks.org/solutions/dice/): Roll classroom dice for games, probability, and choices.
+- [Dicebreaker Creator](https://splatworks.org/solutions/dicebreakers/): Create dice-based prompts and classroom icebreakers.
+- [Dots and Boxes](https://splatworks.org/solutions/dotsboxes/): Play the classic box-claiming strategy game.
+- [Draw & Sketch](https://splatworks.org/solutions/drawsketch/): Open a quick freehand drawing and sketch pad.
+- [DrawSplat Whiteboard](https://splatworks.org/app/whiteboard): Draw, explain, collaborate, and build visual classroom activities.
+- [Flood Fill](https://splatworks.org/games/floodfill/): Merge colors from the corner until the board matches.
+- [Flow Free](https://splatworks.org/games/flowfree/): Connect matching terminals with non-crossing paths.
+- [FontSplat](https://splatworks.org/solutions/fontsplat/): Create multiline SpellArt, shape banners, image compositions and Unicode glitch text; export PNG, SVG, looping GIF, MP4 and editable projects, or insert into LayoutSplat, WriteSplat and ImageSplat.
+- [Fortune Wheel](https://splatworks.org/solutions/fortune/): Spin a teacher-curated wheel for prompts and choices.
+- [Fun Quiz](https://splatworks.org/games/funquiz/): Play themed character-trivia quiz packs.
+- [GIFsplat™](https://splatworks.org/solutions/gifsplat/): Build animated GIFs from image frames and export common video formats.
+- [GilaSplat](https://splatworks.org/games/gilasplat/): Play a retro desert-burrow maze arcade game.
+- [GraphSplat](https://splatworks.org/solutions/graphsplat/): Create charts, picture graphs, geometry, function graphs, local LaTeX equations and tables; import .tex and share MathML, images, Markdown, HTML or complete LaTeX.
+- [GridSplat](https://splatworks.org/splatworks/gridsplat/): Work with spreadsheets, formulas, tables, and classroom data.
+- [ImageSplat™](https://splatworks.org/solutions/imagesplat/): Edit images with layers, photo adjustments, before/after previews, annotations, crop, and export.
+- [LayoutSplat](https://splatworks.org/splatworks/layoutsplat/): Design publications with 169 original compositions, editable comics, enhanced multimedia EPUBs, local Publisher import, linked rich text, masters, mail merge, media, ebook reading tools, EPUB import/export, JSON interchange, and print exports.
+- [Lights Out](https://splatworks.org/games/lightsout/): Toggle cells and neighbors to clear the logic grid.
+- [ListSplat](https://splatworks.org/splatworks/listsplat/): Explore 15 classroom database starters with 12 records per table, linked primary/foreign keys, and Markdown table import.
+- [MarkdownSplat](https://splatworks.org/solutions/markdown-studio/): Write, preview, and export structured Markdown pages.
+- [MediaSplat](https://splatworks.org/solutions/mediasplat/): Split, trim, and join video or audio locally.
+- [Meme Puzzle](https://splatworks.org/solutions/memepuzzle/): Build and play image-based puzzle activities.
+- [MemeSplat™](https://splatworks.org/solutions/memesplat/): Create captioned memes locally from templates or your own images.
+- [PDFsplat](https://splatworks.org/solutions/pdfsplat/): Open, edit, organize, convert, and present PDFs locally; full screen, timed slideshows, and WebDeck v5 export.
+- [Paws & Keys Adventure](https://splatworks.org/games/paws-and-keys-adventure/): A kitten and puppy typing adventure for ages 4–9 with twelve gentle trails.
+- [PlanSplat](https://splatworks.org/splatworks/plansplat/): Plan school assignments, exams, courses, study blocks and routines with Google Drive autoload and autosave.
+- [QRSplat Studio](https://splatworks.org/solutions/qrsplat/): Create, brand, copy, and optionally update QR codes.
+- [QuizSplat](https://splatworks.org/solutions/quiz-flashcard-studio/): Build quizzes, team activities, and printable flashcards.
+- [RubricSplat](https://splatworks.org/solutions/rubric-builder/): Create practical scoring rubrics for projects and assignments.
+- [ShowSplat](https://splatworks.org/splatworks/showsplat/): Create, search, organize, and present slides; import and export WebDeck v5.
+- [SketchSplat VR](https://splatworks.org/solutions/sketchspace-VR/): Open immersive classroom scenes and guided activities.
+- [SplatBot Studio](https://splatworks.org/solutions/splatbot-studio/): Program a virtual classroom robot with blocks or word commands.
+- [Splatball](https://splatworks.org/games/splatball/): Play a colorful paddle-rally arcade game.
+- [Squirrel Run](https://splatworks.org/games/squirrel-run-game/): Dodge traffic, collect acorns, and reach the tree hollow.
+- [Step-Splat](https://splatworks.org/solutions/step-splat/): Break large tasks into clear, bite-size steps.
+- [Story Sprint](https://splatworks.org/games/story-sprint/): Practice passages and track speed and accuracy; import your own classroom text.
+- [Story Wheel](https://splatworks.org/solutions/storywheel/): Spin combinations of creative writing prompts.
+- [Super Star Trek](https://splatworks.org/games/super-star-trek/): Command a starship in a classic quadrant strategy game.
+- [Tangram Packing](https://splatworks.org/games/tangram/): Drag and rotate blocks to fill silhouettes without overlap.
+- [Toneshifter](https://splatworks.org/solutions/toneshifter/): Rewrite text in a chosen tone while keeping its meaning.
+- [Typing Games](https://splatworks.org/games/typing-games/): Choose four separate typing adventures for children, arcade fans, and passage practice.
+- [Untangle](https://splatworks.org/games/untangle/): Move graph nodes until none of their edges cross.
+- [Vibe Check](https://splatworks.org/solutions/vibe-check/): Check the likely tone of a tricky written message.
+- [VideoSplat](https://splatworks.org/solutions/videosplat/): Edit and export video locally with named timeline markers, captions, and privacy tools.
+- [WebBingoMaker](https://splatworks.org/solutions/web-bingo-maker/): Create virtual bingo games and share a link so each participant gets a randomized card.
+- [Wheel Spinner](https://splatworks.org/solutions/wheel-spinner/): Paste a list and spin the wheel for a random pick.
+- [Word Search Maker](https://splatworks.org/solutions/wordsearch/): Generate printable word searches for vocabulary practice.
+- [Wordfall Reactor](https://splatworks.org/games/wordfall-reactor/): Connect everyday words or TEKS vocabulary on a letter-tile board against the computer.
+- [WriteSplat](https://splatworks.org/splatworks/writesplat/): Write and format classroom documents in the browser.
+
+## Guides and school setup
+
+- [SplatWorks Blog | Classroom ideas and app guides](https://splatworks.org/blog/): Classroom examples, app walkthroughs, and practical ways to use SplatWorks and the DrawSplat whiteboard.
+- [Install the district suite | SplatWorks](https://splatworks.org/docs/district-selfhost): Docker or native Quick Start, backup, recovery, and updates.
+- [Apps Script Web App URL | SplatWorks](https://splatworks.org/guides/apps-script-web-app-url): Copy Code.gs, publish /exec and connect Teacher Admin.
+- [Classroom widgets and tools | SplatWorks](https://splatworks.org/guides/classroom-widgets-tools): Timers, classroom widgets and embedded tools.
+- [Collaboration and turn-ins | SplatWorks](https://splatworks.org/guides/collaboration-turn-ins): District assignments and the separate Apps Script shared-room workflow.
+- [Apps Script Compliance Console | SplatWorks](https://splatworks.org/guides/compliance-guide): Safety, family access, age bands, use limits, retention and privacy packets.
+- [Core whiteboard tools | SplatWorks](https://splatworks.org/guides/core-whiteboard-tools): Drawing, selection, pages, layers, notes, audio and video.
+- [Diagrams, maps and word clouds | SplatWorks](https://splatworks.org/guides/diagrams-maps-word-clouds): Visual thinking and diagrams.
+- [Apps Script setup | SplatWorks](https://splatworks.org/guides/google-setup): Optional Google Drive and Sheets storage, rooms, templates and turn-ins.
+- [Graphs and picture graphs | SplatWorks](https://splatworks.org/guides/graphs-picture-graphs): Data displays and graph makers.
+- [Images, stickers and coloring | SplatWorks](https://splatworks.org/guides/images-stickers-coloring): Media, stickers and coloring activities.
+- [MySQL / MariaDB setup | SplatWorks](https://splatworks.org/guides/mysql-setup): Bundled database, native hosting, first-time administrator, district saving and classrooms.
+- [Whiteboard feature reference | SplatWorks](https://splatworks.org/guides/project-reference): Current features, storage choices and shortcuts.
+- [Saving and exporting | SplatWorks](https://splatworks.org/guides/saving-exporting): Device autosave, online boards, restore points, file backups and exports.
+- [Scratch art | SplatWorks](https://splatworks.org/guides/scratchart): Create and export scratch art.
+- [Teacher Quick Start | SplatWorks](https://splatworks.org/guides/teacher-options-quick-start): Open a board, sign in at school, and save your lesson.
+- [Templates and backgrounds | SplatWorks](https://splatworks.org/guides/templates-backgrounds): Plain white first launch, optional grids, templates and classroom prompts.
+- [Background Templates | SplatWorks](https://splatworks.org/pages/background-templates): Browse ready-to-use classroom backgrounds and activity templates.
+- [Contact and support | SplatWorks](https://splatworks.org/pages/contact): Report a problem or request implementation services.
+- [Downloads and packages | SplatWorks](https://splatworks.org/pages/download): Complete district suite and individual application downloads.
+- [Features | SplatWorks](https://splatworks.org/pages/features): Whiteboard capabilities and classroom uses.
+- [GridSplat · Spreadsheets | SplatWorks](https://splatworks.org/pages/gridsplat): Formulas, cell formatting, sorting, charts, picture graphs, templates and file interchange.
+- [ListSplat · Databases | SplatWorks](https://splatworks.org/pages/listsplat): Fields, records, forms, cards, labels, reports, search and CSV files.
+- [Free for everyone | SplatWorks](https://splatworks.org/pages/pricing): Completely free apps, district software, documentation, and support resources.
+- [Release notes | SplatWorks](https://splatworks.org/pages/release-notes): Application and package changes.
+- [ShowSplat · Presentations | SplatWorks](https://splatworks.org/pages/showsplat): Slide editing, media, speaker notes, Markdown, WebDeck, PDF, ODP and PPTX.
+- [SplatLMS | SplatWorks](https://splatworks.org/pages/splatlms): The SplatWorks Learning Management System: organize courses, enroll learners, collect assignments, assess learning and track progress. Download and self-host with PHP.
+- [SplatWorks overview | SplatWorks](https://splatworks.org/pages/splatworks): Choose an application, compare features, save work and install the suite.
+- [WriteSplat · Writing | SplatWorks](https://splatworks.org/pages/writesplat): Document formatting, readability, templates, cloze passages, citations and ODT files.
+- [Family Access Tools | SplatWorks](https://splatworks.org/parents/): Open family-facing access, privacy, and classroom connection tools.
+- [Schools & Districts · Privacy, DPA, FERPA and GDPR | SplatWorks](https://splatworks.org/schools/): One page for school privacy review, DPA/NDPA agreements, FERPA/COPPA, GDPR/UK GDPR, security, accessibility, downloads and setup.
+- [Compliance operations reference | SplatWorks](https://splatworks.org/wiki/COMPLIANCE): Apps Script endpoints, configuration and operator procedures.
+- [About the Developer | SplatWorks](https://splatworks.org/wiki/about-developer): J. M. Guhlin, classroom tools, multilingual learning, project support, and contact.
+- [BackdropSplat · Background removal | SplatWorks](https://splatworks.org/wiki/backdropsplat): Local photo cutouts, white/color background removal, comparison, and PNG/JPEG/ZIP export.
+- [Use desktop apps | SplatWorks](https://splatworks.org/wiki/desktop-apps): Choose, install, open and save with Windows, Mac or Linux apps.
+- [District classrooms and rosters | SplatWorks](https://splatworks.org/wiki/district-classrooms): CSV imports, Google school accounts, assignments, turn-ins and teacher feedback.
+- [Frequently asked questions (FAQs) | SplatWorks](https://splatworks.org/wiki/faq): Quick answers about accounts, saving, school setup, privacy, free access, and SplatWorks.
+- [For educators | SplatWorks](https://splatworks.org/wiki/for-educators): Find setup and classroom-use guidance for DrawSplat.
+- [Learning, saving, and getting help | SplatWorks](https://splatworks.org/wiki/for-parents-and-students): Start work, keep a copy, share safely, and ask the school for help.
+- [School setup and operations | SplatWorks](https://splatworks.org/wiki/for-technology-admins): Choose hosting, connect accounts, test classrooms, and protect saved work.
+- [Save to Google Drive | SplatWorks](https://splatworks.org/wiki/google-drive): App-by-app actions and file formats, authorization, reopening files, troubleshooting and district OAuth setup.
+- [GraphSplat · Equation Studio | SplatWorks](https://splatworks.org/wiki/graphsplat-equations): LaTeX, math templates, equation examples, PNG/SVG, MathML and read-aloud descriptions.
+- [SplatWorks Wiki | SplatWorks](https://splatworks.org/wiki/): Search current installation, classroom, licensing, pricing, OAuth and privacy documentation.
+- [LayoutSplat · Book templates | SplatWorks](https://splatworks.org/wiki/layoutsplat-books): Ready-to-edit fiction and nonfiction books, covers, contents, and chapters.
+- [LayoutSplat · Comic studio | SplatWorks](https://splatworks.org/wiki/layoutsplat-comic-studio): Guided storytelling, comic designs, characters, poses, and writing exercises.
+- [LayoutSplat · Ebooks and EPUB | SplatWorks](https://splatworks.org/wiki/layoutsplat-ebooks): EPUB import/export, ebook starters, metadata, heading navigation, visual editing and reading preview.
+- [LayoutSplat · Illustrated feature guide | SplatWorks](https://splatworks.org/wiki/layoutsplat-features): Twenty-two sections with production screenshots: templates, workspace, typography, imports, labels, masters, merge and print limits.
+- [LayoutSplat · Import accuracy | SplatWorks](https://splatworks.org/wiki/layoutsplat-import-accuracy): Private sample findings, source font differences, supported formats, and remaining compatibility work.
+- [LayoutSplat · Avery labels & name badges | SplatWorks](https://splatworks.org/wiki/layoutsplat-labels): All 29 Avery sheet layouts and 127 compatible product codes; physical dimensions and printer alignment.
+- [LayoutSplat · Verification and limits | SplatWorks](https://splatworks.org/wiki/layoutsplat-verification): Source EPUB round trips, composition, desktop interoperability, performance and print evidence.
+- [LayoutSplat · Publications | SplatWorks](https://splatworks.org/wiki/layoutsplat): Templates, books, comics, ebooks, Avery labels, typography, file exchange, and compatibility guides.
+- [Software licensing | SplatWorks](https://splatworks.org/wiki/licensing): AGPL, component GPL notices, content ownership, source and self-hosting.
+- [Local MariaDB development | SplatWorks](https://splatworks.org/wiki/mariadb-local): Local developer database and service configuration.
+- [Modular self-hosting | SplatWorks](https://splatworks.org/wiki/modular-selfhost): Independent apps, component bundles and static hosting.
+- [PlanSplat · Student planner | SplatWorks](https://splatworks.org/wiki/plansplat): Assignments, exams, courses, study blocks, routines, focus sessions and Google Drive autoload/autosave.
+- [Browser-only setup | SplatWorks](https://splatworks.org/wiki/setup-browser): Use the whiteboard without a server or accounts.
+- [Apps Script technical reference | SplatWorks](https://splatworks.org/wiki/setup-google-apps-script): Script properties, deployment updates and backend configuration.
+- [Advanced database hosting | SplatWorks](https://splatworks.org/wiki/setup-mysql): Separately hosted API, Railway, DigitalOcean, TLS and migrations.
+- [SplatLMS · Learning Management System | SplatWorks](https://splatworks.org/wiki/splatlms): Courses, learner accounts, assessments, progress, SplatWorks Educator and PHP installation.
+- [SplatWorks.org domain setup | SplatWorks](https://splatworks.org/wiki/splatworks-domain): Serve the same deployment on both domains and preserve access to existing browser drafts.
+- [Standalone architecture | SplatWorks](https://splatworks.org/wiki/standalone-architecture): Static application and integration boundaries.
+- [Maintaining the wiki | SplatWorks](https://splatworks.org/wiki/support-wiki-maintenance): Canonical sources, generated search index, documentation checks and publishing.
+- [Component inventory | SplatWorks](https://splatworks.org/wiki/tool-inventory): Whiteboard, SplatWorks, tools, widgets and games.
+- [Ecosystem tools, widgets and features | SplatWorks](https://splatworks.org/wiki/tools-widgets-features): Features by category: Media, Play, Create, Data, Writing, Assessment, Classroom and Organize.
+- [WriteSplat · Document editing and import | SplatWorks](https://splatworks.org/wiki/writesplat): Word/LibreOffice formatting, source numbering and spacing, local saving and current compatibility.
+
+## Saving and privacy
+
+Browser-only work needs no account. Export editable project files to keep a backup. Optional school saving, collaboration, cloud connections, and AI features have their own setup and privacy requirements; consult the linked guides and policies. School use requires the district’s deployment and privacy review.
+
+This reading guide supplements the visible website and sitemap. It does not promise search placement or AI citations.

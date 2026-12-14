@@ -22,6 +22,10 @@
         "namedConstants": []
       },
       "literalRemoteHosts": [
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org",
         "www.w3.org"
       ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
@@ -29,7 +33,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "cdd72fc5ee60085a525417e8cf9072bb076b9c59d9fb5f21eeb6f27eacfcf8ca"
+      "entrySha256": "0dc7f69bbd54c2c532167e776e6f7df8d3d3c8b03d3f77e3076e94f51cc0f40d"
     },
     {
       "id": "splatlms",
@@ -45,8 +49,10 @@
       },
       "literalRemoteHosts": [
         "docs.google.com",
-        "drawsplat.org",
         "github.com",
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
         "script.google.com",
         "splatworks.org",
         "support.google.com",
@@ -57,7 +63,7 @@
       "retention": "Public-site browser preferences follow the browser controls. LMS records and backups follow the school/operator retention policy on its separate host.",
       "rights": "/privacy/ handles origin-local browser data only. Contact the LMS operator for learner-record access, export or deletion.",
       "security": "The static product page does not run the PHP LMS. Configure HTTPS, account access, database protection and recovery on the separate LMS host.",
-      "entrySha256": "1a52d69735384382d79e808cc73888bdb0a6262e170d89cfe7abec71aae4c288"
+      "entrySha256": "1619573da7110bb9f3c8886b26d0a03c17cabb42c1f5017343626f7368cb6091"
     },
     {
       "id": "backdropsplat",
@@ -74,14 +80,18 @@
       "literalRemoteHosts": [
         "example.org",
         "github.com",
-        "huggingface.co"
+        "huggingface.co",
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org"
       ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
       "data": "User-entered content, selected files/media, settings and app-specific saved state; may contain student personal information.",
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "42499ba3f54c048b0e2212e062dacbedc249e86d51886f572df7a92f12bdf9c4"
+      "entrySha256": "8d577f87c0649b58d25911515f9a81360800bb816fe6c1ba2128405f9415d227"
     },
     {
       "id": "clipsplat",
@@ -100,6 +110,10 @@
       "literalRemoteHosts": [
         "github.com",
         "help.instagram.com",
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org",
         "unpkg.com",
         "www.instagram.com",
         "www.meta.com",
@@ -110,7 +124,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "5f46e2ef0048b716776ebe7db047c688164c1c61ed4d6392419f111d7b704a66"
+      "entrySha256": "40cbb5c9f829690676ebd865f5b715d1aa57f2a6da3ef22da30b364a5c28aad8"
     },
     {
       "id": "whiteboard",
@@ -128,6 +142,10 @@
         "127.0.0.1:",
         "accounts.google.com",
         "localhost:",
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org",
         "www.w3.org"
       ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
@@ -135,7 +153,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "3e5529f6224ab64721adb24a13d8fb2d0fb88f36c36d40318186156a306912fa"
+      "entrySha256": "76874c81ddd8f8e553b640759ae14c506ba103c000781def4876fd8b0cfb31f9"
     },
     {
       "id": "gridsplat",
@@ -154,12 +172,16 @@
         "drive.google.com",
         "en.wikipedia.org",
         "github.com",
+        "mguhlin.org",
+        "nepantlainnovation.com",
         "purl.org",
         "react.dev",
         "rolldown.rs",
         "sap.github.io",
+        "schema.org",
         "schemas.microsoft.com",
         "schemas.openxmlformats.org",
+        "splatworks.org",
         "stuk.github.io",
         "www.googleapis.com",
         "www.w3.org"
@@ -169,7 +191,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "fe6f953369f9ae174ea90e789af597184a105bb7a83b50d4a7e3e367e6259676"
+      "entrySha256": "943cf2fcf7efbf9bc93774a814b3eea31c55ef7798864dd6a7d618c2a4d325ca"
     },
     {
       "id": "showsplat",
@@ -199,8 +221,12 @@
         "fonts.gstatic.com",
         "github.com",
         "mguhlin.github.io",
+        "mguhlin.org",
+        "nepantlainnovation.com",
         "raw.githubusercontent.com",
+        "schema.org",
         "schemas.openxmlformats.org",
+        "splatworks.org",
         "www.w3.org",
         "www.youtube-nocookie.com"
       ],
@@ -209,7 +235,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "515da8d4288b9a4ac25965f1fbb1067c35ae0c1f64e677bd7165bc37037936b4"
+      "entrySha256": "118658a3304720abc1d4365021027a1745a8e4b15d2c8c5034b923508773c957"
     },
     {
       "id": "writesplat",
@@ -228,11 +254,15 @@
         "answers.microsoft.com",
         "drive.google.com",
         "example.org",
+        "mguhlin.org",
+        "nepantlainnovation.com",
         "prosemirror.net",
         "purl.org",
         "rolldown.rs",
+        "schema.org",
         "schemas.microsoft.com",
         "schemas.openxmlformats.org",
+        "splatworks.org",
         "stuk.github.io",
         "www.googleapis.com",
         "www.w3.org"
@@ -242,7 +272,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "5b435f2ee52af27a070adf3acfa63ac5248976dd32f344f39180bfe58aeab0e3"
+      "entrySha256": "fc5348049dbebd2d1a57002d1c62d8f6a550553aebf8d5adb01373a490d8fc25"
     },
     {
       "id": "layoutsplat",
@@ -262,13 +292,17 @@
         "en.wikipedia.org",
         "epub.invalid",
         "github.com",
+        "mguhlin.org",
+        "nepantlainnovation.com",
         "ns.adobe.com",
         "prosemirror.net",
         "purl.org",
         "sap.github.io",
+        "schema.org",
         "schemas.openxmlformats.org",
         "selfpublishing.com",
         "sheetjs.com",
+        "splatworks.org",
         "thegoodocs.com",
         "unpkg.com",
         "www.apache.org",
@@ -283,7 +317,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "af6e56d19817d08bec3ecbeaa690e6bb2c215ad1c55ba88718af63673e5b349c"
+      "entrySha256": "85df2ef327f9a0f8666732865bc827a2f9476471002ee0e262feb8c73a5cd8c0"
     },
     {
       "id": "plansplat",
@@ -304,6 +338,9 @@
       "literalRemoteHosts": [
         "calendar.google.com",
         "drive.google.com",
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
         "splatworks.org",
         "www.googleapis.com"
       ],
@@ -312,7 +349,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "4dfaa73a034c4210e108148e5e91fc33a71c05c5d9ce2e93a3a1fde72efceded"
+      "entrySha256": "698c390c3ee6894d22d773b33883ca1a3356c5fbb44baa9811f6287fc6a3ebbc"
     },
     {
       "id": "listsplat",
@@ -329,6 +366,10 @@
       "literalRemoteHosts": [
         "accounts.google.com",
         "drive.google.com",
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org",
         "www.googleapis.com"
       ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
@@ -336,7 +377,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "389b09b545635bf8ae7a4f27edae773e21c4a8a8c2c3e59a8fccb39b7095d774"
+      "entrySha256": "56bcaa67650f42896c57ab4e1f6640e7c65f16555c4a3a9c453dc8abc5044f86"
     },
     {
       "id": "animated-gif",
@@ -351,6 +392,10 @@
         "namedConstants": []
       },
       "literalRemoteHosts": [
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org",
         "www.w3.org"
       ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
@@ -358,7 +403,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "9dc218f397405f520057bbd9c11acfe40f04254ccd82d392d6860d68512a8c21"
+      "entrySha256": "d802f913628219f0783dd5a580dcf9ce17b7e21fb74727fd2b3205160e6dc004"
     },
     {
       "id": "audiosplat",
@@ -384,13 +429,17 @@
         "github.com",
         "huggingface.co",
         "kenney.nl",
+        "mguhlin.org",
         "mixkit.co",
+        "nepantlainnovation.com",
         "opengameart.org",
         "pixabay.com",
         "rolldown.rs",
+        "schema.org",
         "sonniss.com",
         "sound-effects.bbcrewind.co.uk",
         "soundbible.com",
+        "splatworks.org",
         "tabletopaudio.com",
         "web.dev",
         "www.apache.org",
@@ -407,7 +456,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "c8f90e40922cdb4dcc359d2e5181279a2dc928b5d09a20b3634a7b32a7f9bfd6"
+      "entrySha256": "81eccfcf87ce2a50c79ac99d8986f087aeef90766be6f7b320a8225289af5c85"
     },
     {
       "id": "big-link",
@@ -422,6 +471,10 @@
         "namedConstants": []
       },
       "literalRemoteHosts": [
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org",
         "www.w3.org"
       ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
@@ -429,7 +482,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "f91fe9d23fc60831bd40e60be8628d53ecf63b9449e7e82651ab13031f922199"
+      "entrySha256": "f8595d5ffb7188f3b3fda3e30ba0c02de065842c0b1cf0222df5320158036408"
     },
     {
       "id": "bingo-caller",
@@ -443,13 +496,18 @@
         "literalKeys": [],
         "namedConstants": []
       },
-      "literalRemoteHosts": [],
+      "literalRemoteHosts": [
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org"
+      ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
       "data": "User-entered content, selected files/media, settings and app-specific saved state; may contain student personal information.",
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "8f7e4b1f54eb256a448d28d0779301320bd62f289503dbffd392951a10166f41"
+      "entrySha256": "420f3ab4ffcb7102d5585e3082b0c0c9b7dd44c80bbf63a629b73e25e9bd87fe"
     },
     {
       "id": "bingo-cards",
@@ -463,13 +521,18 @@
         "literalKeys": [],
         "namedConstants": []
       },
-      "literalRemoteHosts": [],
+      "literalRemoteHosts": [
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org"
+      ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
       "data": "User-entered content, selected files/media, settings and app-specific saved state; may contain student personal information.",
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "1383f4587218c4007e865af0b12b16b67d0d6450bfa68ac6beff68f369cde90e"
+      "entrySha256": "cfd2ef34c6d4038eb735bdf6135134e094f122c6da02fb3e6881f315f40fc859"
     },
     {
       "id": "ibingo",
@@ -485,6 +548,9 @@
       },
       "literalRemoteHosts": [
         "mglearn.github.io",
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
         "splatworks.org",
         "yoursite.github.io"
       ],
@@ -493,7 +559,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "7261b34b79f1958fb827008c8e3899cbd02aba13ebb3f3db0e9964bdc9b6306e"
+      "entrySha256": "24a264f42ea8baee8b848a53732a9b61549d2421f50b8a9c71e05d3867cb0098"
     },
     {
       "id": "brain-sort",
@@ -514,14 +580,18 @@
       },
       "literalRemoteHosts": [
         "api.anthropic.com",
-        "api.openai.com"
+        "api.openai.com",
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org"
       ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
       "data": "User-entered content, selected files/media, settings and app-specific saved state; may contain student personal information.",
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "026f1bfcc545303cd0ea84bf44ddbad9689e99ba8f40decdaf51ae2ef79f6cff"
+      "entrySha256": "341c5e8bc0f176c8ad21612eb8937e4a632a3229e50ef8e6b529944064602b54"
     },
     {
       "id": "ciphersplat",
@@ -536,14 +606,18 @@
         "namedConstants": []
       },
       "literalRemoteHosts": [
-        "127.0.0.1:4186"
+        "127.0.0.1:4186",
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org"
       ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
       "data": "User-entered content, selected files/media, settings and app-specific saved state; may contain student personal information.",
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "37199a40f4d2276a3e6ede84171e0ddbdc24cf796492fb187deb779d40a15e85"
+      "entrySha256": "cd74aeea9a16c3192fa38f17f76818be35411891eaa2049eeef66fa0811dd1c3"
     },
     {
       "id": "clock-wizard",
@@ -564,14 +638,18 @@
       },
       "literalRemoteHosts": [
         "api.anthropic.com",
-        "api.openai.com"
+        "api.openai.com",
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org"
       ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
       "data": "User-entered content, selected files/media, settings and app-specific saved state; may contain student personal information.",
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "7995dfe376006402f000a17ba02686ef4090c7aaf87c8456a9d11719d7a0b9e8"
+      "entrySha256": "757fd9543d431e336e7309c82481e6ddc023fb69cbd37fdb350ec43e0b1a3d16"
     },
     {
       "id": "coin-flipper",
@@ -588,6 +666,10 @@
         "namedConstants": []
       },
       "literalRemoteHosts": [
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org",
         "www.w3.org"
       ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
@@ -595,7 +677,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "610a6f34921b5ab6d42e6736348758763ad29d2b72b0987593a7a6ddcae9fc6b"
+      "entrySha256": "08e8f1bf8576e83e97f23be4df5eed62c466ec03fdf425f490d56e05e7dc2b6c"
     },
     {
       "id": "coloring-book",
@@ -610,6 +692,10 @@
         "namedConstants": []
       },
       "literalRemoteHosts": [
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org",
         "www.w3.org"
       ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
@@ -617,7 +703,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "c3b78312c7a16e5a6d0c108532cde949c63a8184e8e238e84e94cb9d5def53da"
+      "entrySha256": "1ba47656ce57366eecdcf7f0157256e67617bdcdd3c1166715bebd3a3a0f080f"
     },
     {
       "id": "concept-map",
@@ -633,6 +719,10 @@
       },
       "literalRemoteHosts": [
         "drawsplat.org",
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org",
         "www.w3.org"
       ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
@@ -640,7 +730,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "66d142140b488b25ba03e133bae8e57dc733d0bd3d04881b00e3f0a73c02a294"
+      "entrySha256": "b3dd1b5ed70b5e7ec1735f611937da544791636591ff836d12e1a0e017886ed1"
     },
     {
       "id": "dice",
@@ -654,13 +744,18 @@
         "literalKeys": [],
         "namedConstants": []
       },
-      "literalRemoteHosts": [],
+      "literalRemoteHosts": [
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org"
+      ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
       "data": "User-entered content, selected files/media, settings and app-specific saved state; may contain student personal information.",
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "9694ae4f5386f44327ce45b16b7df52a37b86fe0f84f2c4b78abbaa3ab306af8"
+      "entrySha256": "46112751ea651a92eb4bc295b00768c13d053357df6c3717f36118e9ebd96eaa"
     },
     {
       "id": "dicebreakers",
@@ -682,6 +777,10 @@
         "content.dropboxapi.com",
         "graph.microsoft.com",
         "login.microsoftonline.com",
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org",
         "www.dropbox.com",
         "www.googleapis.com",
         "www.w3.org"
@@ -691,7 +790,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "0a094986020f4a47da72411d09d092ca4bffcb16d8d431b0a5d01cb2016b64c1"
+      "entrySha256": "2bb4ccc40ba6af533c13c7bfe85930055764689e8294fb7f587ead765e3f23a1"
     },
     {
       "id": "dots-boxes",
@@ -706,6 +805,10 @@
         "namedConstants": []
       },
       "literalRemoteHosts": [
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org",
         "www.w3.org"
       ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
@@ -713,7 +816,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "c70a52e895ee0ff41bf97d3744124292d57392fb4848f2cef053ab915eb279f4"
+      "entrySha256": "7053ab32e2597a0f790018aa1204aff682c552905a49aaeede9a3bc5b714653f"
     },
     {
       "id": "draw-sketch",
@@ -727,13 +830,18 @@
         "literalKeys": [],
         "namedConstants": []
       },
-      "literalRemoteHosts": [],
+      "literalRemoteHosts": [
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org"
+      ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
       "data": "User-entered content, selected files/media, settings and app-specific saved state; may contain student personal information.",
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "4395c523aaa72c9313aaadcdce6086a931a4a4260d86247588618963b8a4e26c"
+      "entrySha256": "524cb9ee124bfecef72429047f8169671cabeee5bd60502bb0ea273b753d43a8"
     },
     {
       "id": "fortune-wheel",
@@ -747,13 +855,18 @@
         "literalKeys": [],
         "namedConstants": []
       },
-      "literalRemoteHosts": [],
+      "literalRemoteHosts": [
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org"
+      ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
       "data": "User-entered content, selected files/media, settings and app-specific saved state; may contain student personal information.",
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "2b6b56c0c96e8fc0754a22486ebd33aad63d656a38b161da1e43a35d65d33e82"
+      "entrySha256": "05d899cd037c8b88ced45b95812aafaf47ec621215b962796689fc8d099f3a8e"
     },
     {
       "id": "graphsplat",
@@ -768,6 +881,10 @@
         "namedConstants": []
       },
       "literalRemoteHosts": [
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org",
         "tea.texas.gov",
         "www.w3.org"
       ],
@@ -776,7 +893,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "71a7788a98be7e7446ced8484e1f549c88cd9cfd41fce725053cb869273e28a9"
+      "entrySha256": "3cf4f556fe97ce5303ad29f7a8c8347dfcc20dd6f6167a9e410d18c156c74138"
     },
     {
       "id": "markdown-studio",
@@ -798,8 +915,12 @@
       "literalRemoteHosts": [
         "example.com",
         "mguhlin.github.io",
+        "mguhlin.org",
+        "nepantlainnovation.com",
         "purl.org",
+        "schema.org",
         "schemas.openxmlformats.org",
+        "splatworks.org",
         "www.w3.org"
       ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
@@ -807,7 +928,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "793a6244ac7d93c97670c9fd0111e31fe00aff537fa88e90b94e640d33fa0d5d"
+      "entrySha256": "51b03ed798d21216a55a5aa692436f711f850c23410477ce71c89402eb9148e7"
     },
     {
       "id": "mediasplat",
@@ -830,8 +951,12 @@
         "gist.github.com",
         "github.com",
         "huggingface.co",
+        "mguhlin.org",
+        "nepantlainnovation.com",
         "react.dev",
         "rolldown.rs",
+        "schema.org",
+        "splatworks.org",
         "unpkg.com",
         "web.dev",
         "www.apache.org",
@@ -843,7 +968,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "691be5ea4a96f599ee9be83d90338ba18b24f483169a751c839894bdc0786353"
+      "entrySha256": "ab68858b907b5a3aa48db3c84219ce36ab15f909776cef0c968d5b18894e0b38"
     },
     {
       "id": "meme-puzzle",
@@ -864,14 +989,18 @@
       },
       "literalRemoteHosts": [
         "commons.wikimedia.org",
-        "schemas.openxmlformats.org"
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "schemas.openxmlformats.org",
+        "splatworks.org"
       ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
       "data": "User-entered content, selected files/media, settings and app-specific saved state; may contain student personal information.",
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "890ae3c34b0a1f062a9c140ab76aa5d418528c4889ffb768653c1fa54216dd8d"
+      "entrySha256": "07d0647404dd66be8f2e7efd5ae6bbffb439193b8adcc2999e9f496cea253818"
     },
     {
       "id": "memesplat",
@@ -885,13 +1014,18 @@
         "literalKeys": [],
         "namedConstants": []
       },
-      "literalRemoteHosts": [],
+      "literalRemoteHosts": [
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org"
+      ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
       "data": "User-entered content, selected files/media, settings and app-specific saved state; may contain student personal information.",
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "d6f9f07e640a4300b889350a177d74f52bd6cb8132a296d4b1cfddfe4de5fd0e"
+      "entrySha256": "f6f3732be23770a29a850b8cd4932be63499ff0c3390096738443dd92fe79bf7"
     },
     {
       "id": "mermaid",
@@ -911,6 +1045,10 @@
         ]
       },
       "literalRemoteHosts": [
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org",
         "www.w3.org"
       ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
@@ -918,7 +1056,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "75ae67252458728b9c3936bf8b7af01520ff01204a5d1be67be7cbed23ca1906"
+      "entrySha256": "91ec2efe185a0d3c006e89217cfdc544eacac0f47a58bd91a2cc6db898c70360"
     },
     {
       "id": "pdfsplat",
@@ -944,9 +1082,12 @@
         "drive.google.com",
         "helpx.adobe.com",
         "mguhlin.github.io",
+        "mguhlin.org",
+        "nepantlainnovation.com",
         "purl.org",
         "schema.org",
         "schemas.openxmlformats.org",
+        "splatworks.org",
         "www.daisy.org",
         "www.googleapis.com",
         "www.idpf.org",
@@ -957,7 +1098,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "9cb10708cc8428b7a7d716ce4515d0334b90680dfbd584dfbca73199e77605c6"
+      "entrySha256": "51b4a25c4d94bbbb9e348508788e980a5e48f78a236addf3a2fd4bfb92cf98cf"
     },
     {
       "id": "qrsplat",
@@ -983,8 +1124,12 @@
       "literalRemoteHosts": [
         "drawsplat.org",
         "example.org",
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
         "script.google.com",
         "script.googleusercontent.com",
+        "splatworks.org",
         "www.w3.org"
       ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
@@ -992,7 +1137,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "3c592e11566f86587313c398e4afc02524cd6bc17baa0aa8e47700e526903d13"
+      "entrySha256": "638bc6121aec9913ba512239bc2a6b1a1f7967c2b278c4a0038ea18a1ee4b6ac"
     },
     {
       "id": "quiz-flashcards",
@@ -1009,14 +1154,18 @@
         "namedConstants": []
       },
       "literalRemoteHosts": [
-        "schemas.openxmlformats.org"
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "schemas.openxmlformats.org",
+        "splatworks.org"
       ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
       "data": "User-entered content, selected files/media, settings and app-specific saved state; may contain student personal information.",
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "c13fa79e65a53228fc21212e37d2e30769cab29693a5e8732f52427fae7c23c0"
+      "entrySha256": "761c147fa8c6df7b882797c323024f9d3ba08da100e2321e302a1a1e2a6729fb"
     },
     {
       "id": "rubric-builder",
@@ -1030,13 +1179,18 @@
         "literalKeys": [],
         "namedConstants": []
       },
-      "literalRemoteHosts": [],
+      "literalRemoteHosts": [
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org"
+      ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
       "data": "User-entered content, selected files/media, settings and app-specific saved state; may contain student personal information.",
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "961be12c1b27be09599d496ed018d22578ca7bbae214cd750693ed2a00b85ef0"
+      "entrySha256": "ca0c314568c675a817353d85718e11f9f30007fb21310f11c9b77916a9fa7de5"
     },
     {
       "id": "sketchspace-vr",
@@ -1052,6 +1206,10 @@
       },
       "literalRemoteHosts": [
         "blog.tcea.org",
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org",
         "tinkersphere.com",
         "www.aliexpress.us",
         "www.amazon.com",
@@ -1064,7 +1222,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "4de93b78aa3e98a3ecf719f294157d6789699b14a2e9bc269bc154ae39f988f3"
+      "entrySha256": "2542b39469a3ea086a173306609727e310631b2e9f3c4149322765a08631bd7d"
     },
     {
       "id": "splatbot",
@@ -1087,13 +1245,18 @@
           }
         ]
       },
-      "literalRemoteHosts": [],
+      "literalRemoteHosts": [
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org"
+      ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
       "data": "User-entered content, selected files/media, settings and app-specific saved state; may contain student personal information.",
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "afd934b104b90b4edd995a484867c8b3ac17400ae0efa93705bdf2e4bafebbc1"
+      "entrySha256": "56ad417d378e9795ff79274bb3c63d248efe5c0e6ff2ad8a1ce058d10c8f77ac"
     },
     {
       "id": "splatimage",
@@ -1110,14 +1273,18 @@
         "namedConstants": []
       },
       "literalRemoteHosts": [
-        "example.org"
+        "example.org",
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org"
       ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
       "data": "User-entered content, selected files/media, settings and app-specific saved state; may contain student personal information.",
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "1eec3d2a7968eecd35aea463897cc97acbc52126fc46d686febdc997d34cb690"
+      "entrySha256": "cb1621fb0b0fca937de8695d0dd6f49b814410c6c89c154626de2125ff2fd725"
     },
     {
       "id": "step-splat",
@@ -1138,14 +1305,18 @@
       },
       "literalRemoteHosts": [
         "api.anthropic.com",
-        "api.openai.com"
+        "api.openai.com",
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org"
       ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
       "data": "User-entered content, selected files/media, settings and app-specific saved state; may contain student personal information.",
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "f97054581d2cc24180297077211d4190020a7b2714fb7bd145b4422b1cb2e6a3"
+      "entrySha256": "900c95b7716c06e804c59557e09b4ee60fa798bc1ddb83c356e4674dba107cc8"
     },
     {
       "id": "story-wheel",
@@ -1159,13 +1330,18 @@
         "literalKeys": [],
         "namedConstants": []
       },
-      "literalRemoteHosts": [],
+      "literalRemoteHosts": [
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org"
+      ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
       "data": "User-entered content, selected files/media, settings and app-specific saved state; may contain student personal information.",
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "6392db249a4a9c17b36b112667cd0c2bf24396c85009171cae4d03d97b4d3819"
+      "entrySha256": "5de9686937878ef49b6616bc6a68b581c28a432ad6504cab486956a686ea8704"
     },
     {
       "id": "toneshifter",
@@ -1186,14 +1362,18 @@
       },
       "literalRemoteHosts": [
         "api.anthropic.com",
-        "api.openai.com"
+        "api.openai.com",
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org"
       ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
       "data": "User-entered content, selected files/media, settings and app-specific saved state; may contain student personal information.",
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "8c35b4d9294edcba759499b6c0dbbae36e5bb1513149a5a7dc5dcfaba044245a"
+      "entrySha256": "a2a53a96f4858db06ef5a9790ad515c2f79bc94471d03aa89d671c81c3db51cf"
     },
     {
       "id": "vibe-check",
@@ -1214,14 +1394,18 @@
       },
       "literalRemoteHosts": [
         "api.anthropic.com",
-        "api.openai.com"
+        "api.openai.com",
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org"
       ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
       "data": "User-entered content, selected files/media, settings and app-specific saved state; may contain student personal information.",
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "b5ed78889423010ccc93a1ca736ec29ca1136e7d1c238cbaa233eddd9ed7bacf"
+      "entrySha256": "37f12173a39e3fbb4c1aa626558ec67f53687df120066d78c6cf19170917abbe"
     },
     {
       "id": "videosplat",
@@ -1247,11 +1431,15 @@
         "github.com",
         "huggingface.co",
         "kripken.github.io",
+        "mguhlin.org",
+        "nepantlainnovation.com",
         "odml.pa.googleapis.com",
         "pubs.opengroup.org",
         "react.dev",
         "rolldown.rs",
+        "schema.org",
         "server.com:4324:12",
+        "splatworks.org",
         "tools.ietf.org",
         "unicode.org",
         "unpkg.com",
@@ -1269,7 +1457,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "df44f1c40ece958f742cad05895ce7c4064b1ff091dcb0c1dc898a50c501ebe2"
+      "entrySha256": "0c27cdd778bd02d13b23c57463df075ae6cfe3d52135ce05cfcca68a39e135bd"
     },
     {
       "id": "wheel-spinner",
@@ -1283,13 +1471,18 @@
         "literalKeys": [],
         "namedConstants": []
       },
-      "literalRemoteHosts": [],
+      "literalRemoteHosts": [
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org"
+      ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
       "data": "User-entered content, selected files/media, settings and app-specific saved state; may contain student personal information.",
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "365cd8c3a7d22ffbb82691d29e17be3158a4a93ad74c624f2a0caf71a0778665"
+      "entrySha256": "ec7007ee72c8e30702df4858aa51a37bca631098b946ea4c31385e50d0dba0f7"
     },
     {
       "id": "wordsearch",
@@ -1303,13 +1496,18 @@
         "literalKeys": [],
         "namedConstants": []
       },
-      "literalRemoteHosts": [],
+      "literalRemoteHosts": [
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org"
+      ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
       "data": "User-entered content, selected files/media, settings and app-specific saved state; may contain student personal information.",
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "7309c1ec68a5fcb2546669c10564d48537b1783145fba9f04c1a772a77e868ab"
+      "entrySha256": "8e8ea7de5b2cf767a889d8ae51349f222f0daf7e6396790323c9c957be66d663"
     },
     {
       "id": "castles",
@@ -1323,13 +1521,18 @@
         "literalKeys": [],
         "namedConstants": []
       },
-      "literalRemoteHosts": [],
+      "literalRemoteHosts": [
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org"
+      ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
       "data": "User-entered content, selected files/media, settings and app-specific saved state; may contain student personal information.",
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "044f27d179620ad4d7f60e8d7df3be9ceadfc37b63f7127a67683644c6c2c285"
+      "entrySha256": "772ba95a8a72b9c81983aec381d4e37a715a9bb8dafe27cda8ed566f1c1e8bdc"
     },
     {
       "id": "flood-fill",
@@ -1343,13 +1546,18 @@
         "literalKeys": [],
         "namedConstants": []
       },
-      "literalRemoteHosts": [],
+      "literalRemoteHosts": [
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org"
+      ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
       "data": "User-entered content, selected files/media, settings and app-specific saved state; may contain student personal information.",
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "0e2e92fff81e6146bd22bd1983e94d86a5f3e9e122dba13011858afbab4394ee"
+      "entrySha256": "0c57e8f1dd0e7354337b430ac69b4773d6dae17bfea7042e7df32a9bde5ba41b"
     },
     {
       "id": "flow-free",
@@ -1368,13 +1576,18 @@
           }
         ]
       },
-      "literalRemoteHosts": [],
+      "literalRemoteHosts": [
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org"
+      ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
       "data": "User-entered content, selected files/media, settings and app-specific saved state; may contain student personal information.",
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "1533d16a527212286fc662f94ee640c59852ef47357f35cf3c492720aa569c1a"
+      "entrySha256": "19a5963af997ca698b1cdf3ca1d12e847fc430a6528fef4cb314fed2094bd13b"
     },
     {
       "id": "fun-quiz",
@@ -1390,7 +1603,11 @@
       },
       "literalRemoteHosts": [
         "fonts.googleapis.com",
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
         "script.google.com",
+        "splatworks.org",
         "www.w3.org"
       ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
@@ -1398,7 +1615,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "e290c228eb47047fe2f8085c407e307ec6119cab72c7a1793164ec5495bb4656"
+      "entrySha256": "2d01e2b3233301c0987298a1cc8877e98a8cd3c223bf9a4eafa22bb4028b895e"
     },
     {
       "id": "gilasplat",
@@ -1415,13 +1632,18 @@
         ],
         "namedConstants": []
       },
-      "literalRemoteHosts": [],
+      "literalRemoteHosts": [
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org"
+      ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
       "data": "User-entered content, selected files/media, settings and app-specific saved state; may contain student personal information.",
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "89d175e02395e5183aaddbcf16f795fe3fa115673ff4a735b76460f417232594"
+      "entrySha256": "3b62bd951865810873af4abd64369c55a71a108c8041e287b91678cd43dd93e5"
     },
     {
       "id": "lights-out",
@@ -1435,13 +1657,18 @@
         "literalKeys": [],
         "namedConstants": []
       },
-      "literalRemoteHosts": [],
+      "literalRemoteHosts": [
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org"
+      ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
       "data": "User-entered content, selected files/media, settings and app-specific saved state; may contain student personal information.",
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "261af9ccfe92209549d02100aff47753b5257975c6dea3b633dc68cdde8799a7"
+      "entrySha256": "e322d1de7d58f0d4be9767a31fb3e1c8d957b9d880990b81244409ebab8ca998"
     },
     {
       "id": "splatball",
@@ -1455,13 +1682,18 @@
         "literalKeys": [],
         "namedConstants": []
       },
-      "literalRemoteHosts": [],
+      "literalRemoteHosts": [
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org"
+      ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
       "data": "User-entered content, selected files/media, settings and app-specific saved state; may contain student personal information.",
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "13e5df4ba003b0887a04c9387d33289b14a210efd112c4ecd382b0e65cfc6326"
+      "entrySha256": "f8791e740ec418d220c74201fb244c0006d4cc0e20bc45de131764ff0e040010"
     },
     {
       "id": "squirrel-run",
@@ -1484,13 +1716,18 @@
           }
         ]
       },
-      "literalRemoteHosts": [],
+      "literalRemoteHosts": [
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org"
+      ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
       "data": "User-entered content, selected files/media, settings and app-specific saved state; may contain student personal information.",
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "23462d9173c7bb67abfff0dac3c2b9f4baa1185bfc8929a8900d0843922d1198"
+      "entrySha256": "ef1618ecafd04ff5287eb528791b8a61c274c5a9857a61f531e2af55a875af1d"
     },
     {
       "id": "star-trek",
@@ -1504,13 +1741,18 @@
         "literalKeys": [],
         "namedConstants": []
       },
-      "literalRemoteHosts": [],
+      "literalRemoteHosts": [
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org"
+      ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
       "data": "User-entered content, selected files/media, settings and app-specific saved state; may contain student personal information.",
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "59a28619e32067c8731910c93254ebc1e2bbfa3ab6787b3eb6379ecdc708a3e8"
+      "entrySha256": "9c670196d67bda3dafb401516c78f946f384ab502042dbf1955e0173f0a90460"
     },
     {
       "id": "tangram",
@@ -1524,13 +1766,18 @@
         "literalKeys": [],
         "namedConstants": []
       },
-      "literalRemoteHosts": [],
+      "literalRemoteHosts": [
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org"
+      ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
       "data": "User-entered content, selected files/media, settings and app-specific saved state; may contain student personal information.",
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "e0038aedbdf7f03b8a9d6e004acf220cdab70ffc581548162f937f5028fd70d2"
+      "entrySha256": "6540447bc3e98aa89a1942083cb736895702246daf954198b2441cceefcfcd4e"
     },
     {
       "id": "typing-games",
@@ -1550,6 +1797,10 @@
         ]
       },
       "literalRemoteHosts": [
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org",
         "tea.texas.gov"
       ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
@@ -1557,7 +1808,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "132f4f0fde7fea7551145ad408f07d531cd5c61d3d3fb0d83ea7373519603b4e"
+      "entrySha256": "e5fb1ad599f2851bbacdef82c1a9abdc50c6f3426b1ec4896741a2e84c47d0d3"
     },
     {
       "id": "paws-and-keys",
@@ -1572,14 +1823,17 @@
         "namedConstants": []
       },
       "literalRemoteHosts": [
-        "drawsplat.org"
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org"
       ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
       "data": "User-entered content, selected files/media, settings and app-specific saved state; may contain student personal information.",
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "7b10c80d264c1bf6795295b9bbe95a175660179312e893640dde4a1e98d00b4f"
+      "entrySha256": "f20321a79f2b9ae741c3e7c21b96cdb847a9dc66b55ef8f3d8e8093f617b1a6a"
     },
     {
       "id": "road-rally",
@@ -1594,14 +1848,17 @@
         "namedConstants": []
       },
       "literalRemoteHosts": [
-        "drawsplat.org"
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org"
       ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
       "data": "User-entered content, selected files/media, settings and app-specific saved state; may contain student personal information.",
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "8f19f246038684ea71564dc5d7638c78401a9900d91f88be3d45b5157637cde3"
+      "entrySha256": "2e615d49aad111c872e372ff1815d87295fc943a448435d11a4eec1f9693265b"
     },
     {
       "id": "block-zap",
@@ -1618,14 +1875,17 @@
         "namedConstants": []
       },
       "literalRemoteHosts": [
-        "drawsplat.org"
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org"
       ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
       "data": "User-entered content, selected files/media, settings and app-specific saved state; may contain student personal information.",
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "3d81cba9400d1edc16846de6016e68d2a1fa8ab4bfbcb4b5a94f04c43531a925"
+      "entrySha256": "4f829da754cffd81f298a094390f5c71f49626fd63a674b0f66ca0e8129378d5"
     },
     {
       "id": "passage-coach",
@@ -1640,14 +1900,17 @@
         "namedConstants": []
       },
       "literalRemoteHosts": [
-        "drawsplat.org"
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org"
       ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
       "data": "User-entered content, selected files/media, settings and app-specific saved state; may contain student personal information.",
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "0e857ed6de6db2e8f7e7bdb916ae3c894b44c173fba8cd663839d765537b7183"
+      "entrySha256": "5598574c2d837714647622bad995db007adf97201d082cad1dea546024a7373b"
     },
     {
       "id": "untangle",
@@ -1661,13 +1924,18 @@
         "literalKeys": [],
         "namedConstants": []
       },
-      "literalRemoteHosts": [],
+      "literalRemoteHosts": [
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
+        "splatworks.org"
+      ],
       "remoteHostCaveat": "Static references include help links and dormant code, not proof of requests. Dynamic user URLs are not enumerable; review enabled connections.",
       "data": "User-entered content, selected files/media, settings and app-specific saved state; may contain student personal information.",
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "5e88228b8731b8da4891a1988cd7d32897ff4302c3f84f3e33b347ec3294a5b0"
+      "entrySha256": "009928512269e1e0ca4f6e7c5c0340f2da100cac6b7436634c35c64bd09151ac"
     },
     {
       "id": "teacher-admin",
@@ -1709,9 +1977,12 @@
         "namedConstants": []
       },
       "literalRemoteHosts": [
-        "drawsplat.org",
         "github.com",
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
         "script.google.com",
+        "splatworks.org",
         "support.google.com",
         "translate.google.com"
       ],
@@ -1720,7 +1991,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "ce61de3a33808175090ca0fa6194bd9519043c59b1286a41ae18679dc2898f37"
+      "entrySha256": "8e23192cda0b8e922b6ffc4093fbf5ceea0a8f3ed1d7b997be6ecf93733c78b6"
     },
     {
       "id": "templates",
@@ -1736,8 +2007,10 @@
       },
       "literalRemoteHosts": [
         "docs.google.com",
-        "drawsplat.org",
         "github.com",
+        "mguhlin.org",
+        "nepantlainnovation.com",
+        "schema.org",
         "script.google.com",
         "splatworks.org",
         "support.google.com",
@@ -1748,7 +2021,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "05b878fa2dd2a716af7960cbe450e52a8faeee034a7eca5a3eaa257dbf3cbacf"
+      "entrySha256": "2e894006cc6680413e0306f8f8da162d20ff04fb7424effa6b34656c542b4012"
     },
     {
       "id": "guides",
@@ -1786,8 +2059,10 @@
         "localhost:8787.",
         "localhost:PORT",
         "mguhlin.org",
+        "nepantlainnovation.com",
         "openai.com",
         "privacy.anthropic.com",
+        "schema.org",
         "script.google.com",
         "selfpublishing.com",
         "sigil-ebook.com",
@@ -1816,7 +2091,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "e5124862ef86d073d1418dd429674a95ea5d520081fb3a17f8948fcf15dc42e8"
+      "entrySha256": "5ba836ca32bd832914456ec1d32bf38979736da9752a91d3a611d779904edff2"
     },
     {
       "id": "support",
@@ -1854,8 +2129,10 @@
         "localhost:8787.",
         "localhost:PORT",
         "mguhlin.org",
+        "nepantlainnovation.com",
         "openai.com",
         "privacy.anthropic.com",
+        "schema.org",
         "script.google.com",
         "selfpublishing.com",
         "sigil-ebook.com",
@@ -1884,7 +2161,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "41d23bcfb1ec0339d21950043a7cd6bc678c4fcee6bcc8d3c0fcd85d8b503722"
+      "entrySha256": "1f9425142dcf08c10a18d7a5c2a0ac1e393cd9b8786217c17e70137fa71d7fa2"
     }
   ]
 }

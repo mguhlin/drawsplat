@@ -1,0 +1,10 @@
+# Public apps and documentation may be indexed, including by AI search.
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /server/
+Disallow: /functions/
+Disallow: /api/
+Disallow: /tests/
+Disallow: /test-results/
+Sitemap: https://splatworks.org/sitemap.xml
