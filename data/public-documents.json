@@ -21,9 +21,11 @@
   "docs/release-notes/RELEASE_NOTES_v3.1.47.md",
   "docs/release-notes/RELEASE_NOTES_v3.1.48.md",
   "docs/release-notes/RELEASE_NOTES_v3.1.49.md",
+  "docs/release-notes/RELEASE_NOTES_v3.1.53.md",
   "docs/setup-google-apps-script.md",
   "docs/setup-mysql.md",
   "docs/splatworks-artwork.md",
   "docs/standalone-architecture.md",
-  "docs/typing-games.md"
+  "docs/typing-games.md",
+  "downloads/drawsplat-starter.sql"
 ]

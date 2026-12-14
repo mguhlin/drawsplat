@@ -26,6 +26,7 @@ class RuntimeReferences(HTMLParser):
 def public_file(relative):
  p=Path(relative)
  if p.parts[0]=='src':return False
+ if relative in PUBLIC_DOCUMENTS:return True
  # Nested frontend src directories contain browser runtime JS, including the
  # PDFSplat bootstrap and OCR worker. TypeScript/build sources stay excluded.
  if any(part in EXCLUDED or part.startswith('.') for part in p.parts):return p.name=='.well-known' # individual well-known files are handled below
