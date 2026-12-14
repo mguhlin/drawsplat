@@ -35,7 +35,6 @@ const SHELL = [
   './legal/district-addendum.html',
   './legal/privacy-builder.html',
   './admin/access.html',
-  './README.md',
   './admin/mysql-setup.html',
   './app/whiteboard.html','./languages/index-sp.html','./languages/index-vn.html','./languages/index-ab.html','./languages/index-cn.html','./languages/index.uh.html',
   './admin/admin.html','./assets/js/admin.js','./assets/js/admin-gate.js','./assets/js/mysql-setup.js',

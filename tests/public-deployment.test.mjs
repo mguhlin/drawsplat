@@ -1,3 +1,4 @@
+import vm from 'node:vm';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -13,4 +14,15 @@ test('deployment output contains public apps and discovery but excludes server a
   assert.equal(createHash('sha256').update(readFileSync(target)).digest('hex'),hash,target);
  }
  assert.equal(readFileSync('public-site/index.html','utf8'),readFileSync('index.html','utf8'));
+});
+
+test('the offline shell only precaches files included in the public deployment',()=>{
+ const source=readFileSync('sw.js','utf8');
+ const expression=source.match(/const SHELL = (\[[\s\S]*?\]);/)[1];
+ const shell=vm.runInNewContext(expression,Object.create(null),{timeout:500});
+ for(const href of shell){
+  const pathname=new URL(href,'https://public-output.invalid/').pathname;
+  const file='public-site'+pathname+(pathname.endsWith('/')?'index.html':'');
+  assert.ok(existsSync(file),'Missing offline shell dependency: '+href);
+ }
 });
