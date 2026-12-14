@@ -3,19 +3,19 @@
 # DrawSplatTM / SplatWorksTM self-hosting bundle builder.
 #
 # Produces:
-#   - dist/drawsplat-selfhost-YYYYMMDD-<shortsha>.zip
-#   - dist/splatworks-gridsplat-selfhost-YYYYMMDD-<shortsha>.zip
-#   - dist/splatworks-showsplat-selfhost-YYYYMMDD-<shortsha>.zip
-#   - dist/splatworks-writesplat-selfhost-YYYYMMDD-<shortsha>.zip
-#   - dist/splatworks-listsplat-selfhost-YYYYMMDD-<shortsha>.zip
-#   - dist/splatworks-suite-selfhost-YYYYMMDD-<shortsha>.zip
-#   - dist/drawsplat-tools-selfhost-YYYYMMDD-<shortsha>.zip
-#   - dist/drawsplat-widgets-selfhost-YYYYMMDD-<shortsha>.zip
-#   - dist/drawsplat-games-selfhost-YYYYMMDD-<shortsha>.zip
-#   - dist/audiosplat-selfhost-YYYYMMDD-<shortsha>.zip
-#   - dist/videosplat-selfhost-YYYYMMDD-<shortsha>.zip
-#   - dist/mediasplat-selfhost-YYYYMMDD-<shortsha>.zip
-#   - dist/pdfsplat-selfhost-YYYYMMDD-<shortsha>.zip
+#   - dist/drawsplat-selfhost-<version>.zip
+#   - dist/splatworks-gridsplat-selfhost-<version>.zip
+#   - dist/splatworks-showsplat-selfhost-<version>.zip
+#   - dist/splatworks-writesplat-selfhost-<version>.zip
+#   - dist/splatworks-listsplat-selfhost-<version>.zip
+#   - dist/splatworks-suite-selfhost-<version>.zip
+#   - dist/drawsplat-tools-selfhost-<version>.zip
+#   - dist/drawsplat-widgets-selfhost-<version>.zip
+#   - dist/drawsplat-games-selfhost-<version>.zip
+#   - dist/audiosplat-selfhost-<version>.zip
+#   - dist/videosplat-selfhost-<version>.zip
+#   - dist/mediasplat-selfhost-<version>.zip
+#   - dist/pdfsplat-selfhost-<version>.zip
 #
 # The DrawSplatTM bundle contains the full static site, backends, and compliance
 # docs. SplatWorksTM, tools, widgets, and games also ship as drop-in modules so
@@ -32,22 +32,16 @@ set -euo pipefail
 
 cd "$(dirname "$0")/.."
 REPO_ROOT="$(pwd)"
+VERSION_LABEL="${1:-}"
+if [[ ! "$VERSION_LABEL" =~ ^v[0-9]+\.[0-9]+\.[0-9]+(-[a-zA-Z0-9.]+)?$ ]]; then
+  echo "Usage: ./scripts/make-selfhost-bundle.sh vX.Y.Z" >&2
+  exit 2
+fi
+SHORT_SHA="$(git rev-parse --short HEAD)"
 python3 scripts/build-privacy-controls.py
 node scripts/check-splatworks-builds.mjs
 node scripts/build-pdfsplat.mjs
 bash scripts/build-ciphersplat-offline.sh
-
-VERSION_LABEL="${1:-}"
-DATE="$(date -u +%Y%m%d)"
-if command -v git >/dev/null 2>&1 && git rev-parse --is-inside-work-tree >/dev/null 2>&1; then
-  SHORT_SHA="$(git rev-parse --short HEAD)"
-else
-  SHORT_SHA="nogit"
-fi
-
-if [ -z "$VERSION_LABEL" ]; then
-  VERSION_LABEL="$DATE-$SHORT_SHA"
-fi
 
 OUT_DIR="dist"
 STAGE_DIR="$(mktemp -d)"
@@ -101,6 +95,8 @@ rm -f "$DRAWSPLAT_OUT_PATH" "$GRID_OUT_PATH" "$SHOW_OUT_PATH" "$WRITE_OUT_PATH" 
 
 EXCLUDES=(
   ".git"
+  ".wrangler"
+  "public-site"
   ".github"
   ".codex"
   ".agents"
@@ -828,7 +824,8 @@ EOF
 copy_tree solutions/pdfsplat "$PDFSPLAT_ROOT/solutions/pdfsplat" "${MODULE_EXCLUDES[@]}"
 unzip -q solutions/CipherSplat/downloads/CipherSplat-offline.zip -d "$PDFSPLAT_ROOT/solutions"
 copy_file scripts/build-pdfsplat.mjs "$PDFSPLAT_ROOT/scripts/build-pdfsplat.mjs"
-for pdf_vendor in pdf.min.js pdf.worker.min.js jszip.min.js; do
+copy_tree vendor/pdf-assets "$PDFSPLAT_ROOT/vendor/pdf-assets" "${MODULE_EXCLUDES[@]}"
+for pdf_vendor in pdf.min.js pdf.worker.min.js jszip.min.js pdfjs-LICENSE.txt; do
   copy_file "vendor/$pdf_vendor" "$PDFSPLAT_ROOT/vendor/$pdf_vendor"
 done
 copy_file assets/js/pdf-language-loader.js "$PDFSPLAT_ROOT/assets/js/pdf-language-loader.js"

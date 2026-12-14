@@ -178,6 +178,10 @@ Storage and collaboration capabilities differ between deployments. Use the curre
 
 ## Updates and release history
 
+**v3.1.53 — security and discovery:** the browser editions and rebuilt self-host packages include maintained PDF.js, Mermaid and DOMPurify libraries, patched dependency locks, and verified browser-runtime assets. SplatWorks.org is the preferred search domain; DrawSplat.org remains available. Sitemaps, structured metadata, the app directory and AI reading guide help people and search systems find the tools. [Release notes](docs/release-notes/RELEASE_NOTES_v3.1.53.md) · [Download and update guidance](https://splatworks.org/wiki/modular-selfhost.html#security-and-discovery-v3-1-53).
+
+Installing an earlier ZIP or native app does not receive browser-site updates automatically. Download a matching replacement package, export or back up your work first, and preserve private backend configuration. Server dependency changes require reinstalling the locked dependencies and restarting the service. Native packages have their own release versions and qualification limits.
+
 **Desktop and core-app improvements:** the fourteen-app desktop preview adds Home, native saves, bundled image background removal, portable audio/video projects, clearer recording permissions, and a shared appearance. Browser ListSplat validates project imports before replacing work; GridSplat preserves merged cells when clearing values and prevents sorts through merged regions. [Feature walkthrough](https://splatworks.org/blog/splatworks-create-and-keep-your-work.html) · [Desktop release](https://github.com/mguhlin/splatworks-desktop/releases/tag/v1.0.0-rc.19).
 
 **v3.1.50:** GraphSplat adds Equation Studio with eight editable math examples, LaTeX/MathML copying, local image exports, .tex import, complete document/Markdown/HTML export, and table-to-LaTeX conversion with three more classroom examples. Storage-blocked startup and save recovery are improved across office, video, classroom and admin tools; Bingo Caller card and room-state bugs are fixed. [Equation guide](docs/graphsplat-equations.md) · [Release notes](docs/release-notes/RELEASE_NOTES_v3.1.50.md).

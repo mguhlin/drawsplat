@@ -968,7 +968,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "ab68858b907b5a3aa48db3c84219ce36ab15f909776cef0c968d5b18894e0b38"
+      "entrySha256": "ea72a761354176fecbaf2f1c67e7d2be6c9c82d839f8fcb07924a7112a12e775"
     },
     {
       "id": "meme-puzzle",
@@ -1457,7 +1457,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "0c27cdd778bd02d13b23c57463df075ae6cfe3d52135ce05cfcca68a39e135bd"
+      "entrySha256": "07f6b5adc4d834d06996c1584565171f64bd5933b6332b2551e5e9b9019f21a2"
     },
     {
       "id": "wheel-spinner",

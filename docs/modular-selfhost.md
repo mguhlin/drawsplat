@@ -112,7 +112,7 @@ and runtime. If you add a host CSP, permit the model download hosts listed in
 `solutions/videosplat/docs/NETWORK_INVENTORY.md`; keep runtime scripts same-origin.
 See the [automatic subtitle walkthrough](../blog/automatic-subtitles.html).
 
-## Current release: v3.1.37
+## Earlier release: v3.1.37
 
 The versioned v3.1.37 release contains these downloads: full DrawSplat, SplatWorks suite and five individual apps, Tools, Widgets, Games, AudioSplat, VideoSplat, MediaSplat, and PDFSplat. Download matching versions from [the download page](../pages/download.html) and verify them with the release’s `SHA256SUMS-v3.1.37.txt`. The full package includes whiteboard v3.1.12 and the portable MySQL API; individual modules contain their relevant apps and shared files, not a separate whiteboard or MySQL service. Stop active recordings/exports before updating shared assets, keep backups of local projects and backend data, and retain server-only configuration rather than overwriting it with example settings.
 
@@ -206,3 +206,22 @@ PDFSplat recognizes printed English/Spanish locally, supports ODT import/export,
 Lower memory use is offered automatically when reported hardware hints indicate 4 GB or less / two cores or less; it can also be selected manually. It limits a batch to 5 pages, 500 lines and 2 MP per page. This reduces work and may reduce recognition detail; it does not certify a Chromebook or prevent every memory failure. Actual ChromeOS/ChromeVox and physical low-memory testing remain tracked in [#66](https://github.com/mguhlin/drawsplat/issues/66).
 
 The full DrawSplat, Tools, PDFSplat, complete district suite, WriteSplat and SplatWorks office suite packages are refreshed. Keep the whole folder structure and use HTTPS or the included Python 3 local launcher for OCR workers. Other downloads keep their separately listed versions. [Downloads/checksums](../pages/download.html#maintenance-v3149) · [Release notes](release-notes/RELEASE_NOTES_v3.1.49.md) · [Dependency and accessibility issue review](dependency-triage-2026-10-31.md).
+
+## Security and discovery · v3.1.53
+
+The v3.1.53 self-host packages carry the maintained browser libraries and patched
+dependency locks used by the browser site. PDFSplat includes the matching PDF
+worker, local font/CMap/WASM assets and license notices. Keep the entire extracted
+folder together. [Release scope](release-notes/RELEASE_NOTES_v3.1.53.md) ·
+[Download packages and checksums](../pages/download.html).
+
+Export local projects and back up private configuration and database records
+before installing. Stop active recordings and exports. Preserve secrets and
+user data rather than replacing them with examples. Existing Node backends need
+a locked dependency install and a service restart to apply dependency changes.
+Use the district launchers and public webroot configuration; do not expose the
+backend source or private settings through a general static-file server.
+
+Browser-site changes do not update an already installed copy. Native desktop
+installers have separate release versions and checks listed on Downloads. Older
+GitHub releases remain historical archives with their original contents.
