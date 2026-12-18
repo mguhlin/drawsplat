@@ -56,5 +56,5 @@ for(const name of targets){let text=fs.readFileSync(name,'utf8');for(const lib o
  const escaped=lib.replaceAll('.','\\.');
  text=text.replace(new RegExp('(vendor/'+escaped+')(?:\\?v=[a-zA-Z0-9_-]+)?(?=["\'])','g'),'$1?v='+version);
  }fs.writeFileSync(name,text);}
-const sw='sw.js';fs.writeFileSync(sw,fs.readFileSync(sw,'utf8').replace(/const CACHE = '[^']+';/,"const CACHE = 'drawsplat-v3.1.53';"));
+const sw='sw.js';fs.writeFileSync(sw,fs.readFileSync(sw,'utf8').replace(/const CACHE = '[^']+';/,"const CACHE = 'drawsplat-v3.1.54';"));
 console.log('Built reviewed browser libraries:',JSON.stringify(versions));

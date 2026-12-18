@@ -178,6 +178,8 @@ Storage and collaboration capabilities differ between deployments. Use the curre
 
 ## Updates and release history
 
+**v3.1.54 — dependency refresh:** refreshed browser build dependencies and Dicebreakers PDF/presentation exporters, with replacement self-host packages and portable checksums. Local editing and existing project formats retain their workflows. [Release notes](docs/release-notes/RELEASE_NOTES_v3.1.54.md) · [Downloads](https://splatworks.org/pages/download.html).
+
 **v3.1.53 — security and discovery:** the browser editions and rebuilt self-host packages include maintained PDF.js, Mermaid and DOMPurify libraries, patched dependency locks, and verified browser-runtime assets. SplatWorks.org is the preferred search domain; DrawSplat.org remains available. Sitemaps, structured metadata, the app directory and AI reading guide help people and search systems find the tools. [Release notes](docs/release-notes/RELEASE_NOTES_v3.1.53.md) · [Download and update guidance](https://splatworks.org/wiki/modular-selfhost.html#security-and-discovery-v3-1-53).
 
 Installing an earlier ZIP or native app does not receive browser-site updates automatically. Download a matching replacement package, export or back up your work first, and preserve private backend configuration. Server dependency changes require reinstalling the locked dependencies and restarting the service. Native packages have their own release versions and qualification limits.

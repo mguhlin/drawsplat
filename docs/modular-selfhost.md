@@ -225,3 +225,7 @@ backend source or private settings through a general static-file server.
 Browser-site changes do not update an already installed copy. Native desktop
 installers have separate release versions and checks listed on Downloads. Older
 GitHub releases remain historical archives with their original contents.
+
+## Dependency refresh · v3.1.54
+
+The current self-host packages include refreshed build dependencies and Dicebreakers export libraries. Download the matching replacement archive and verify its checksum, preserve your projects and private settings, and replace the complete app folder. Native desktop editions retain their separately versioned releases. [Release notes](release-notes/RELEASE_NOTES_v3.1.54.md) · [Downloads](../pages/download.html).

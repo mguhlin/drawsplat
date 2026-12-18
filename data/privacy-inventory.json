@@ -272,7 +272,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "fc5348049dbebd2d1a57002d1c62d8f6a550553aebf8d5adb01373a490d8fc25"
+      "entrySha256": "065de2d0100d94a99816690e1cf825f43861e25d0e8259f744c68b9ad599dba9"
     },
     {
       "id": "layoutsplat",
@@ -377,7 +377,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "56bcaa67650f42896c57ab4e1f6640e7c65f16555c4a3a9c453dc8abc5044f86"
+      "entrySha256": "1139c8221aa0bb280ced5fbd36a29d3f2ae732483876c6fc168b2b5ae515dd8f"
     },
     {
       "id": "animated-gif",
@@ -456,7 +456,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "81eccfcf87ce2a50c79ac99d8986f087aeef90766be6f7b320a8225289af5c85"
+      "entrySha256": "8816fff65d2fb2708bb843333db662115c1f9fe04b4445739df397e64e200032"
     },
     {
       "id": "big-link",
@@ -790,7 +790,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "2bb4ccc40ba6af533c13c7bfe85930055764689e8294fb7f587ead765e3f23a1"
+      "entrySha256": "da5bfca812b54ccd936fcc6d17f0a70f1583a38e2018f858a4e4678b2f4de9b1"
     },
     {
       "id": "dots-boxes",
@@ -968,7 +968,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "ea72a761354176fecbaf2f1c67e7d2be6c9c82d839f8fcb07924a7112a12e775"
+      "entrySha256": "4604333f2fae4e0244165e62c31701b215d48ee73ef66c06440161a42b8accd6"
     },
     {
       "id": "meme-puzzle",
@@ -1457,7 +1457,7 @@
       "retention": "Browser data: preserved until user clearing unless explicit 1-, 7-, or 30-day expiry is enabled; clear on next visit after enabled expiry. Native exports and connected copies follow the separate retention schedule.",
       "rights": "/privacy/ for origin-local inspection/export/clear; school privacy contact for server, cloud and exported records.",
       "security": "Device/profile protections apply to browser storage; this is not application-level encryption at rest.",
-      "entrySha256": "07f6b5adc4d834d06996c1584565171f64bd5933b6332b2551e5e9b9019f21a2"
+      "entrySha256": "ff831b2793a63a93f72f9201c74b90ff013a05d91dd0c14f95aa0ee2c256d8ae"
     },
     {
       "id": "wheel-spinner",

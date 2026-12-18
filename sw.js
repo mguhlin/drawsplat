@@ -1,5 +1,5 @@
 /* DrawSplatTM offline shell. Caches the static app on first load. */
-const CACHE = 'drawsplat-v3.1.53';
+const CACHE = 'drawsplat-v3.1.54';
 const SHELL = [
   './',
   './index.html',

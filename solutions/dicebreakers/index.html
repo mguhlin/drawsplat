@@ -736,7 +736,7 @@ function buildShareUrl() {
 }
 
 async function exportPDF() {
-  await loadScript('https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js');
+  await loadScript('https://cdn.jsdelivr.net/npm/jspdf@4.2.1/dist/jspdf.umd.min.js');
   const { jsPDF } = window.jspdf;
   const c = $('#preview');
   const imgData = c.toDataURL('image/png');
@@ -756,7 +756,7 @@ async function exportPDF() {
 }
 
 async function exportPPTX() {
-  await loadScript('https://cdn.jsdelivr.net/npm/pptxgenjs@3.12.0/dist/pptxgen.bundle.js');
+  await loadScript('https://cdn.jsdelivr.net/npm/pptxgenjs@4.0.1/dist/pptxgen.bundle.js');
   const PptxGenJS = window.PptxGenJS;
   const pres = new PptxGenJS();
   pres.layout = 'LAYOUT_WIDE'; // 13.33 x 7.5 in
