@@ -79,6 +79,19 @@
       <source url="https://mguhlin.org/drawsplat/rss.xml">MGuhlin.org</source>
     </item>
     <item>
+      <title>The Journey Begins Anew: Using Go to Make a Standalone PDFsplat/CipherSplat app</title>
+      <link>https://mguhlin.org/blog/2026-11-14-the-journey-begins-anew-using-go-to-make-a-standalone-pdfsplat-ciphersplat-app/</link>
+      <guid isPermaLink="true">https://mguhlin.org/blog/2026-11-14-the-journey-begins-anew-using-go-to-make-a-standalone-pdfsplat-ciphersplat-app/</guid>
+      <description>&lt;img src="https://mguhlin.org/media/2026/11/pdfsplat-goes-desktop.webp" alt=""&gt;Moving from browser-based tool to a standalone app. It&amp;#x27;s a matter of GOing in a direction and trusting the awesomeness (to borrow a phrase from Skippy the Magnificent IYKYK). This app works and runs on Linux, Windows....</description>
+      <pubDate>Sun, 15 Nov 2026 01:36:00 GMT</pubDate>
+      <media:thumbnail url="https://mguhlin.org/media/2026/11/pdfsplat-goes-desktop.webp" />
+      <category>Vibe Coding</category>
+      <category>SplatWorks Desktop</category>
+      <category>Open Source</category>
+      <author>Miguel Guhlin</author>
+      <source url="https://mguhlin.org/drawsplat/rss.xml">MGuhlin.org</source>
+    </item>
+    <item>
       <title>GraphSplat Equation Studio: math for your next lesson</title>
       <link>https://splatworks.org/blog/graphsplat-equation-studio.html</link>
       <guid>https://splatworks.org/blog/graphsplat-equation-studio.html</guid>
@@ -102,7 +115,7 @@
       <pubDate>Sat, 31 Oct 2026 02:20:00 GMT</pubDate>
       <category>SplatWorks</category>
       <category>DrawSplat</category>
-      <category>PDF editor</category>
+      <category>PDF Editor</category>
       <author>Miguel Guhlin</author>
       <source url="https://mguhlin.org/drawsplat/rss.xml">MGuhlin.org</source>
     </item>
@@ -148,6 +161,8 @@
       <media:thumbnail url="https://mguhlin.org/media/2026/10/splatworks-creative-classroom-suite.webp" />
       <category>DrawSplat</category>
       <category>SplatWorks</category>
+      <category>Desktop Publishing</category>
+      <category>Classroom Tools</category>
       <author>Miguel Guhlin</author>
       <source url="https://mguhlin.org/drawsplat/rss.xml">MGuhlin.org</source>
     </item>
@@ -159,6 +174,9 @@
       <pubDate>Sat, 17 Oct 2026 09:45:00 GMT</pubDate>
       <media:thumbnail url="https://mguhlin.org/media/2026/10/drawsplat-technology-administrator-guide.webp" />
       <category>DrawSplat</category>
+      <category>SplatWorks</category>
+      <category>Technology Leadership</category>
+      <category>Student Privacy</category>
       <author>Miguel Guhlin</author>
       <source url="https://mguhlin.org/drawsplat/rss.xml">MGuhlin.org</source>
     </item>
@@ -185,6 +203,8 @@
       <pubDate>Fri, 16 Oct 2026 09:45:00 GMT</pubDate>
       <media:thumbnail url="https://mguhlin.org/media/2026/10/drawsplat-educator-toolkit-banner.webp" />
       <category>DrawSplat</category>
+      <category>SplatWorks</category>
+      <category>Classroom Tools</category>
       <author>Miguel Guhlin</author>
       <source url="https://mguhlin.org/drawsplat/rss.xml">MGuhlin.org</source>
     </item>
@@ -236,6 +256,8 @@
       <pubDate>Thu, 15 Oct 2026 09:45:00 GMT</pubDate>
       <media:thumbnail url="https://mguhlin.org/media/2026/10/drawsplat-ai-installation-banner.webp" />
       <category>DrawSplat</category>
+      <category>SplatWorks</category>
+      <category>AI Agents</category>
       <author>Miguel Guhlin</author>
       <source url="https://mguhlin.org/drawsplat/rss.xml">MGuhlin.org</source>
     </item>
@@ -255,6 +277,8 @@
       <description>&lt;img src="https://mguhlin.org/media/2026/10/drawsplat-privacy-tools-for-schools.webp" alt=""&gt;One question that comes up when introducing a new classroom tool is, &amp;quot;What about student data privacy?&amp;quot; It&amp;#x27;s a question every educator and school technology director should ask. After all, even a free tool needs to meet</description>
       <pubDate>Wed, 14 Oct 2026 09:45:00 GMT</pubDate>
       <media:thumbnail url="https://mguhlin.org/media/2026/10/drawsplat-privacy-tools-for-schools.webp" />
+      <category>SplatWorks</category>
+      <category>Student Privacy</category>
       <author>Miguel Guhlin</author>
       <source url="https://mguhlin.org/drawsplat/rss.xml">MGuhlin.org</source>
     </item>
@@ -306,6 +330,8 @@
       <pubDate>Tue, 22 Sep 2026 22:26:00 GMT</pubDate>
       <media:thumbnail url="https://mguhlin.org/media/2026/09/drawsplat-feature.webp" />
       <category>DrawSplat</category>
+      <category>SplatWorks</category>
+      <category>Classroom Tools</category>
       <author>Miguel Guhlin</author>
       <source url="https://mguhlin.org/drawsplat/rss.xml">MGuhlin.org</source>
     </item>
@@ -396,6 +422,19 @@
       <category>self-hosting</category>
     </item>
     <item>
+      <title>New Browser Encryption Tool - CipherSplat</title>
+      <link>https://mguhlin.org/blog/2026-08-01-new-browser-encryption-tool-ciphersplat/</link>
+      <guid isPermaLink="true">https://mguhlin.org/blog/2026-08-01-new-browser-encryption-tool-ciphersplat/</guid>
+      <description>&lt;img src="https://mguhlin.org/media/2026/08/ciphersplat1.webp" alt=""&gt;CipherSplat brings modern, private browser encryption to files, folders, and text. And, it&amp;#x27;s FREE.</description>
+      <pubDate>Sat, 01 Aug 2026 14:39:00 GMT</pubDate>
+      <media:thumbnail url="https://mguhlin.org/media/2026/08/ciphersplat1.webp" />
+      <category>Privacy</category>
+      <category>Cybersecurity</category>
+      <category>SplatWorks</category>
+      <author>Miguel Guhlin</author>
+      <source url="https://mguhlin.org/drawsplat/rss.xml">MGuhlin.org</source>
+    </item>
+    <item>
       <title>WriteSplat Update: A Classroom Word Processor Joins SplatWorks</title>
       <link>https://drawsplat.org/pages/writesplat.html</link>
       <description>&lt;img src="https://drawsplat.org/blog/assets/drawsplat_update.png" /&gt;&lt;br/&gt;WriteSplat is now available as the SplatWorks writing studio for teachers and students. It runs in the browser as a private, classroom-friendly word processor with local autosave, native .writesplat JSON files, practical export formats, templates, teacher tools, and kid-friendly readability feedback. The interface now follows the purple-and-white SplatWorks look, uses icon-first controls, includes language switching, and can be downloaded as its own self-host package or as part of the SplatWorks suite.</description>
@@ -458,6 +497,8 @@
       <description>What happens when an educ</description>
       <pubDate>Mon, 08 Jun 2026 00:00:00 GMT</pubDate>
       <category>DrawSplat</category>
+      <category>The Learning Loop</category>
+      <category>Student Privacy</category>
       <author>mguhlin</author>
       <source url="https://mguhlin.org/drawsplat/rss.xml">MGuhlin.org</source>
     </item>
@@ -499,6 +540,8 @@
       <description>Turn student drawings into immersive classroom rooms with SketchSplat VR, formerly SketchSpace VR.</description>
       <pubDate>Fri, 05 Jun 2026 00:00:00 GMT</pubDate>
       <category>DrawSplat</category>
+      <category>SplatWorks</category>
+      <category>Classroom Tools</category>
       <author>mguhlin</author>
       <source url="https://mguhlin.org/drawsplat/rss.xml">MGuhlin.org</source>
     </item>
@@ -531,6 +574,8 @@
       <description>Crop, annotate, and edit layered images in ImageSplat, the SplatWorks image editor formerly called SplatImage Studio.</description>
       <pubDate>Thu, 04 Jun 2026 00:00:00 GMT</pubDate>
       <category>DrawSplat</category>
+      <category>SplatWorks</category>
+      <category>Image Editing</category>
       <author>mguhlin</author>
       <source url="https://mguhlin.org/drawsplat/rss.xml">MGuhlin.org</source>
     </item>
@@ -566,6 +611,8 @@ Head on over to https://drawsplat.org/ to learn more and try it yourself.
       <description>Create editable classroom rubrics and print performance criteria with RubricSplat, formerly Rubric Builder.</description>
       <pubDate>Tue, 02 Jun 2026 00:00:00 GMT</pubDate>
       <category>DrawSplat</category>
+      <category>SplatWorks</category>
+      <category>Assessment</category>
       <author>mguhlin</author>
       <source url="https://mguhlin.org/drawsplat/rss.xml">MGuhlin.org</source>
     </item>
@@ -576,6 +623,8 @@ Head on over to https://drawsplat.org/ to learn more and try it yourself.
       <description>Display a large, readable web address for a classroom or workshop with Big Link in the SplatWorks ecosystem.</description>
       <pubDate>Tue, 02 Jun 2026 00:00:00 GMT</pubDate>
       <category>DrawSplat</category>
+      <category>SplatWorks</category>
+      <category>Classroom Tools</category>
       <author>mguhlin</author>
       <source url="https://mguhlin.org/drawsplat/rss.xml">MGuhlin.org</source>
     </item>
@@ -586,6 +635,8 @@ Head on over to https://drawsplat.org/ to learn more and try it yourself.
       <description>A practical look at DrawSplat privacy and compliance work, including PROTECT, Texas school expectations, and the documents districts may need to review.</description>
       <pubDate>Mon, 01 Jun 2026 00:00:00 GMT</pubDate>
       <category>DrawSplat</category>
+      <category>Student Privacy</category>
+      <category>Privacy</category>
       <author>mguhlin</author>
       <source url="https://mguhlin.org/drawsplat/rss.xml">MGuhlin.org</source>
     </item>
@@ -596,6 +647,8 @@ Head on over to https://drawsplat.org/ to learn more and try it yourself.
       <description>Build quizzes and printable flashcards with QuizSplat, formerly Quiz and Flashcard Studio.</description>
       <pubDate>Mon, 01 Jun 2026 00:00:00 GMT</pubDate>
       <category>DrawSplat</category>
+      <category>SplatWorks</category>
+      <category>Assessment</category>
       <author>mguhlin</author>
       <source url="https://mguhlin.org/drawsplat/rss.xml">MGuhlin.org</source>
     </item>
@@ -606,6 +659,8 @@ Head on over to https://drawsplat.org/ to learn more and try it yourself.
       <description>You may have just missed my post on DrawSplat's Privacy and Compliance section a few minutes ago. That one covers the USA and Texas. This post is a quick update for GDPR, too,</description>
       <pubDate>Mon, 01 Jun 2026 00:00:00 GMT</pubDate>
       <category>DrawSplat</category>
+      <category>Student Privacy</category>
+      <category>Privacy</category>
       <author>mguhlin</author>
       <source url="https://mguhlin.org/drawsplat/rss.xml">MGuhlin.org</source>
     </item>
@@ -616,6 +671,8 @@ Head on over to https://drawsplat.org/ to learn more and try it yourself.
       <description>Turn classroom data into charts with Chart Studio, a free browser-based SplatWorks tool.</description>
       <pubDate>Sun, 31 May 2026 00:00:00 GMT</pubDate>
       <category>DrawSplat</category>
+      <category>SplatWorks</category>
+      <category>Data Visualization</category>
       <author>mguhlin</author>
       <source url="https://mguhlin.org/drawsplat/rss.xml">MGuhlin.org</source>
     </item>
@@ -627,6 +684,8 @@ Head on over to https://drawsplat.org/ to learn more and try it yourself.
       <pubDate>Sat, 30 May 2026 00:00:00 GMT</pubDate>
       <category>DrawSplat</category>
       <category>Vibe Coding</category>
+      <category>Games</category>
+      <category>Classroom Tools</category>
       <author>mguhlin</author>
       <source url="https://mguhlin.org/drawsplat/rss.xml">MGuhlin.org</source>
     </item>
@@ -637,6 +696,8 @@ Head on over to https://drawsplat.org/ to learn more and try it yourself.
       <description>Create animated GIFs from image frames with GIFsplat, a SplatWorks tool with GIF, MP4, and WebM exports.</description>
       <pubDate>Sat, 30 May 2026 00:00:00 GMT</pubDate>
       <category>DrawSplat</category>
+      <category>SplatWorks</category>
+      <category>Video</category>
       <author>mguhlin</author>
       <source url="https://mguhlin.org/drawsplat/rss.xml">MGuhlin.org</source>
     </item>
@@ -655,6 +716,8 @@ Head on over to https://drawsplat.org/ to learn more and try it yourself.
       <description>Write, preview, and export Mermaid diagrams with DiagramSplat, formerly Mermaid Diagram Studio.</description>
       <pubDate>Fri, 29 May 2026 00:00:00 GMT</pubDate>
       <category>DrawSplat</category>
+      <category>SplatWorks</category>
+      <category>Data Visualization</category>
       <author>mguhlin</author>
       <source url="https://mguhlin.org/drawsplat/rss.xml">MGuhlin.org</source>
     </item>
@@ -676,6 +739,8 @@ Head on over to https://drawsplat.org/ to learn more and try it yourself.
       <description>Create, edit, embed, and export concept maps and graphic organizers with ConceptSplat, formerly Concept Map Studio.</description>
       <pubDate>Thu, 28 May 2026 00:00:00 GMT</pubDate>
       <category>DrawSplat</category>
+      <category>SplatWorks</category>
+      <category>Concept Mapping</category>
       <author>mguhlin</author>
       <source url="https://mguhlin.org/drawsplat/rss.xml">MGuhlin.org</source>
     </item>
