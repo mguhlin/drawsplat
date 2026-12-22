@@ -3,7 +3,7 @@
     "@playwright/test": "^1.60.0",
     "dompurify": "3.5.1",
     "esbuild": "0.28.2",
-    "mermaid": "12.4.1",
+    "mermaid": "13.0.0",
     "pdfjs-dist": "6.5.438"
   }
 }
