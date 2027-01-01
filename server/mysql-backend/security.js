@@ -37,25 +37,29 @@ function securityHeaders(_req, res, next) {
   next();
 }
 
-function clientKey(req, scope) {
-  const auth = String(req.headers.authorization || '');
-  const tokenPrefix = auth ? crypto.createHash('sha256').update(auth).digest('hex').slice(0, 16) : '';
-  return [scope, req.ip || req.socket.remoteAddress || 'unknown', tokenPrefix].join(':');
-}
-
 function createRateLimiter(options = {}) {
   const requestedWindow = Number(options.windowMs);
   const requestedMax = Number(options.max);
   const windowMs = Number.isFinite(requestedWindow) ? Math.max(1000, requestedWindow) : DEFAULT_RATE_LIMIT_WINDOW_MS;
   const max = Number.isFinite(requestedMax) ? Math.max(1, requestedMax) : 100;
-  const scope = options.scope || 'global';
+  const capacity = Number.isSafeInteger(options.capacity) && options.capacity > 0 ? options.capacity : 50000;
   const buckets = new Map();
 
   return function rateLimit(req, res, next) {
     const now = Date.now();
-    const key = clientKey(req, scope);
+    // Each middleware instance owns its scope. Headers are not authenticated here.
+    const key = req.ip || req.socket?.remoteAddress || 'unknown';
+    // Fixed windows expire in insertion order. Never evict an active client's limit.
+    for (const [address, bucket] of buckets) {
+      if (bucket.resetAt > now) break;
+      buckets.delete(address);
+    }
     const current = buckets.get(key);
-    if (!current || current.resetAt <= now) {
+    if (!current) {
+      if (buckets.size >= capacity) {
+        res.set('Retry-After', String(Math.ceil((buckets.values().next().value.resetAt - now) / 1000)));
+        return res.status(429).json({ ok: false, error: 'rate_limited' });
+      }
       buckets.set(key, { count: 1, resetAt: now + windowMs });
       return next();
     }

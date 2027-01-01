@@ -4,6 +4,32 @@ const { databaseConfig } = require('../server/mysql-backend/db-config');
 const { spawn } = require('node:child_process');
 const path = require('node:path');
 
+test('request limits expire, stay bounded and ignore unverified identity headers', t => {
+  const { createRateLimiter } = require('../server/mysql-backend/security');
+  t.mock.timers.enable({ apis: ['Date'], now: 1000 });
+  const limit = createRateLimiter({ max: 2, windowMs: 1000, capacity: 2 });
+  const request = (ip, authorization) => {
+    let status = 200;
+    const res = {
+      set(name, value) { assert.equal(name, 'Retry-After'); assert.equal(value, '1'); },
+      status(code) { status = code; return this; },
+      json(body) { assert.equal(body.error, 'rate_limited'); }
+    };
+    limit({ ip, headers: { authorization } }, res, () => {});
+    return status;
+  };
+  assert.equal(request('A'), 200);
+  assert.equal(request('A', 'first'), 200);
+  assert.equal(request('A', 'second'), 429);
+  t.mock.timers.tick(500);
+  assert.equal(request('B'), 200);
+  assert.equal(request('C'), 429);
+  t.mock.timers.tick(500);
+  assert.equal(request('C'), 200);
+  assert.equal(request('B'), 200);
+  assert.equal(request('B'), 429);
+});
+
 test('database configuration accepts provider-neutral URLs and Railway variables', () => {
   const config = databaseConfig({ MYSQL_URL: 'mysql://teacher:p%40ss%23word@database.example:25060/whiteboards', MYSQL_SSL: 'true' });
   assert.equal(config.host, 'database.example');assert.equal(config.port, 25060);assert.equal(config.password, 'p@ss#word');assert.equal(config.database, 'whiteboards');assert.equal(config.ssl.rejectUnauthorized, true);assert.equal(config.ssl.verifyIdentity, true);

@@ -14,6 +14,13 @@ Use `MYSQL_URL` / `DATABASE_URL` or separate database settings. Schema migration
 run automatically; managed databases support verified TLS and custom CA certificates.
 The Docker image uses Node.js 22 and Railway deployment configuration is included.
 
+Each server process limits requests by client IP before parsing API request bodies.
+The default is 300 requests per minute per address. Set `API_RATE_LIMIT_PER_MINUTE`
+for the expected traffic from schools sharing one public address. Authentication
+and parent requests have separate 15-minute limits (`AUTH_RATE_LIMIT_PER_15_MIN`
+and `PARENT_RATE_LIMIT_PER_15_MIN`). Enable `TRUST_PROXY` only behind a trusted
+single proxy that sets the forwarding address and blocks direct access to the API.
+
 The browser's backend is selected by its public API address, not a database hostname.
 Database credentials and the password pepper stay on the server. API health checks
 include the `private-boards-v1` capability required by the frontend wizard.

@@ -25,9 +25,9 @@ app.disable('x-powered-by');
 if (process.env.TRUST_PROXY === 'true') app.set('trust proxy', 1);
 app.use(securityHeaders);
 app.use(cors(buildCorsOptions()));
-app.use(express.json({ limit: '25mb' }));
 app.use(apiBasePath, (_req, res, next) => { res.set('Cache-Control', 'no-store'); next(); });
 app.use(apiBasePath, createRateLimiter({ scope: 'api', windowMs: 60 * 1000, max: Number(process.env.API_RATE_LIMIT_PER_MINUTE || 300) }));
+app.use(apiBasePath, express.json({ limit: '25mb' }));
 
 // Serve the bundled parent portal HTML + JS so districts get the family-facing
 // surface alongside the API. Static assets are mounted under /parent-portal/.
@@ -250,6 +250,7 @@ app.use((err, _req, res, _next) => {
   if (err && err.message === 'cors_origin_not_allowed') {
     return res.status(403).json({ ok: false, error: 'cors_origin_not_allowed' });
   }
+  if (err.type === 'entity.parse.failed') return res.status(400).json({ ok: false, error: 'invalid_json' });
   const status = err.status || 500;
   res.status(status).json({ ok: false, error: status === 500 ? 'Server error' : err.message });
 });
