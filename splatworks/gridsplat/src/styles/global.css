@@ -333,8 +333,20 @@ h1 {
   transform: translateX(-50%);
 }
 
+.splash-backdrop::backdrop,
+.dialog-backdrop::backdrop {
+  background: transparent;
+}
+
 .splash-backdrop,
 .dialog-backdrop {
+  color: inherit;
+  margin: 0;
+  border: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
   position: fixed;
   inset: 0;
   z-index: 100;
@@ -1908,7 +1920,8 @@ h1 {
   }
 
   .splash-image {
-    max-height: 150px;
+    max-height: 80px;
+    order: 2;
   }
 
   .splash-actions {
@@ -1986,3 +1999,18 @@ h1 {
 }
 
 .header-select{width:100%;height:100%;border:0;border-radius:0;background:transparent;color:inherit;font:inherit;cursor:pointer;padding:0}.header-select:hover{background:#e8e0fa}.header-select:focus-visible{outline:2px solid #6f35c5;outline-offset:-3px}
+
+body:has(dialog[open]) .ds-apps-floating {
+  display: none !important;
+}
+
+@media (max-width: 520px), (max-height: 540px) {
+  .splash-image { display: none; }
+  .splash-content { display: flex; flex-direction: column; }
+  .splash-content .tour-list { order: 2; margin-top: 1rem; }
+  .splash-panel {
+    padding: 16px;
+    grid-template-columns: minmax(0, 1fr);
+    max-height: calc(100dvh - 24px);
+  }
+}

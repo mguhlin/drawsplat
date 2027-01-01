@@ -22,6 +22,7 @@ import { type ReactNode, useState } from 'react';
 import { BigButton } from './components/BigButton';
 import { ActivitiesLibrary } from './activities/ActivitiesLibrary';
 import { activities, type Activity } from './activities/activities';
+import { openModal } from './components/openModal';
 import { Dialog } from './components/Dialog';
 import {
   DropdownMenu,
@@ -511,7 +512,12 @@ export function App() {
       <SpreadsheetGrid onSheetUpdated={setSheetMatrix} />
 
       {isSplashVisible ? (
-        <section
+        <dialog
+          ref={openModal}
+          onCancel={(event) => {
+            event.preventDefault();
+            setIsSplashVisible(false);
+          }}
           aria-labelledby="welcome-title"
           aria-modal="true"
           className="splash-backdrop"
@@ -570,7 +576,7 @@ export function App() {
               </div>
             </div>
           </div>
-        </section>
+        </dialog>
       ) : null}
 
       <Dialog

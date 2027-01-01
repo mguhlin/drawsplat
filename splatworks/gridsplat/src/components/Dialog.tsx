@@ -1,3 +1,4 @@
+import { openModal } from './openModal';
 import type { ReactNode } from 'react';
 import { X } from 'lucide-react';
 
@@ -21,12 +22,17 @@ export function Dialog({
   }
 
   return (
-    <div className="dialog-backdrop" role="presentation">
+    <dialog
+      ref={openModal}
+      className="dialog-backdrop"
+      aria-labelledby="dialog-title"
+      onCancel={(event) => {
+        event.preventDefault();
+        onClose();
+      }}
+    >
       <section
-        aria-labelledby="dialog-title"
-        aria-modal="true"
         className={variant === 'wide' ? 'dialog dialog-wide' : 'dialog'}
-        role="dialog"
       >
         <header className="dialog-header">
           <h2 id="dialog-title">{title}</h2>
@@ -41,6 +47,6 @@ export function Dialog({
         </header>
         <div className="dialog-body">{children}</div>
       </section>
-    </div>
+    </dialog>
   );
 }
