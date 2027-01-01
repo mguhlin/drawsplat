@@ -1,6 +1,7 @@
 // Prepare native Node + MariaDB/MySQL + Caddy. No Docker or database mutation.
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
 const {inventory,validatePlan,applyComponents}=require('./components');
+const {createPrivateFile}=require('../../server/mysql-backend/private-file');
 const root=path.resolve(__dirname,'../..'),state=path.join(__dirname,'native-private'),web=path.join(__dirname,'native-web');
 const file=path.join(state,'settings.json'),planFile=path.join(root,'drawsplat-district-plan.json');
 const previous=fs.existsSync(file)?JSON.parse(fs.readFileSync(file,'utf8')):null;
@@ -12,7 +13,11 @@ const apiPort=readPort('--api-port',previous?.apiPort||8787),webPort=readPort('-
 if(apiPort===webPort)throw Error('API and web ports must differ.');
 const settings={version:1,database:plan.database,domain:plan.domain,apiPort,webPort,setupToken:previous?.setupToken||crypto.randomBytes(32).toString('hex'),origin:plan.domain?'https://'+plan.domain:'http://localhost:'+webPort};
 fs.mkdirSync(state,{recursive:true,mode:0o700});fs.mkdirSync(web,{recursive:true});
-fs.writeFileSync(file,JSON.stringify(settings,null,2),{mode:0o600});
+if (previous) {
+ const staged=file+'.'+crypto.randomUUID();
+ createPrivateFile(staged,JSON.stringify(settings,null,2));
+ try { fs.renameSync(staged,file); } finally { fs.rmSync(staged,{force:true}); }
+} else createPrivateFile(file,JSON.stringify(settings,null,2));
 if(process.platform!=='win32'){fs.chmodSync(state,0o700);fs.chmodSync(file,0o600);}
 applyComponents(plan,{siteRoot:root,routingFolder:web});
 const quoted=value=>JSON.stringify(value.replaceAll('\\','/'));

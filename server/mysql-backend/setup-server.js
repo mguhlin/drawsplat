@@ -1,6 +1,7 @@
 const fs=require('node:fs');
 const path=require('node:path');
 const crypto=require('node:crypto');
+const {createPrivateFile}=require('./private-file');
 const express=require('express');
 const {createDatabasePool}=require('./db-config');
 const {migrate}=require('./migrate');
@@ -59,7 +60,7 @@ function createSetupApp(env=process.env,onComplete=()=>process.exit(0)) {
    const {salt,hash}=passwordRecord(password,cfg.DRAWSPLAT_PEPPER);
    // Persist configuration first, exclusively, so a failed account insert can safely remove it.
    fs.mkdirSync(path.dirname(env.SETUP_CONFIG_FILE),{recursive:true,mode:0o700});
-   fs.writeFileSync(env.SETUP_CONFIG_FILE,JSON.stringify(cfg),{mode:0o600,flag:'wx'});
+   createPrivateFile(env.SETUP_CONFIG_FILE,JSON.stringify(cfg));
    try{await pool.execute("INSERT INTO users (email,display_name,role,provider,age_band,password_hash,password_salt) VALUES (?,'District administrator','district_admin','email','18_plus',?,?)",[email,hash,salt]);}catch(error){fs.unlinkSync(env.SETUP_CONFIG_FILE);throw error;}
    res.on('finish',()=>setTimeout(onComplete,300));
    res.json({ok:true,message:'Setup complete. The saving service is restarting. Open the whiteboard and sign in with your administrator account.'});
