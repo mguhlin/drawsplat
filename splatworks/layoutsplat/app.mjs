@@ -490,12 +490,6 @@ document.addEventListener('keydown', event => {
   const move = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[event.key];
   if (move) { event.preventDefault(); mutate(() => { for (const item of publishing?.members() || [o]) if (!item.locked) { item.x = Math.max(-2000, Math.min(4000, item.x + move[0] * (event.shiftKey ? 10 : 1))); item.y = Math.max(-2000, Math.min(4000, item.y + move[1] * (event.shiftKey ? 10 : 1))); } }); $('pageSurface').focus({ preventScroll: true }); }
 });
-window.addEventListener('widget-i18n:changed', render);
-window.addEventListener('resize', () => { renderThumbnails(); if ($('zoomSelect').value === 'fit') renderPage(); });
-// Preserve the screen-computed fragments: print CSS hides editor-only elements.
-window.addEventListener('beforeprint', () => renderOutput(true));
-window.addEventListener('afterprint', () => renderOutput());
-matchMedia('print').addEventListener('change', () => { if (doc) renderOutput(); });
 window.addEventListener('pagehide', () => { if (unsaved) { clearTimeout(saveTimer); saveLocal(); } });
 window.addEventListener('beforeunload', event => { if (unsaved) { event.preventDefault(); event.returnValue = ''; } });
 async function boot() {
@@ -541,6 +535,14 @@ async function boot() {
   document.fonts.addEventListener('loadingdone', () => { clearTimeout(fontRefresh); fontRefresh = setTimeout(() => { if (!matchMedia('print').matches) render(); }, 50); });
   if (innerWidth <= 780) $('zoomSelect').value = 'fit';
   render();
+  // Startup can still be loading the publication or fonts when the window
+  // first changes size. Install redraw handlers only after layout exists.
+  window.addEventListener('widget-i18n:changed', render);
+  window.addEventListener('resize', () => { renderThumbnails(); if ($('zoomSelect').value === 'fit') renderPage(); });
+  // Preserve the screen-computed fragments: print CSS hides editor-only elements.
+  window.addEventListener('beforeprint', () => renderOutput(true));
+  window.addEventListener('afterprint', () => renderOutput());
+  matchMedia('print').addEventListener('change', () => renderOutput());
   desktopWorkspace=createDesktopWorkspace('layoutsplat',{snapshot:()=>doc,file:async value=>({name:(value.title||'publication')+'.layoutsplat',blob:await projectBlob(value)}),status:message=>status(message),open:()=>$('projectInput').click(),openFile:openProject,help:()=>$('helpDialog').showModal()});
   const incoming = await consumeTransferredFile('layoutsplat');
   if (incoming) await openProject(incoming, true); else if (!loaded) remember();

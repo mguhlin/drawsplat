@@ -4,6 +4,23 @@ test.use({storageState:{cookies:[],origins:[]}});
 test.beforeEach(async({page})=>{await page.addInitScript(()=>{try{localStorage.setItem('drawsplat.consent.accepted','1');}catch{}});});
 async function ready(page){await page.goto('/splatworks/layoutsplat/?lang=en');await page.waitForFunction(()=>!!window.LayoutSplat);return page.evaluate(()=>LayoutSplat.getPublication());}
 const store='layoutsplat.autosave.v1';
+test('resizing while the starter loads waits for the first layout',async({page})=>{
+ const errors=[];
+ page.on('pageerror',error=>errors.push(error.message));
+ const starter='**/defaults/splatworks-news-october-2026.layoutsplat.json*';
+ let release;
+ const held=new Promise(resolve=>{release=resolve;});
+ await page.route(starter,async route=>{await held;await route.continue();});
+ try{
+  await Promise.all([page.waitForRequest(starter),page.goto('/splatworks/layoutsplat/?lang=en',{waitUntil:'domcontentloaded'})]);
+  await page.setViewportSize({width:740,height:640});
+  await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(()=>resolve()))));
+ }finally{release();}
+ await page.waitForFunction(()=>!!window.LayoutSplat);
+ await expect(page.locator('#zoomSelect')).toHaveValue('fit');
+ expect(await page.evaluate(()=>LayoutSplat.getPublication().pages.length)).toBe(2);
+ expect(errors).toEqual([]);
+});
 test('fresh workspace opens the supplied two-page October newsletter',async({page})=>{
  const doc=await ready(page);expect(doc.title).toBe('SplatWorks News – October 2026');expect(doc.pages.map(p=>p.objects.length)).toEqual([16,17]);expect(Object.keys(doc.stories)).toHaveLength(23);expect(Object.keys(doc.assets)).toHaveLength(3);await expect(page.locator('#publicationTitle')).toHaveValue(doc.title);
 });
