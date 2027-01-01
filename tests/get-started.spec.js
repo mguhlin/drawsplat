@@ -40,6 +40,40 @@ test('primary download choices work without JavaScript',async({browser})=>{
 test('the desktop download explains its current apps and the next release',async({page})=>{
  const catalog=require('../data/desktop-apps.json');await page.goto('/pages/download.html');const suite=page.locator('.desktop-suite');await expect(suite).toContainText(catalog.coreDescription);
  for(const name of ['ListSplat','GridSplat','WriteSplat','ShowSplat','LayoutSplat','PlanSplat','PDFsplat','CipherSplat'])await expect(suite.locator('.desktop-included')).toContainText(name);
- if(catalog.coreNextSteps){await expect(suite.getByRole('heading',{name:'What’s planned next',exact:true})).toBeVisible();await expect(suite.locator('.desktop-roadmap')).toContainText(catalog.coreNextSteps);}
- if(catalog.corePlannedApps.length){await expect(suite.getByRole('heading',{name:'Coming to SplatWorks Desktop',exact:true})).toBeVisible();for(const name of catalog.corePlannedApps)await expect(suite.locator('.desktop-roadmap')).toContainText(name);await expect(suite.locator('.desktop-roadmap')).toContainText('being integrated and tested');}
+ if(catalog.coreNextSteps){await expect(suite.locator('.desktop-roadmap summary').filter({hasText:'What’s planned next'})).toBeVisible();await expect(suite.locator('.desktop-roadmap')).toContainText(catalog.coreNextSteps);}
+ if(catalog.corePlannedApps.length){await expect(suite.locator('.desktop-roadmap summary').filter({hasText:'Coming to SplatWorks Desktop'})).toBeVisible();for(const name of catalog.corePlannedApps)await expect(suite.locator('.desktop-roadmap')).toContainText(name);await expect(suite.locator('.desktop-roadmap')).toContainText('being integrated and tested');}
+});
+
+test('switching apps shows matching installers, sizes and checksums',async({page})=>{
+ const {apps,toolsVersion,installerBytes}=require('../data/desktop-apps.json');
+ await page.goto('/pages/download.html#desktop-apps');
+ const panel=page.locator('.platform-panel');
+ for(const app of apps){
+  await panel.getByLabel('Choose an app').selectOption({label:app.name});
+  await expect(panel.getByRole('status')).toContainText(app.name+' · Preview '+toolsVersion);
+  for(const link of await panel.locator('.platform-downloads a').all()){
+   const file=(await link.getAttribute('href')).split('/').pop();
+   expect(file.startsWith(app.binary+'-'+toolsVersion)).toBeTruthy();
+   if(installerBytes?.[file])await expect(link).toContainText(Math.ceil(installerBytes[file]/1000000)+' MB');
+  }
+  await expect(panel.getByText('Other formats and checksums')).toHaveAttribute('href',new RegExp('tools-v'+toolsVersion+'$'));
+ }
+ await panel.getByLabel('Choose an app').selectOption('0');
+ await expect(panel.getByRole('status')).toContainText('SplatWorks Desktop');
+});
+
+test('phones offer browser apps before desktop installers and never start a download',async({browser})=>{
+ const context=await browser.newContext({userAgent:'Mozilla/5.0 (Linux; Android 14) Mobile',viewport:{width:360,height:780}});
+ const page=await context.newPage();
+ let downloads=0;
+ page.on('download',()=>downloads++);
+ await page.goto(new URL('/pages/download.html#desktop-apps',test.info().project.use.baseURL).href);
+ const panel=page.locator('.platform-panel');
+ await expect(panel.getByRole('link',{name:'Open browser apps on this device'})).toBeInViewport();
+ await expect(panel.locator('.this-platform')).toHaveCount(0);
+ await panel.getByLabel('Choose an app').selectOption({label:'ImageSplat'});
+ await expect(panel.getByRole('link',{name:'Download ImageSplat for Mac'})).toContainText('DMG');
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+ expect(downloads).toBe(0);
+ await context.close();
 });

@@ -1,7 +1,7 @@
 {
   "repository": "https://github.com/mguhlin/splatworks-desktop",
-  "coreVersion": "1.0.0-rc.23",
-  "toolsVersion": "1.0.0-rc.8",
+  "coreVersion": "1.0.0-rc.24",
+  "toolsVersion": "1.0.0-rc.9",
   "apps": [
     {
       "id": "ciphersplat",
@@ -64,5 +64,28 @@
     "MediaSplat"
   ],
   "corePlannedApps": [],
-  "coreNextSteps": "More desktop apps are planned. We’re also improving file compatibility, everyday editing and saving, and how apps work together. Additional tools will be added as their local features are ready."
+  "coreNextSteps": "More desktop apps are planned. We’re also improving file compatibility, everyday editing and saving, and how apps work together. Additional tools will be added as their local features are ready.",
+  "installerBytes": {
+    "AudioSplat-1.0.0-rc.9-linux-amd64.deb": 96786876,
+    "AudioSplat-1.0.0-rc.9-macos-universal.dmg": 227544496,
+    "AudioSplat-1.0.0-rc.9-windows-amd64-setup.exe": 97911852,
+    "CipherSplat-1.0.0-rc.9-linux-amd64.deb": 94919572,
+    "CipherSplat-1.0.0-rc.9-macos-universal.dmg": 216804045,
+    "CipherSplat-1.0.0-rc.9-windows-amd64-setup.exe": 96454554,
+    "GIFsplat-1.0.0-rc.9-linux-amd64.deb": 92822726,
+    "GIFsplat-1.0.0-rc.9-macos-universal.dmg": 212242336,
+    "GIFsplat-1.0.0-rc.9-windows-amd64-setup.exe": 94369786,
+    "ImageSplat-1.0.0-rc.9-linux-amd64.deb": 140469778,
+    "ImageSplat-1.0.0-rc.9-macos-universal.dmg": 319598533,
+    "ImageSplat-1.0.0-rc.9-windows-amd64-setup.exe": 140076633,
+    "QRSplat-1.0.0-rc.9-linux-amd64.deb": 92813480,
+    "QRSplat-1.0.0-rc.9-macos-universal.dmg": 212279245,
+    "QRSplat-1.0.0-rc.9-windows-amd64-setup.exe": 94351589,
+    "SplatWorks-Desktop-1.0.0-rc.24-linux-amd64.deb": 209198746,
+    "SplatWorks-Desktop-1.0.0-rc.24-macos-universal.dmg": 496092082,
+    "SplatWorks-Desktop-1.0.0-rc.24-windows-amd64-setup.exe": 205196479,
+    "VideoSplat-1.0.0-rc.9-linux-amd64.deb": 105146382,
+    "VideoSplat-1.0.0-rc.9-macos-universal.dmg": 252652799,
+    "VideoSplat-1.0.0-rc.9-windows-amd64-setup.exe": 105446691
+  }
 }

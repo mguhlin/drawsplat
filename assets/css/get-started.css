@@ -11,4 +11,12 @@
 @media(max-width:700px){.school-jumps{grid-template-columns:1fr 1fr;gap:8px}.school-jumps a{padding:10px;font-size:14px}.help-schools{padding:14px 16px}[data-wiki-landing=schools] main h1{font-size:32px}}
 @media print{.school-jumps,.help-schools{display:none}[data-wiki-landing=schools] .wiki-article-bar{display:none}[data-wiki-landing=schools] .wiki-reading{padding:0;max-width:none}[data-wiki-landing=schools] main a{overflow-wrap:anywhere}}
 
-.desktop-roadmap{border-left:3px solid #5a22b5;padding-left:14px;margin:20px 0}.desktop-roadmap h4{font-size:18px;margin:0 0 8px}.desktop-roadmap p{font-size:15px;line-height:1.5}.desktop-included{font-size:15px}
+.desktop-roadmap{border-left:3px solid #5a22b5;padding-left:14px;margin:20px 0}.desktop-roadmap summary{cursor:pointer;font-weight:650;min-height:44px;font-size:18px;margin:0 0 8px}.desktop-roadmap p{font-size:15px;line-height:1.5}.desktop-included{font-size:15px}
+.installer-choice{display:grid;gap:6px;font-weight:650;margin-bottom:12px}
+.installer-choice select{width:100%;min-width:0;min-height:44px;font:inherit;font-size:16px;padding:8px;border:1px solid #7a6d93;border-radius:6px;background:white;color:#262138}
+.desktop-suite>*{min-width:0}
+.platform-panel .platform-downloads{display:grid;gap:6px}
+.platform-panel .platform-downloads a{justify-content:space-between;gap:8px;padding:10px 12px}
+.platform-panel .platform-downloads:has(.this-platform) a:not(.this-platform){background:white;color:#50209d!important;box-shadow:inset 0 0 0 1px #9174b7}
+.platform-panel small{font-size:13px;font-weight:500;text-align:right}
+.platform-panel :focus-visible,.desktop-roadmap summary:focus-visible{outline:3px solid #974512;outline-offset:3px}

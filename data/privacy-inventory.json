@@ -63,7 +63,7 @@
       "retention": "Public-site browser preferences follow the browser controls. LMS records and backups follow the school/operator retention policy on its separate host.",
       "rights": "/privacy/ handles origin-local browser data only. Contact the LMS operator for learner-record access, export or deletion.",
       "security": "The static product page does not run the PHP LMS. Configure HTTPS, account access, database protection and recovery on the separate LMS host.",
-      "entrySha256": "1619573da7110bb9f3c8886b26d0a03c17cabb42c1f5017343626f7368cb6091"
+      "entrySha256": "e969f7109717b2ecb44528543cf023cd7a4291b9b68faa90a5233aded1fe9b9a"
     },
     {
       "id": "backdropsplat",

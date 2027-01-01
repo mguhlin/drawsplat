@@ -6,6 +6,11 @@ test('learning-management search leads from the ecosystem to the installer and t
  const result=page.locator('#homeSearchResults a').filter({hasText:'SplatLMS'});
  await expect(result).toHaveCount(1);await result.click();
  await expect(page.locator('main h1')).toHaveText('SplatLMS');
+ await expect(page.locator('.article-lede')).toContainText('course link');
+ await page.getByRole('link',{name:'Teachers · Explore the course'}).click();
+ await expect(page.locator('#start-with-splatworks-educator')).toBeInViewport();
+ await page.getByRole('link',{name:'Administrators · Set up a server'}).click();
+ await expect(page.locator('#install-for-your-school-or-learning-community')).toBeInViewport();
  await page.locator('main').getByRole('link',{name:'Download SplatLMS v1.0.0',exact:true}).click();
  await expect(page).toHaveURL(/download.html#splatlms-download$/);
  const download=page.locator('#splatlms-download');

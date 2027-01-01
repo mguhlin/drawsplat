@@ -385,7 +385,8 @@ select:focus-visible {
 .ds-directory-hero h1 { font-size:clamp(2rem,4vw,3rem); }
 #toolGrid + .ds-shelves { margin-top:2rem; }
 @media(max-width:700px) {
-  .ds-directory-hero { padding-block:1rem; }
+  .ds-directory-hero { padding-block:1rem; margin-bottom:0; }
+  .ds-search-wrap { margin:.75rem auto 0; }
   .ds-directory-hero p { display:none; }
   .ds-directory-hero h1 { font-size:1.8rem; margin:0 0 .75rem; }
   .ds-tasks { justify-content:flex-start; gap:6px; }

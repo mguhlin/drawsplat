@@ -7,6 +7,15 @@
     <language>en-US</language>
     <atom:link href="https://drawsplat.org/blog/drawsplat.rss" rel="self" type="application/rss+xml" />
     <item>
+      <title>Find the right app and pick up where you left off</title>
+      <link>https://splatworks.org/blog/splatworks-find-save-and-reopen.html</link>
+      <guid isPermaLink="true">https://splatworks.org/blog/splatworks-find-save-and-reopen.html</guid>
+      <description>&lt;img src="https://splatworks.org/blog/assets/splatworks-open-project.png" alt=""&gt;Find saving help in search, return to an unfinished document from Desktop Home, and choose a download for your computer.</description>
+      <pubDate>Fri, 01 Jan 2027 23:29:18 GMT</pubDate>
+      <category>SplatWorks Desktop</category>
+      <source url="https://splatworks.org/blog/drawsplat.rss">SplatWorks Updates</source>
+    </item>
+    <item>
       <title>Updating SplatWorks Desktop and the six standalone apps</title>
       <link>https://splatworks.org/blog/splatworks-desktop-rc23.html</link>
       <guid isPermaLink="true">https://splatworks.org/blog/splatworks-desktop-rc23.html</guid>
