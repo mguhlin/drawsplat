@@ -1,3 +1,4 @@
+import { fileURLToPath } from 'node:url';
 import { defineConfig, type Connect } from "vite";
 import react from "@vitejs/plugin-react";
 import { createReadStream } from "node:fs";
@@ -20,7 +21,7 @@ export default defineConfig({
     configureServer(server) { server.middlewares.use(sharedFfmpeg); },
     configurePreviewServer(server) { server.middlewares.use(sharedFfmpeg); },
   }],
-  resolve: { alias: { 'onnxruntime-web/dist': new URL('./node_modules/onnxruntime-web/dist', import.meta.url).pathname } },
+  resolve: { alias: { 'onnxruntime-web/dist': fileURLToPath(new URL('./node_modules/onnxruntime-web/dist', import.meta.url)) } },
   worker: { format: 'es' },
   server: { headers: { "Cross-Origin-Opener-Policy": "same-origin", "Cross-Origin-Embedder-Policy": "require-corp" } },
   preview: { headers: { "Content-Security-Policy": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; media-src 'self' blob:; connect-src 'self' blob: https://www.googleapis.com https://huggingface.co https://*.huggingface.co https://*.xethub.hf.co https://*.cdn.hf.co; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'", "Cross-Origin-Opener-Policy": "same-origin", "Cross-Origin-Embedder-Policy": "require-corp" } },
