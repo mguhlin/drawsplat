@@ -17,11 +17,14 @@ function settings(body,env) {
  const cfg={MYSQL_HOST:String(source.host||env.MYSQL_HOST||'db'),MYSQL_PORT:String(source.port||env.MYSQL_PORT||3306),MYSQL_DATABASE:String(source.database||env.MYSQL_DATABASE||'drawsplat'),MYSQL_USER:String(source.username||env.MYSQL_USER||'drawsplat_app'),MYSQL_PASSWORD:String(source.password||env.MYSQL_PASSWORD||''),MYSQL_SSL:mode==='bundled'?String(env.MYSQL_SSL||'false'):(source.ssl===true?'true':'false')};
  if(!cfg.MYSQL_PASSWORD||!/^\d+$/.test(cfg.MYSQL_PORT)||Number(cfg.MYSQL_PORT)>65535||!Number(cfg.MYSQL_PORT)||!cfg.MYSQL_DATABASE||!cfg.MYSQL_USER)throw Object.assign(new Error('Enter a database name, username, password, and valid port.'),{status:400});
  const ca=mode==='bundled'?env.MYSQL_SSL_CA:source.ca;if(ca)cfg.MYSQL_SSL_CA=String(ca);
+ // The trusted key path belongs to the server operator, never the setup request.
+ if(env.MYSQL_SERVER_PUBLIC_KEY_FILE)cfg.MYSQL_SERVER_PUBLIC_KEY_FILE=env.MYSQL_SERVER_PUBLIC_KEY_FILE;
  return cfg;
 }
 function connectionError(error,mode){
  if(error.status)return error.message;
  const messages={
+  PUBLIC_KEY_RETRIEVAL_NOT_ALLOWED:'Use verified database TLS or configure MYSQL_SERVER_PUBLIC_KEY_FILE on the server with the trusted MySQL public key.',
   ER_ACCESS_DENIED_ERROR:mode==='bundled'?'The bundled database rejected its generated login. Browser database fields were ignored. Preserve existing volumes and check that the API and database use the same saved server settings.':'The database rejected the application username or password. Check the database user, password and permitted host; do not use the database root account.',
   ER_DBACCESS_DENIED_ERROR:'The application user cannot access this database. Check its database-specific grants.',
   ER_BAD_DB_ERROR:'The database does not exist. Create an empty database, then test again.',

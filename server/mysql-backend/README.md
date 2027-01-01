@@ -21,6 +21,12 @@ and parent requests have separate 15-minute limits (`AUTH_RATE_LIMIT_PER_15_MIN`
 and `PARENT_RATE_LIMIT_PER_15_MIN`). Enable `TRUST_PROXY` only behind a trusted
 single proxy that sets the forwarding address and blocks direct access to the API.
 
+Use verified TLS for external databases. For MySQL installations on a private
+network that require a pinned authentication key, set `MYSQL_SERVER_PUBLIC_KEY_FILE`
+to the absolute path of the server's public PEM file obtained from the database
+administrator. Keep that environment setting through setup and restarts. The key
+protects password exchange only. TLS also protects application data in transit.
+
 The browser's backend is selected by its public API address, not a database hostname.
 Database credentials and the password pepper stay on the server. API health checks
 include the `private-boards-v1` capability required by the frontend wizard.

@@ -44,6 +44,17 @@ test('first-run wizard validates its key, installs once, stores private credenti
  }finally{await new Promise(r=>listener.close(r));await pool.end();fs.rmSync(dir,{recursive:true});}
 });
 
+test('only the server operator can select a MySQL public key file', t => {
+ const dir=fs.mkdtempSync(path.join(os.tmpdir(),'mysql-key-'));
+ t.after(()=>fs.rmSync(dir,{recursive:true,force:true}));
+ const file=path.join(dir,'fixture.pem');
+ fs.writeFileSync(file,'fixture-public-key');
+ const body={databaseMode:'external',password:'fixture',MYSQL_SERVER_PUBLIC_KEY_FILE:'ignored'};
+ assert.equal(settings(body,{}).MYSQL_SERVER_PUBLIC_KEY_FILE,undefined);
+ const cfg=settings(body,{MYSQL_SERVER_PUBLIC_KEY_FILE:file});
+ assert.equal(databaseConfig(cfg).serverPublicKey,'fixture-public-key');
+ assert.equal(databaseConfig(cfg).allowPublicKeyRetrieval,undefined);
+});
 test('bundled mode rejects all browser overrides while external mode remains explicit',()=>{
  const env={MYSQL_HOST:'db',MYSQL_DATABASE:'drawsplat',MYSQL_USER:'generated',MYSQL_PASSWORD:'private-server-password'};
  const overrides={databaseMode:'bundled',host:'wrong-host',database:'wrong-db',username:'wrong-user',password:'wrong-password',ssl:true,ca:'wrong-ca'};

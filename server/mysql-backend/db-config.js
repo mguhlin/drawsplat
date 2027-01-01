@@ -15,6 +15,7 @@ function databaseConfig(env = process.env) {
     database: url ? decodeURIComponent(url.pathname.slice(1)) : env.MYSQL_DATABASE || env.MYSQLDATABASE || 'drawsplat',
     user: url ? decodeURIComponent(url.username) : env.MYSQL_USER || env.MYSQLUSER || 'drawsplat_app',
     password: url ? decodeURIComponent(url.password) : env.MYSQL_PASSWORD || env.MYSQLPASSWORD || '',
+    ...(env.MYSQL_SERVER_PUBLIC_KEY_FILE ? { serverPublicKey: fs.readFileSync(env.MYSQL_SERVER_PUBLIC_KEY_FILE, 'utf8') } : {}),
     ssl: sslRequired || ca ? { rejectUnauthorized: true, verifyIdentity: true, ...(ca ? { ca } : {}) } : undefined,
     waitForConnections: true,
     connectionLimit: Number(env.MYSQL_CONNECTION_LIMIT || 5),

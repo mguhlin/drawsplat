@@ -13,6 +13,14 @@ try{
   const sql=commands=>execFileSync('docker',[...args,'exec','-T','db','sh','-c','export MYSQL_PWD="$MYSQL_ROOT_PASSWORD"; if command -v mariadb >/dev/null; then client=mariadb; else client=mysql; fi; "$client" -uroot'],{input:commands,stdio:['pipe','pipe','pipe']});
   sql(`CREATE DATABASE ${name} CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci; CREATE USER '${user}'@'%' IDENTIFIED BY '${password}'; GRANT SELECT, INSERT, UPDATE, DELETE, CREATE, ALTER, INDEX, REFERENCES ON ${name}.* TO '${user}'@'%';`);
   drop=()=>sql(`DROP DATABASE ${name}; DROP USER '${user}'@'%';`);database={host,port:3306,database:name,username:user,password,engine:/^DB_IMAGE=mysql:/m.test(fs.readFileSync('selfhost/district/.env','utf8'))?'mysql':'mariadb'};
+  if (database.engine === 'mysql') {
+   // Provision the disposable server's public key through Docker, outside the DB connection.
+   const keyFile=path.join(dir,'mysql-public.pem');
+   const publicKey=execFileSync('docker',[...args,'exec','-T','db','cat','/var/lib/mysql/public_key.pem']);
+   assert.equal(crypto.createPublicKey(publicKey).asymmetricKeyType,'rsa');
+   fs.writeFileSync(keyFile,publicKey,{flag:'wx'});
+   process.env.MYSQL_SERVER_PUBLIC_KEY_FILE=keyFile;
+  }
  }
  for(const name of execFileSync('git',['ls-files','server/mysql-backend'],{encoding:'utf8'}).trim().split('\n')){if(!name)continue;fs.mkdirSync(path.dirname(path.join(dir,name)),{recursive:true});fs.copyFileSync(path.join(root,name),path.join(dir,name));}
  // Combined launcher installs dependencies into the disposable copy.
