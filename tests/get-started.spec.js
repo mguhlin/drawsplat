@@ -1,4 +1,22 @@
 const{test,expect}=require('@playwright/test');
+test('desktop previews identify the version and link each platform to the matching package',async({page})=>{
+ const {repository,coreVersion,toolsVersion,apps}=require('../data/desktop-apps.json');
+ await page.goto('/pages/download.html#desktop-apps');
+ await page.locator('.individual-desktop>summary').click();
+ const platforms={Windows:'windows-amd64-setup.exe',Mac:'macos-universal.dmg',Linux:'linux-amd64.deb'};
+ for(const [selector,version,tag,products] of [
+  ['.desktop-suite',coreVersion,'v'+coreVersion,[{binary:'SplatWorks-Desktop'}]],
+  ['.individual-desktop',toolsVersion,'tools-v'+toolsVersion,apps],
+ ]){
+  const section=page.locator(selector);
+  await expect(section.locator('.desktop-preview')).toContainText(version);
+  await expect(section.locator('a[href="'+repository+'/releases/tag/'+tag+'"]')).toHaveCount(1);
+  for(const {binary} of products)for(const [os,suffix] of Object.entries(platforms)){
+   await expect(section.getByRole('link',{name:'Download '+binary+' for '+os,exact:true}))
+    .toHaveAttribute('href',repository+'/releases/download/'+tag+'/'+binary+'-'+version+'-'+suffix);
+  }
+ }
+});
 for(const width of [1360,390])test('browser, desktop and Help are easy to reach at '+width+'px',async({page})=>{
  const errors=[];page.on('pageerror',e=>errors.push(e.message));await page.setViewportSize({width,height:900});await page.goto('/');
  const nav=page.getByRole('navigation',{name:'Primary navigation',exact:true});for(const name of ['Browser apps','Desktop apps','Help'])await expect(nav.getByRole('link',{name,exact:true})).toBeVisible();

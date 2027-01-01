@@ -7,6 +7,15 @@
     <language>en-US</language>
     <atom:link href="https://drawsplat.org/blog/drawsplat.rss" rel="self" type="application/rss+xml" />
     <item>
+      <title>Updating SplatWorks Desktop and the six standalone apps</title>
+      <link>https://splatworks.org/blog/splatworks-desktop-rc23.html</link>
+      <guid isPermaLink="true">https://splatworks.org/blog/splatworks-desktop-rc23.html</guid>
+      <description>&lt;img src="https://splatworks.org/blog/assets/splatworks-desktop-home.png" alt=""&gt;Get the new Windows, Mac and Linux downloads, see what changed in LayoutSplat and GridSplat, and choose the right package for your classroom.</description>
+      <pubDate>Fri, 01 Jan 2027 21:31:28 GMT</pubDate>
+      <category>SplatWorks Desktop</category>
+      <source url="https://splatworks.org/blog/drawsplat.rss">SplatWorks Updates</source>
+    </item>
+    <item>
       <title>Crossword Puzzle Makers: Put the Thinking in the Clues</title>
       <link>https://mguhlin.org/blog/2026-12-25-classroom-crossword-puzzle-makers/</link>
       <guid isPermaLink="true">https://mguhlin.org/blog/2026-12-25-classroom-crossword-puzzle-makers/</guid>

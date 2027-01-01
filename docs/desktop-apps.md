@@ -64,9 +64,9 @@ School-wide installation and hosting instructions are in the [technology admin g
 
 ## Receiving security updates
 
-The combined suite is v1.0.0-rc.22; the six smaller standalone tools are
-1.0.0-rc.7. These candidates carry the maintained browser snapshot used for
-SplatWorks v3.1.53, including the applicable PDF, diagram and dependency fixes.
+The combined suite is v1.0.0-rc.23. The six standalone apps are at 1.0.0-rc.8.
+This update fixes a LayoutSplat startup problem and refreshes the CSV library
+in GridSplat and the build dependencies for the audio and video tools.
 Save or export your work, download the complete replacement for your platform,
 and verify its SHA-256 sidecar before installing. Browser-site changes do not
 patch an installed copy. Publisher signing and physical-device qualification
