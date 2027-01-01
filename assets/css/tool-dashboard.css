@@ -376,3 +376,23 @@ select:focus-visible {
     transform: none;
   }
 }
+
+.ds-controls[hidden],.ds-tasks button[hidden],.ds-shelves:has(> [hidden]):not(:has(> section:not([hidden]))) { display: none; }
+.ds-tasks { display:flex; justify-content:center; flex-wrap:wrap; gap:8px; margin:0 0 1rem; }
+.ds-tasks button { font:inherit; font-weight:600; color:#49249a; background:#f1ebff; border:1px solid #d6c6fc; padding:8px 14px; border-radius:12px; min-height:44px; cursor:pointer; }
+.ds-tasks button:hover, #filterToggle[aria-expanded=true] { background:#4d229e; color:white; }
+.ds-directory-hero { padding-block:1.5rem; }
+.ds-directory-hero h1 { font-size:clamp(2rem,4vw,3rem); }
+#toolGrid + .ds-shelves { margin-top:2rem; }
+@media(max-width:700px) {
+  .ds-directory-hero { padding-block:1rem; }
+  .ds-directory-hero p { display:none; }
+  .ds-directory-hero h1 { font-size:1.8rem; margin:0 0 .75rem; }
+  .ds-tasks { justify-content:flex-start; gap:6px; }
+  .ds-tasks button { font-size:14px; padding:6px 10px; }
+  .ds-controls .ds-chips { flex-wrap:wrap; }
+  .ds-tool-link { display:grid; grid-template-columns:48px minmax(0,1fr); gap:6px 12px; }
+  .ds-tool-link img { grid-row:1/4; }
+  .ds-tool-link h3,.ds-tool-link p,.ds-tool-link .ds-tool-badge { grid-column:2; margin:0; }
+  .ds-tool-link h3 { padding-right:32px; }
+}

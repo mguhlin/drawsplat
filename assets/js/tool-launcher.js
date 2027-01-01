@@ -3,7 +3,7 @@ import { searchTools } from "./tool-search.js";
 import { addRecent, getFavorites, getRecents } from "./tool-preferences.js";
 
 let launcher;
-function toolLink(tool) { const link = document.createElement("a"); link.href = tool.url; link.onclick = () => addRecent(tool.id); const image = document.createElement("img"); image.src = tool.icon; image.alt = ""; const label = document.createElement("span"); label.textContent = tool.name; const description=document.createElement("small"); description.textContent=tool.description; link.append(image, label, description); return link; }
+function toolLink(tool) { const link = document.createElement("a"); link.href = tool.url; if (!tool.guide) link.onclick = () => addRecent(tool.id); const image = document.createElement("img"); image.src = tool.icon; image.alt = ""; const label = document.createElement("span"); label.textContent = tool.name; const description=document.createElement("small"); description.textContent=tool.description; link.append(image, label, description); return link; }
 async function createLauncher() {
   if (launcher) return launcher;
   const registry = await getRegistry(), lookup = new Map(registry.tools.map((tool) => [tool.id, tool])), categoryLookup = new Map(registry.categories.map((category) => [category.id, category]));
@@ -13,6 +13,7 @@ async function createLauncher() {
   const input = launcher.querySelector("input"), results = launcher.querySelector(".ds-launcher-results"), personal = launcher.querySelector(".ds-launcher-personal");
   const render = () => {
     const query = input.value, tools = searchTools(registry.tools, query, [], categoryLookup).slice(0, 12); results.replaceChildren(...tools.map(toolLink));
+    if (!tools.length) results.textContent = 'No matching apps. Try a shorter task.';
     const personalTools = [...new Set([...getFavorites(), ...getRecents()])].map((id) => lookup.get(id)).filter(Boolean).slice(0, 4);
     personal.hidden = Boolean(query) || !personalTools.length; personal.replaceChildren(...personalTools.map(toolLink));
   };

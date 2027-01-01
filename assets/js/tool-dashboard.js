@@ -33,7 +33,7 @@ function toolCard(tool, compact = false) {
   const link = document.createElement("a");
   link.href = tool.url;
   link.className = "ds-tool-link";
-  link.onclick = () => addRecent(tool.id);
+  if (!tool.guide) link.onclick = () => addRecent(tool.id);
   const image = document.createElement("img");
   image.src = tool.icon;
   image.alt = "";
@@ -49,7 +49,8 @@ function toolCard(tool, compact = false) {
       (category) => category.id === tool.categories[0],
     )?.name || tool.type;
   link.append(image, heading, description, badge);
-  article.append(favorite, link);
+  if (!tool.guide) article.append(favorite);
+  article.append(link);
   return article;
 }
 
@@ -75,7 +76,7 @@ function renderRecents(ids) {
       const link = document.createElement("a");
       link.href = tool.url;
       link.textContent = tool.name;
-      link.onclick = () => addRecent(tool.id);
+      if (!tool.guide) link.onclick = () => addRecent(tool.id);
       return link;
     }),
   );
@@ -95,6 +96,16 @@ function render() {
     tools = tools.filter((tool) => tool.type === state.type);
   const grid = $("#toolGrid");
   grid.replaceChildren(...tools.map((tool) => toolCard(tool)));
+  if (!tools.length) {
+    const help = document.createElement('a');
+    help.href = '/wiki/';
+    help.textContent = 'No matching apps. Try another task, clear the filters or search Help.';
+    grid.append(help);
+  }
+  const shelves = $('.ds-shelves');
+  const searching = Boolean(state.query.trim());
+  if (searching) $('#toolGrid').after(shelves);
+  else $('.ds-result-row').before(shelves);
   $("#resultStatus").textContent =
     `${tools.length} ${tools.length === 1 ? "result" : "results"}`;
   renderShelf("#favoritesShelf", getFavorites());
@@ -147,10 +158,45 @@ async function init() {
       state.query = event.target.value;
       render();
     };
+    $("#toolSearch").onkeydown = (event) => {
+      if (event.isComposing) return;
+      if (event.key === 'Escape') {
+        event.target.value = state.query = '';
+        render();
+      } else if (event.key === 'Enter' && state.query.trim()) {
+        event.preventDefault();
+        $("#toolGrid a")?.click();
+      } else if (event.key === 'ArrowDown') {
+        event.preventDefault();
+        $("#toolGrid a")?.focus();
+      }
+    };
     $("#typeFilter").onchange = (event) => {
       state.type = event.target.value;
       render();
     };
+    for (const button of document.querySelectorAll('[data-task]')) {
+      button.onclick = () => {
+        state.query = $("#toolSearch").value = button.dataset.task;
+        state.type = $("#typeFilter").value = 'all';
+        filters.querySelector('[data-category="all"]').click();
+        $("#toolSearch").focus();
+      };
+    }
+    const toggle = $("#filterToggle");
+    const controls = $(".ds-controls");
+    const narrow = matchMedia("(max-width: 700px)");
+    const setFilters = visible => {
+      controls.hidden = !visible;
+      toggle.setAttribute("aria-expanded", String(visible));
+    };
+    const adapt = () => {
+      toggle.hidden = !narrow.matches;
+      setFilters(!narrow.matches || state.category !== 'all' || state.type !== 'all');
+    };
+    toggle.onclick = () => setFilters(controls.hidden);
+    narrow.addEventListener("change", adapt);
+    adapt();
     render();
   } catch (error) {
     $("#resultStatus").textContent = error.message;

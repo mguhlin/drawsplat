@@ -20,10 +20,10 @@ test("homepage routes natural-language intent to the right tools", async ({
       .first(),
   ).toBeVisible();
   const nav = page.getByRole("navigation", { name: "Primary navigation" });
-  await nav.locator('summary').filter({hasText:/^Apps$/}).click();
-  await expect(nav.getByRole('link',{name:'Whiteboard',exact:true})).toBeVisible();
-  await expect(nav.getByRole('link',{name:'All apps',exact:true})).toHaveAttribute('href','studio/index.html');
-  await page.keyboard.press('Escape');
+  await expect(nav.getByRole('link',{name:'Browser apps',exact:true})).toHaveAttribute('href','studio/index.html');
+  await expect(nav.getByRole('link',{name:'Desktop apps',exact:true})).toHaveAttribute('href','pages/download.html#desktop-apps');
+  await page.locator('#homeSearch').press('Escape');
+  await expect(page.locator('#homeSearchResults')).toBeHidden();
   expect(errors).toEqual([]);
 });
 
@@ -110,6 +110,10 @@ test("major apps expose the shared app launcher", async ({ page }) => {
     "/splatworks/gridsplat/",
   ]) {
     await page.goto(url);
+    if (url.includes('gridsplat')) {
+      await expect(page.locator('[data-ds-app-launcher]')).toBeHidden();
+      await page.getByRole('button', {name:'New Sheet'}).click();
+    }
     const welcome = page.getByRole("button", { name: "Got it" });
     await welcome.waitFor({ state: "visible", timeout: 4000 }).catch(() => {});
     if (await welcome.isVisible()) await welcome.click();
@@ -132,8 +136,40 @@ test('guestbook stays compact after homepage tools and school resources',async({
   await expect(guestbook.getByRole('link',{name:'Sign the guestbook',exact:true})).toHaveAttribute('target','_blank');
   expect(await guestbook.evaluate(el=>el.previousElementSibling.classList.contains('institutional'))).toBeTruthy();
   expect((await guestbook.boundingBox()).height).toBeLessThan(260);
-  await page.getByRole('navigation',{name:'Primary navigation'}).getByRole('link',{name:'Guestbook',exact:true}).click();
+  const nav=page.getByRole('navigation',{name:'Primary navigation'});
+  await nav.locator('summary').filter({hasText:'More'}).press('Enter');
+  await nav.getByRole('link',{name:'Guestbook',exact:true}).click();
   await expect(page).toHaveURL(/#guestbook$/);
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBeTruthy();
  }
+});
+
+test('search routes common tasks, files and install requests without unrelated games',async({page})=>{
+  for(const [url,input,results] of [['/','#homeSearch','#homeSearchResults'],['/studio/','#toolSearch','#toolGrid']]){
+    await page.goto(url);
+    await page.waitForFunction(sel=>typeof document.querySelector(sel).oninput==='function',input);
+    for(const [query,match] of [
+      ['install on Windows','/pages/download.html#desktop-apps'],
+      ['save a file','/guides/saving-exporting.html'], ['restore my work','/guides/saving-exporting.html'],
+      ['make a newsletter','/splatworks/layoutsplat/'], ['edit a PDF','/solutions/pdfsplat/'],
+      ['make slides','/splatworks/showsplat/'], ['record a podcast','/solutions/audiosplat/'],
+    ]){
+      await page.fill(input,query);
+      await expect(page.locator(results+' a').first()).toHaveAttribute('href',match);
+    }
+    await page.fill(input,'qxxzylp');
+    await expect(page.locator(results)).toContainText('No matching');
+  }
+  await page.setViewportSize({width:390,height:844});
+  await page.locator('#filterToggle').click();
+  await expect(page.locator('#toolFilters')).toBeVisible();
+  await page.locator('[data-task="make slides"]').click();
+  await page.locator('#toolSearch').press('ArrowDown');
+  await expect(page.locator('#toolGrid a').first()).toBeFocused();
+  await page.goto('/wiki/');
+  for(const [query,link] of [['install on Windows','/wiki/desktop-apps.html'],['restore my work','/guides/saving-exporting.html']]){
+    await page.fill('#wiki-query',query);
+    await page.press('#wiki-query','Enter');
+    await expect(page.locator('.wiki-results a').first()).toHaveAttribute('href',new RegExp(link+'$'));
+  }
 });

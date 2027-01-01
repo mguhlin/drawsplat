@@ -56,13 +56,20 @@
         <label class="ds-search-wrap" for="toolSearch"
           ><span>Search SplatWorks apps, tools, widgets, and games</span
           ><input
-            id="toolSearch"
+            id="toolSearch" aria-controls="toolGrid"
             type="search"
             placeholder="Try “picture graph,” “make slides,” or “random picker”"
             autocomplete="off"
         /></label>
       </section>
-      <div class="ds-controls">
+      <div class="ds-tasks" aria-label="Common tasks" role="group">
+        <button type="button" data-task="make slides">Make slides</button>
+        <button type="button" data-task="make a newsletter">Make a newsletter</button>
+        <button type="button" data-task="edit a PDF">Edit a PDF</button>
+        <button type="button" data-task="record a podcast">Record audio</button>
+        <button id="filterToggle" type="button" aria-controls="toolFilters" aria-expanded="true" hidden>Filters</button>
+      </div>
+      <div class="ds-controls" id="toolFilters">
         <div
           id="categoryFilters"
           class="ds-chips"

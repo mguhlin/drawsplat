@@ -22,7 +22,14 @@
     if (!terms.length) {
       results.hidden = true; main.hidden = false; outline.hidden = false; return;
     }
+    const intent = normalize(query);
+    let preferred;
+    if (/\b(install|update|download|upgrade)\w*\b/.test(intent) && /\b(mac|macos|windows|linux|desktop|laptop|computer)\b/.test(intent))
+      preferred = 'wiki/desktop-apps.html';
+    if (/\b(save|reopen|restore|recover|lost|find)\b/.test(intent) && /\b(files?|work|project|document|draft)\b/.test(intent))
+      preferred = 'guides/saving-exporting.html';
     const matches = index.map(entry => {
+      if (entry.path === preferred) return {entry,score:1000};
       const title = normalize(entry.title + ' ' + entry.description);
       const text = normalize(entry.text);
       return { entry, score: terms.every(t => (title + ' ' + text).includes(t)) ? terms.reduce((n,t) => n + (normalize(entry.title).includes(t) ? 10 : title.includes(t) ? 4 : 1),0) : 0 };

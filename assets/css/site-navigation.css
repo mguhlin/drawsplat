@@ -1,7 +1,7 @@
 .site-nav{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-left:auto;color:#392b50;font:600 14px/1.4 system-ui,sans-serif}
 .site-nav>a,.site-nav summary{color:#392b50!important;text-decoration:none!important;white-space:nowrap;cursor:pointer;padding:9px 0;font-weight:650;font-size:14px}
 .site-nav>a:hover,.site-nav summary:hover{color:#5a22b5!important}.site-nav-dropdown{display:block;position:relative}.site-nav-dropdown>summary{list-style:none}.site-nav-dropdown>summary::-webkit-details-marker{display:none}.site-nav-dropdown>summary::after{content:' ▾';font-size:10px}
-.site-nav-menu{position:absolute;top:100%;left:0;min-width:205px;display:flex;flex-direction:column;padding:8px;background:white;border:1px solid #ddd5ea;border-radius:8px;box-shadow:0 12px 30px #261c3826;z-index:200;color:#392b50}
+.site-nav-menu{position:absolute;top:100%;right:0;min-width:205px;display:flex;flex-direction:column;padding:8px;background:white;border:1px solid #ddd5ea;border-radius:8px;box-shadow:0 12px 30px #261c3826;z-index:200;color:#392b50}
 .site-nav-menu a{padding:10px 12px;color:#392b50!important;text-decoration:none!important;font:550 14px/1.4 system-ui,sans-serif;white-space:nowrap;border-radius:4px}.site-nav-menu a:hover{background:#f2ebfa;color:#5a22b5!important}
 .site-nav :focus-visible{outline:3px solid #d47422;outline-offset:3px}.site-nav-dropdown:not([open])>.site-nav-menu{display:none}
 header:has(>.site-nav){overflow:visible!important;height:auto;min-height:76px;flex-wrap:wrap;gap:14px}.wiki-header .site-nav{gap:22px}.guide-header .site-nav-menu{background:white}
@@ -15,3 +15,20 @@ header .site-nav{gap:22px}header .site-nav>a,header .site-nav summary{padding:9p
 @media(max-width:700px){header .site-nav{gap:20px}}
 /* Keep all five site links visible when older page styles hide mobile links. */
 header .site-nav>a{display:inline-flex!important;align-items:center}
+
+@media screen and (max-width:700px){
+  header:has(>.site-nav){gap:4px!important;padding:8px 12px!important}
+  header .site-nav, .wiki-header .site-nav, .site-app-navigation .site-nav{
+    display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;
+    gap:0 12px;margin:0;width:100%
+  }
+  .site-nav>a,.site-nav summary{min-height:40px;padding:9px 0;font-size:13px}
+  .home-header:has(>.site-nav){position:relative;z-index:30}
+  .site-nav-dropdown{margin-left:auto}
+  .site-nav-menu{right:0;left:auto}
+  .site-nav-menu a{white-space:normal}
+  .home-hero{padding-top:20px!important}
+  .home-hero>.home-eyebrow{display:none}
+  .home-hero h1{font-size:clamp(2rem,10vw,3rem)!important}
+  .home-hero .home-search-zone{margin-top:1rem}
+}
