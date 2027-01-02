@@ -1,0 +1,31 @@
+name: SplatWorks and DrawSplat uptime
+on:
+  schedule:
+    - cron: '8,23,38,53 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/site-health.yml'
+      - 'scripts/site_health.py'
+      - 'tests/test_site_health.py'
+
+permissions:
+  contents: read
+
+jobs:
+  monitor:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/site_health.py
+            /tests/test_site_health.py
+      - name: Test outage detection and retries
+        run: python3 -m unittest discover -s tests -p test_site_health.py
+      - name: Check all four live domains
+        run: python3 -u scripts/site_health.py
