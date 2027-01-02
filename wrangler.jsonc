@@ -1,0 +1,13 @@
+{
+  "name": "drawsplat",
+  "compatibility_date": "2026-10-23",
+  "main": "scripts/worker.mjs",
+  "build": {
+    "command": "python3 scripts/build-public-site.py"
+  },
+  "assets": {
+    "directory": "./public-site",
+    "binding": "ASSETS",
+    "run_worker_first": ["/blog/*", "/sitemap.xml"]
+  }
+}
