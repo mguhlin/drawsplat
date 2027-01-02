@@ -20,3 +20,11 @@
 .platform-panel .platform-downloads:has(.this-platform) a:not(.this-platform){background:white;color:#50209d!important;box-shadow:inset 0 0 0 1px #9174b7}
 .platform-panel small{font-size:13px;font-weight:500;text-align:right}
 .platform-panel :focus-visible,.desktop-roadmap summary:focus-visible{outline:3px solid #974512;outline-offset:3px}
+.companion-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:18px;margin:20px 0}
+.companion-grid article{padding:20px;border:1px solid #d8cfe7;border-radius:12px;background:#fff;min-width:0}
+.companion-grid h3{margin:0 0 4px!important;font-size:22px}
+.companion-grid h3+p{font-size:14px;color:#5c526f;margin:0 0 12px}
+.companion-grid p:last-child{font-size:14px;margin:14px 0 0}
+.companion-links{display:flex;flex-wrap:wrap;gap:8px}
+.companion-links a{display:inline-flex;min-height:44px;align-items:center;padding:8px 12px;border:1px solid #744cad;border-radius:7px;color:#512398!important;font-weight:650;text-decoration:none;font-size:15px}
+.companion-links a:hover,.companion-links a:focus-visible{background:#f1ebff;outline:2px solid #512398;outline-offset:2px}

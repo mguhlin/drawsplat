@@ -77,3 +77,19 @@ test('phones offer browser apps before desktop installers and never start a down
  expect(downloads).toBe(0);
  await context.close();
 });
+
+for(const width of [360,1280])test('companion downloads and school installation at '+width+'px',async({page})=>{
+ await page.setViewportSize({width,height:820});
+ await page.goto('/pages/download.html');
+ await page.getByRole('link',{name:/Looking for GallerySplat/}).click();
+ await expect(page.locator('#companion-heading')).toBeInViewport();
+ const cards=page.locator('#companion-apps article');
+ await expect(cards).toHaveCount(4);
+ await expect(page.locator('#gallerysplat-download a[href$=".zip"]')).toHaveCount(4);
+ await expect(page.locator('#rsssplat-download a[href$=".zip"]')).toHaveCount(2);
+ await expect(page.locator('#standalone-gridsplat a[href$=".zip"]')).toHaveCount(1);
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+ await page.getByRole('link',{name:'Server installer',exact:true}).click();
+ await expect(page.locator('#splatlms-download')).toBeInViewport();
+ await expect(page.locator('#splatlms-download a[href$=".zip"]')).toHaveCount(1);
+});

@@ -2,7 +2,7 @@
 
 **SplatLMS is the Learning Management System in the SplatWorks ecosystem.** Use it to organize courses, enroll learners, teach lessons, collect assignments, assess learning and track progress. Create with DrawSplat and the office, media and assessment tools; bring that work into a course through lesson links and supported file submissions.
 
-[Explore SplatLMS](../pages/splatlms.html) · [Download SplatLMS v1.0.0](../pages/download.html#splatlms-download) · [Source and release documentation](https://github.com/mguhlin/splatlms)
+[Explore SplatLMS](../pages/splatlms.html) · [Download SplatLMS v1.0.1](../pages/download.html#splatlms-download) · [Source and release documentation](https://github.com/mguhlin/splatlms)
 
 ## How the ecosystem fits together
 
@@ -41,7 +41,7 @@ For course authors: link tools from the lesson editor, state the expected export
 
 ## Download and installation
 
-Get the **SplatLMS v1.0.0 installation ZIP** from [SplatWorks Downloads](../pages/download.html#splatlms-download), or use its [GitHub release](https://github.com/mguhlin/splatlms/releases/tag/v1.0.0). Verify it against the release's [SHA-256 checksums](https://github.com/mguhlin/splatlms/releases/download/v1.0.0/SHA256SUMS.txt). Extract the entire package and follow its `README.md` and `installer/README.md`.
+Get the **SplatLMS v1.0.1 installation ZIP** from [SplatWorks Downloads](../pages/download.html#splatlms-download), or use its [GitHub release](https://github.com/mguhlin/splatlms/releases/tag/v1.0.1). Verify it against the release's [SHA-256 checksums](https://github.com/mguhlin/splatlms/releases/download/v1.0.1/SHA256SUMS.txt). Extract the entire package and follow its `README.md` and `installer/README.md`.
 
 SplatLMS is part of the ecosystem and uses a **separate server installation** from the static office apps and DrawSplat packages. Existing static ZIPs retain their listed contents. Static hosting, GitHub Pages and the Python launcher for the creative tools cannot run the PHP LMS or store its learner records.
 
@@ -78,7 +78,7 @@ SplatLMS includes administration for organizations/groups, authoring, reports, t
 
 ## Updates, license and support
 
-Use SplatLMS's own update process and release instructions. Back up code, course content, persistent data and any external database first. The update archive is for an existing compatible SplatLMS installation; use the full ZIP for a fresh install. Check the edition and version, test the update, and verify a rollback/recovery path. Sapiqo data is not automatically migrated by installing SplatLMS.
+Use SplatLMS's own update process and release instructions. Back up code, course content, persistent data and any external database first. Version 1.0.1 is a full installer ZIP. The web updater requires a separate signed update from a trusted publisher. Check the edition and version, test the update, and verify a rollback/recovery path. Sapiqo data is not automatically migrated by installing SplatLMS.
 
 SplatLMS is adapted from **Sapiqo LMS by Miguel Guhlin** and retains its **CC BY-SA 4.0** license, upstream attribution and third-party notices. Individual SplatWorks applications keep their own licenses. See [LICENSE](https://github.com/mguhlin/splatlms/blob/main/LICENSE), [UPSTREAM.md](https://github.com/mguhlin/splatlms/blob/main/UPSTREAM.md) and [THIRD_PARTY_NOTICES.md](https://github.com/mguhlin/splatlms/blob/main/THIRD_PARTY_NOTICES.md).
 
